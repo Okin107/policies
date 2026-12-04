@@ -48,7 +48,7 @@ You can delete your account in the game under Settings → Account → Delete ac
 
 **Data Retention Policy**
 
-The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. When an account is deleted, its purchase records and a short deletion record (account ID, username, dates, highest stage, purchase totals and any cheating strikes or bans) are kept for accounting, refunds and fraud prevention. To delete your data, use Delete account in the game or contact support@phmn-solutions.com, and the Service Provider will respond in a reasonable time.
+The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. When an account is deleted, its purchase records are kept for as long as tax and accounting law requires. A short deletion record (account ID, username, dates, highest stage, purchase totals and any cheating strikes or bans) is kept for 90 days for refunds and fraud prevention; after that only anonymous totals stay. To delete your data, use Delete account in the game or contact support@phmn-solutions.com, and the Service Provider will respond in a reasonable time.
 
 **Children**
 
@@ -64,7 +64,7 @@ The Service Provider is concerned about safeguarding the confidentiality of your
 
 This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
 
-This privacy policy is effective as of 2026-11-23.
+This privacy policy is effective as of 2026-12-04.
 
 **Your Consent**
 
