@@ -6,7 +6,7 @@
       <div class="dd">
         <button class="dd-btn" type="button" aria-expanded="false">Games</button>
         <div class="dd-menu">
-          {% for g in site.data.games %}<a class="dd-game" href="{{ g.url }}"><img src="{{ g.icon }}" alt="" width="44" height="44"><span><b>{{ g.name }}</b><small class="{{ g.status }}">{% if g.status == "out" %}Out now{% else %}Coming soon{% endif %}</small></span></a>
+          {% for g in site.data.games %}<a class="dd-game" href="{{ g.url }}"><img src="{{ g.icon }}" alt="" width="44" height="44"><span><b>{{ g.name }}</b><small class="{{ g.status }}">{% if g.new %}<b class="new">NEW</b> Live now{% elsif g.status == "out" %}Out now{% else %}Coming soon{% endif %}</small></span></a>
           {% endfor %}
         </div>
       </div>
@@ -25,7 +25,7 @@
   <div class="mnav" id="mnav" hidden>
     <div class="wrap">
       <p class="mnav-h">Games</p>
-      {% for g in site.data.games %}<a class="dd-game" href="{{ g.url }}"><img src="{{ g.icon }}" alt="" width="44" height="44"><span><b>{{ g.name }}</b><small class="{{ g.status }}">{% if g.status == "out" %}Out now{% else %}Coming soon{% endif %}</small></span></a>
+      {% for g in site.data.games %}<a class="dd-game" href="{{ g.url }}"><img src="{{ g.icon }}" alt="" width="44" height="44"><span><b>{{ g.name }}</b><small class="{{ g.status }}">{% if g.new %}<b class="new">NEW</b> Live now{% elsif g.status == "out" %}Out now{% else %}Coming soon{% endif %}</small></span></a>
       {% endfor %}
       <a class="mnav-link" href="/#community">Community</a>
       {% for g in site.data.games %}<details class="mnav-group"><summary>{{ g.name }}: support</summary>{% for d in g.docs %}<a href="{{ g.url }}{{ d.file }}">{{ d.title }}</a>{% endfor %}</details>

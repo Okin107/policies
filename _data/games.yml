@@ -37,10 +37,14 @@
   splash: /IdleAdventureChampions/assets/splash.jpg
   logo: /IdleAdventureChampions/assets/logo.png
   logo_size: [1200, 346]
-  status: soon
+  status: out
+  # Just launched: a NEW tag beside "Live now" (home card, menu, game page). Remove once it is old news.
+  new: true
   taps: https://champions.phmn-solutions.com/erp/api/site/store-tap
   short: Recruit heroes, build your squad and battle across the realms.
-  media_sub: The screens at a glance. A trailer follows at launch.
+  apple: https://apps.apple.com/us/app/idle-adventure-champions/id6807158171
+  google: https://play.google.com/store/apps/details?id=com.phmn.idleadventurechampions&referrer=utm_source%3Dwebsite%26utm_medium%3Dsite
+  media_sub: The screens at a glance.
   cover: /IdleAdventureChampions/assets/shots/03.jpg
   cover_label: Battle
   shots:

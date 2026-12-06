@@ -7,7 +7,7 @@ layout: base
 <img class="far f1" src="/IdleAdventure/assets/scene/far_island_1.png" alt="" aria-hidden="true"><img class="far f2" src="/IdleAdventure/assets/scene/far_island_3.png" alt="" aria-hidden="true"><img class="far f3" src="/IdleAdventure/assets/scene/far_island_2.png" alt="" aria-hidden="true"><img class="far f4" src="/IdleAdventure/assets/scene/far_island_1.png" alt="" aria-hidden="true">{% endif %}
 <section class="game-hero"{% if g.theme != "ia" %} style="--splash:url('{{ g.splash }}')"{% endif %}>
   <div class="wrap">
-    <span class="pill {{ g.status }}">{% if g.status == "out" %}Out now on iOS and Android{% else %}Coming soon{% endif %}</span>
+    <span class="pill {{ g.status }}">{% if g.new %}<b class="new">NEW</b> Live now on iOS and Android{% elsif g.status == "out" %}Out now on iOS and Android{% else %}Coming soon{% endif %}</span>
     <h1 class="game-logo"><img src="{{ g.logo }}" alt="{{ g.name }}" width="{{ g.logo_size[0] }}" height="{{ g.logo_size[1] }}"></h1>
     {% if g.theme == "ia" %}<img class="hero-island" src="/IdleAdventure/assets/scene/island.png" alt="" width="128" height="192">{% endif %}
     <p class="lede">{{ page.lede }}</p>
