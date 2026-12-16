@@ -59,7 +59,8 @@ a { color: inherit; text-decoration: none; }
 .dd.open .dd-btn::after { transform: translateY(0) rotate(225deg); }
 .dd-menu { position: absolute; top: calc(100% + 10px); left: 50%; transform: translate(-50%, 6px); min-width: 300px; padding: 10px; background: var(--card); border: 1px solid var(--line-2); border-radius: 18px; box-shadow: 0 24px 60px rgba(0,0,0,.5); opacity: 0; visibility: hidden; transition: opacity .18s, transform .18s, visibility .18s; }
 .dd.open .dd-menu { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
-.dd-wide { display: grid; grid-template-columns: repeat(3, minmax(170px, 1fr)); gap: 6px 14px; min-width: 620px; padding: 18px; }
+.dd-wide { display: grid; grid-template-columns: repeat(4, minmax(150px, 1fr)); gap: 6px 14px; min-width: 760px; padding: 18px; left: auto; right: 0; transform: translateY(6px); }
+.dd.open .dd-wide { transform: translateY(0); }
 .dd-col h6 { margin: 0 0 6px; font-size: 12px; letter-spacing: .6px; text-transform: uppercase; color: var(--muted); }
 .dd-col a { display: block; padding: 7px 10px; margin: 0 -10px; border-radius: 10px; color: #d9e3ea; font-size: 14px; }
 .dd-col a:hover { background: rgba(255,255,255,.06); color: #fff; }
@@ -68,7 +69,7 @@ a { color: inherit; text-decoration: none; }
 .dd-game img { width: 44px; height: 44px; border-radius: 12px; flex: none; }
 .dd-game b { display: block; font-size: 15px; line-height: 1.25; }
 .dd-game small { font-size: 12px; font-weight: 700; }
-small.out { color: #7fd67a; } small.soon { color: #ff9a92; }
+small.out { color: #7fd67a; } small.soon { color: #ff9a92; } small.coming { color: #c9a4ff; }
 /* A just-launched game's NEW tag (games.yml new: true), inside its "Live now" pill or menu line */
 b.new { display: inline-block; margin-right: 6px; padding: 0 7px; border-radius: 5px; background: #f2c14e; color: #3a1d00; font-size: .8em; font-weight: 900; letter-spacing: .5px; line-height: 1.5; vertical-align: 1px; }
 .burger { display: none; margin-left: auto; width: 44px; height: 44px; border-radius: 12px; background: rgba(255,255,255,.07); border: 0; cursor: pointer; flex-direction: column; align-items: center; justify-content: center; gap: 5px; }
@@ -111,13 +112,17 @@ body.menu-open { overflow: hidden; }
 .game-card .title { display: flex; align-items: center; gap: 16px; margin-top: -36px; position: relative; }
 .game-card .title img { width: 88px; height: 88px; border-radius: 22px; border: 4px solid var(--card); flex: none; background: var(--card); }
 .game-card .title > div { padding-top: 34px; }
-.game-card h3 { margin: 0; font-size: 27px; line-height: 1.1; color: var(--gold-light); }
+.game-card h2, .game-card h3 { margin: 0; font-size: 27px; line-height: 1.1; color: var(--gold-light); }
 .game-card p { color: #c8d3dc; margin: 14px 0 18px; }
 .game-card .more { margin-top: auto; padding-top: 14px; color: var(--teal-light); font-weight: 750; font-size: 15px; }
 .game-card .more::after { content: " →"; }
 .pill { display: inline-block; padding: 3px 12px; border-radius: 999px; font-size: 13px; font-weight: 800; }
 .pill.out { background: rgba(63,157,60,.16); color: #8fe08a; border: 1px solid rgba(143,224,138,.38); }
 .pill.soon { background: rgba(226,70,62,.15); color: #ffa29b; border: 1px solid rgba(255,162,155,.38); }
+/* status coming (games.yml launch): a badge where the store buttons will go, not a button */
+.soon-badge { flex: 1 1 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 56px; padding: 8px 16px; border-radius: 14px; background: rgba(154,92,240,.14); border: 1px solid rgba(184,118,255,.45); color: #efe3ff; font: 400 22px/1.1 "Lilita", sans-serif; letter-spacing: .3px; text-align: center; }
+.soon-badge b { font-weight: 400; }
+.soon-badge small { font: 700 10px/1.4 -apple-system, BlinkMacSystemFont, sans-serif; letter-spacing: .4px; text-transform: uppercase; color: #c9a4ff; }
 
 /* Store buttons */
 .stores { display: flex; gap: 10px; flex-wrap: wrap; }
@@ -221,7 +226,7 @@ body.menu-open { overflow: hidden; }
 
 /* Footer */
 .site-footer { border-top: 1px solid var(--line); background: #080c10; padding: 56px 0 34px; margin-top: 20px; }
-.foot-grid { display: grid; grid-template-columns: 1.5fr 1fr 1.1fr 1.1fr .9fr; gap: 28px; }
+.foot-grid { display: grid; grid-template-columns: 1.4fr repeat(4, 1fr) .8fr; gap: 24px; }
 .foot-brand img { height: 52px; width: auto; display: block; }
 .foot-brand p { color: var(--muted); font-size: 14px; max-width: 280px; margin: 14px 0 0; }
 .site-footer h6 { margin: 0 0 12px; font-size: 12px; letter-spacing: .6px; text-transform: uppercase; color: var(--muted); }
@@ -229,6 +234,7 @@ body.menu-open { overflow: hidden; }
 .site-footer .foot-grid a:not(.soc):hover { color: #fff; }
 .foot-legal { margin: 36px 0 0; padding-top: 22px; border-top: 1px solid var(--line); color: #6d7d8b; font-size: 13px; }
 
+@media (max-width: 1100px) and (min-width: 901px) { .dd-wide { grid-template-columns: repeat(2, minmax(150px, 1fr)); min-width: 380px; } }
 /* Tablet */
 @media (max-width: 1020px) {
   .values { grid-template-columns: repeat(2, 1fr); }
@@ -280,18 +286,14 @@ body.menu-open { overflow: hidden; }
 .intro h1 { font-size: clamp(30px, 3.6vw, 46px); line-height: 1.05; margin: 12px 0 6px; }
 .intro p { margin: 0; color: var(--muted); font-size: 17px; }
 .intro .ticks { margin: 0; justify-content: flex-end; }
-.showcase { display: grid; grid-template-columns: 1.65fr 1fr; gap: 22px; padding-bottom: 60px; }
-.feat { display: grid; grid-template-columns: 1.1fr 1fr; background: var(--card); border: 1px solid var(--line); border-radius: 26px; overflow: hidden; box-shadow: 0 26px 60px rgba(0,0,0,.4); transition: transform .2s, border-color .2s; }
-.feat:hover, .showcase .game-card:hover { transform: translateY(-4px); border-color: var(--line-2); }
-.feat .art { position: relative; display: block; min-height: 430px; background: #6cc0f0 url('/IdleAdventure/assets/hero.jpg') center 52% / cover no-repeat; -webkit-mask-image: linear-gradient(90deg, #000 70%, transparent); mask-image: linear-gradient(90deg, #000 70%, transparent); }
-.feat .art img { position: absolute; left: 50%; top: 46%; transform: translate(-50%, -50%); width: 80%; height: auto; image-rendering: pixelated; filter: drop-shadow(0 10px 24px rgba(0,0,0,.45)); }
-.feat .info { display: flex; flex-direction: column; justify-content: center; padding: 30px 30px 28px 8px; }
-.feat .info .icon { width: 72px; height: 72px; border-radius: 18px; margin-bottom: 14px; }
-.feat h2 { margin: 8px 0; font-size: 36px; line-height: 1.05; color: var(--gold-light); }
-.feat p { color: #c8d3dc; margin: 0 0 20px; }
-.feat .more, .showcase .game-card .more { margin-top: 16px; color: var(--teal-light); font-weight: 750; }
-.feat .more::after { content: " →"; }
-.showcase .game-card .title img { width: 78px; height: 78px; border-radius: 20px; }
+.games { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; padding-bottom: 60px; }
+.games .game-card .title img { width: 78px; height: 78px; border-radius: 20px; }
+.games .game-card h2 { font-size: 25px; }
+.games .stores { gap: 8px; margin-top: auto; }
+.games .game-card .more { margin-top: 0; }
+.games .store { flex-basis: 120px; padding: 8px 10px; font-size: 15px; gap: 8px; }
+.games .store span { white-space: nowrap; }
+.games .store svg { width: 20px; height: 20px; }
 
 /* ===== Shared media gallery (video + screenshots, never cropped) ===== */
 .media { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 30px; align-items: start; }
@@ -368,7 +370,7 @@ body.menu-open { overflow: hidden; }
 
 /* ===== Responsive for the new parts ===== */
 @media (max-width: 1020px) {
-  .showcase { grid-template-columns: 1fr; }
+  .games { grid-template-columns: minmax(0, 560px); justify-content: center; }
   .media { grid-template-columns: 240px minmax(0, 1fr); }
   .shots, .shots[style*="--n:9"], .shots[style*="--n:10"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
@@ -376,12 +378,6 @@ body.menu-open { overflow: hidden; }
   .intro { padding: 22px 0 14px; }
   .intro h1 { font-size: 30px; }
   .intro .ticks { display: none; }
-  .feat { grid-template-columns: 1fr; }
-  .feat .art { min-height: 200px; -webkit-mask-image: linear-gradient(180deg, #000 70%, transparent); mask-image: linear-gradient(180deg, #000 70%, transparent); }
-  .feat .art img { width: 72%; top: 50%; }
-  .feat .info { padding: 4px 18px 20px; }
-  .feat .info .icon { display: none; }
-  .feat h2 { font-size: 28px; }
   .media { grid-template-columns: 1fr; }
   .phone { width: 240px; margin: 0 auto; }
   .shots, .shots[style*="--n:9"], .shots[style*="--n:10"] { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 16px; padding: 12px 16px 20px; margin: 0 -16px; scroll-padding: 0 16px; scrollbar-width: none; }
@@ -415,3 +411,49 @@ body.menu-open { overflow: hidden; }
   .theme-ia .game-hero .stores { justify-content: center; margin: 22px auto 0; }
   .theme-ia .game-hero .hero-island { width: 200px; margin: 18px auto -10px; }
 }
+
+/* ===== Gemfall theme: the game's own UI (navy panels, two-tone Lilita lettering, gem-cut keys, Nunito 800 body) ===== */
+@font-face { font-family: "Nunito"; src: url("/assets/fonts/Nunito-ExtraBold.woff") format("woff"); font-weight: 800; font-display: swap; }
+.theme-gf { --gf-rim: #2a3d78; --gf-rim-light: #4a64b0; --gf-face: #15224a; --gf-face-2: #101a3b; --gf-well: #0a1230; --gf-cream: #fff1d2; --gf-muted: #a3b2db;
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 800;
+  background: radial-gradient(1100px 520px at 50% 0%, rgba(154,92,240,.16), transparent 70%), linear-gradient(180deg, #141d44, #0b1230 60%, #090f28); }
+/* Two-tone lettering: hard split a little under the middle of each line, a fine see-through edge and a soft drop (never a thick outline) */
+.theme-gf .sec-title, .theme-gf .card h3, .theme-gf .mode b, .theme-gf .band .big, .theme-gf .soon-badge b {
+  font-family: "Lilita", sans-serif; font-weight: 400; line-height: 1.12; color: transparent; -webkit-background-clip: text; background-clip: text;
+  background-image: linear-gradient(180deg, #ffffff 0 55%, #d6dae6 55% 100%); background-size: 100% 1.12em; background-repeat: repeat-y;
+  filter: drop-shadow(0 0 .03em rgba(10,18,48,.85)) drop-shadow(0 .06em 0 rgba(5,9,28,.55)); }
+.theme-gf .sec-title, .theme-gf .card h3, .theme-gf .band .big, .theme-gf .soon-badge b { background-image: linear-gradient(180deg, #ffd11b 0 55%, #f77d00 55% 100%);
+  filter: drop-shadow(0 0 .03em rgba(138,61,0,.9)) drop-shadow(0 .06em 0 rgba(5,9,28,.55)); }
+.theme-gf .game-hero::after { background: linear-gradient(180deg, rgba(11,18,48,.15) 0%, rgba(11,18,48,.62) 55%, #141d44 100%); }
+.theme-gf .game-hero::before { background-position: center 30%; }
+.theme-gf .game-logo { max-width: 520px; }
+.theme-gf .lede { color: var(--gf-cream); text-shadow: 0 2px 10px rgba(5,9,28,.8); }
+.theme-gf .section-tint { background: none; }
+/* Panel title: gold lettering on the lip between two carved rules */
+.theme-gf .sec-title { display: flex; align-items: center; gap: 18px; margin: 0; font-size: clamp(30px, 3.6vw, 42px); }
+.theme-gf .sec-title::before, .theme-gf .sec-title::after { content: ""; flex: 1; height: 4px; border-radius: 2px; background: linear-gradient(180deg, #070c24 0 50%, var(--gf-rim-light) 50% 100%); }
+.theme-gf .sub { color: var(--gf-muted); text-align: center; margin-top: 12px; }
+/* Panels: navy face, rim with a light top edge; values sit in sunken wells */
+.theme-gf .card { background: linear-gradient(180deg, var(--gf-face), var(--gf-face-2)); border: 3px solid var(--gf-rim); border-top-color: var(--gf-rim-light); border-radius: 18px;
+  box-shadow: inset 0 2px 0 rgba(255,255,255,.06), 0 6px 0 #070c24, 0 20px 40px rgba(0,0,0,.4); }
+.theme-gf .card h3 { font-size: 26px; margin: 12px 0 8px; }
+.theme-gf .info-grid h3 { margin-top: 0; }
+.theme-gf .card p, .theme-gf .mode span, .theme-gf .info-grid p { color: var(--gf-cream); font-weight: 800; }
+.theme-gf .mode span { color: var(--gf-muted); }
+.theme-gf .mode b { font-size: 21px; margin-bottom: 2px; }
+.theme-gf .mode .emo, .theme-gf .feature .emo { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 14px; background: var(--gf-well); box-shadow: inset 0 3px 6px rgba(0,0,0,.55), inset 0 -1px 0 rgba(74,100,176,.4); font-size: 26px; }
+.theme-gf .links a { color: #ffd11b; }
+.theme-gf .links a:hover { color: #fff; }
+/* Phone frame + shots: a raised navy rim like the game's panels */
+.theme-gf .phone { padding: 8px; border-radius: 30px; background: linear-gradient(180deg, var(--gf-rim-light), var(--gf-rim) 30%, #1a2756); box-shadow: 0 8px 0 #070c24, 0 28px 60px rgba(0,0,0,.5); }
+.theme-gf .phone video { border-radius: 23px; }
+.theme-gf .phone .sound { background: #3b82d9; border-radius: 10px; box-shadow: 0 4px 0 #1f4f94; clip-path: polygon(8px 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%, 0 8px); }
+.theme-gf .shot { border: 3px solid var(--gf-rim); border-top-color: var(--gf-rim-light); border-radius: 16px; box-shadow: 0 5px 0 #070c24, 0 16px 34px rgba(0,0,0,.4); }
+/* Coming badge: read = sunken, so it sits in a well (only keys you can press stand up on a lip) */
+.theme-gf .soon-badge { flex: none; display: inline-flex; min-width: 300px; padding: 12px 28px 14px; border-radius: 16px; border: 0; font-size: 30px;
+  background: var(--gf-well); box-shadow: inset 0 4px 10px rgba(0,0,0,.6), inset 0 -2px 0 rgba(74,100,176,.45), 0 0 0 3px var(--gf-rim), 0 0 0 4px #070c24; }
+.theme-gf .soon-badge small { color: var(--gf-muted); font-family: "Nunito", sans-serif; font-weight: 800; font-size: 12px; letter-spacing: .8px; }
+.theme-gf .game-hero .stores { justify-content: center; }
+.theme-gf .band { background: radial-gradient(700px 260px at 50% 50%, rgba(154,92,240,.18), transparent 70%); }
+.theme-gf .band .big { color: transparent; }
+@media (max-width: 720px) { .theme-gf .game-hero::after { background: linear-gradient(180deg, rgba(11,18,48,.4) 0%, rgba(11,18,48,.78) 45%, #141d44 100%); } }

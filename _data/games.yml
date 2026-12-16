@@ -62,3 +62,35 @@
     - {file: account-deletion, title: Account and data deletion}
     - {file: refund-policy, title: Refund policy}
     - {file: attributions, title: Attributions}
+- key: GemfallChampions
+  name: Gemfall Champions
+  url: /GemfallChampions/
+  icon: /assets/gemfall_icon.png
+  banner: /assets/gemfall_banner.jpg
+  theme: gf
+  splash: /GemfallChampions/assets/splash.jpg
+  logo: /GemfallChampions/assets/logo.png
+  logo_size: [956, 399]
+  # coming = no store buttons, a "Coming <launch>" badge instead. At release: status out, add apple + google (+ taps), drop launch.
+  status: coming
+  launch: January 2027
+  genre: ["Puzzle game", "Role-playing game"]
+  short: Match gems to power up your heroes, unleash their skills and battle through a world of chapters, towers and arenas.
+  media_sub: A 28 second look, then the screens.
+  video: /GemfallChampions/assets/trailer.mp4
+  poster: /GemfallChampions/assets/trailer-poster.jpg
+  shots:
+    - {src: /GemfallChampions/assets/shots/01.jpg, alt: "Battle on the gem board in the crystal caves"}
+    - {src: /GemfallChampions/assets/shots/02.jpg, alt: "Hana's Ultimate is ready in the lava fields"}
+    - {src: /GemfallChampions/assets/shots/03.jpg, alt: "Your heroes and team power"}
+    - {src: /GemfallChampions/assets/shots/04.jpg, alt: "Summon heroes from the Dawn Guard"}
+    - {src: /GemfallChampions/assets/shots/05.jpg, alt: "Campaign map, Chapter 2"}
+    - {src: /GemfallChampions/assets/shots/06.jpg, alt: "Arena opponents and your defence"}
+    - {src: /GemfallChampions/assets/shots/07.jpg, alt: "The Tower, floor by floor"}
+    - {src: /GemfallChampions/assets/shots/08.jpg, alt: "Mateo's skills and level up"}
+    - {src: /GemfallChampions/assets/shots/09.jpg, alt: "A special gem on the board at the portal ruins"}
+    - {src: /GemfallChampions/assets/shots/10.jpg, alt: "Daily quests"}
+  docs:
+    - {file: privacy-policy, title: Privacy policy}
+    - {file: account-deletion, title: Account and data deletion}
+    - {file: attributions, title: Attributions}

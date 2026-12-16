@@ -16,4 +16,6 @@ defaults:
     values: {layout: doc, game: IdleAdventure}
   - scope: {path: "IdleAdventureChampions"}
     values: {layout: doc, game: IdleAdventureChampions}
+  - scope: {path: "GemfallChampions"}
+    values: {layout: doc, game: GemfallChampions}
 email: support@phmn-solutions.com
