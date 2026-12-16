@@ -23,7 +23,7 @@ Connections reach the servers through Cloudflare. Your IP address is used only i
 
 **In-App Purchases**
 
-The Application offers optional in-app purchases processed entirely through Apple's App Store or Google Play Store, depending on your platform. The Service Provider receives a record of each purchase from the store (see Purchase records above), but never your payment information, credit card details, or store account credentials. All payment processing is handled by Apple or Google in accordance with their respective privacy policies.
+The Application offers optional in-app purchases processed entirely through Apple's App Store or Google Play Store, depending on your platform. The Service Provider receives a record of each purchase from the store (see Purchase records above), but never your payment information, credit card details, or store account credentials. All payment processing is handled by Apple or Google in accordance with their respective privacy policies. If you ask Apple for a refund, Apple may ask the Service Provider about that purchase. The Service Provider then tells Apple whether the item was delivered and used, together with general facts about your account (how long it has existed, about how much you have played, and how much has been bought and refunded on it), so Apple can decide on the refund. Nothing else is shared, and Apple uses it only for that decision.
 
 **Third Party Access**
 
