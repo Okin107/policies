@@ -6,9 +6,9 @@ exclude: [README.md, LICENSE]
 plugins: [jekyll-sitemap]
 # Public profiles (structured data sameAs, the social links)
 socials:
-  - https://www.tiktok.com/@idle_adventure_games
-  - https://www.instagram.com/idle_adventure_games
-  - https://www.youtube.com/@idle_adventure_games
+  - https://www.tiktok.com/@phmn_games
+  - https://www.instagram.com/phmn_games
+  - https://www.youtube.com/@phmn_games
 defaults:
   - scope: {path: "googleb15fdb148dc78126.html"}
     values: {sitemap: false}
