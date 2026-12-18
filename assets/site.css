@@ -457,3 +457,5 @@ body.menu-open { overflow: hidden; }
 .theme-gf .band { background: radial-gradient(700px 260px at 50% 50%, rgba(154,92,240,.18), transparent 70%); }
 .theme-gf .band .big { color: transparent; }
 @media (max-width: 720px) { .theme-gf .game-hero::after { background: linear-gradient(180deg, rgba(11,18,48,.4) 0%, rgba(11,18,48,.78) 45%, #141d44 100%); } }
+.beta-join { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0; }
+.prose .beta-join a.btn { color: #2a1804; text-decoration: none; }

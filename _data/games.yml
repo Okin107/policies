@@ -91,6 +91,7 @@
     - {src: /GemfallChampions/assets/shots/09.jpg, alt: "A special gem on the board at the portal ruins"}
     - {src: /GemfallChampions/assets/shots/10.jpg, alt: "Daily quests"}
   docs:
+    - {file: closed-beta, title: Closed beta}
     - {file: privacy-policy, title: Privacy policy}
     - {file: account-deletion, title: Account and data deletion}
     - {file: attributions, title: Attributions}
