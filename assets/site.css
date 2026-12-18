@@ -459,3 +459,4 @@ body.menu-open { overflow: hidden; }
 @media (max-width: 720px) { .theme-gf .game-hero::after { background: linear-gradient(180deg, rgba(11,18,48,.4) 0%, rgba(11,18,48,.78) 45%, #141d44 100%); } }
 .beta-join { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0; }
 .prose .beta-join a.btn { color: #2a1804; text-decoration: none; }
+.beta-cta { flex: 1 1 100%; min-height: 52px; font-size: 17px; }
