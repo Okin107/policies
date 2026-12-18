@@ -31,10 +31,15 @@ No email app on this device? Write to [{{ site.email }}](mailto:{{ site.email }}
 2. Open it on your phone, signed in to the same Google account, and tap **Become a tester**.
 3. Install Gemfall Champions from Google Play. Updates come through Google Play as usual.
 
+## Purchases in the beta
+
+- **iPhone and iPad:** in-app purchases don't work in the beta.
+- **Android:** in-app purchases work and are real purchases. Everything you buy is kept and moved to your account when the game launches.
+
 ## Good to know
 
 - Test builds can have bugs, and things change between builds.
-- Your beta progress may be reset before launch.
+- Your beta progress may be reset before launch. Your Android purchases are not lost: they come back to your account at launch.
 - Found a bug or have an idea? Tell me on the [Discord server]({{ site.discord }}).
 - You can leave any time: delete the app, or on iPhone tap **Stop Testing** in TestFlight.
 - I only use your email address to add you as a tester. More in the [privacy policy](/GemfallChampions/privacy-policy).
