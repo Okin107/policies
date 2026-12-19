@@ -8,7 +8,7 @@
       </div>
       <div><h6>Games</h6>{% for g in site.data.games %}<a href="{{ g.url }}">{{ g.name }}</a>{% endfor %}</div>
       {% for g in site.data.games %}<div><h6>{{ g.name }}</h6>{% for d in g.docs %}<a href="{{ g.url }}{{ d.file }}">{{ d.title }}</a>{% endfor %}</div>{% endfor %}
-      <div><h6>Company</h6><a href="/impressum/">Impressum</a>{% if site.email %}<a href="mailto:{{ site.email }}">Contact</a>{% endif %}<a href="{{ site.discord }}">Discord</a></div>
+      <div><h6>Company</h6><a href="/impressum/">Impressum</a><a href="/contact/">Contact</a><a href="{{ site.discord }}">Discord</a></div>
     </div>
     <p class="foot-legal">© {{ site.time | date: "%Y" }} PHMN Software (PHMN Games) · Brand logos from Simple Icons (CC0). TikTok, Instagram, YouTube and Discord are trademarks of their owners.</p>
   </div>
