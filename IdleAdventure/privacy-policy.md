@@ -9,12 +9,25 @@ The Application collects the following information when you use it:
 *   **Account information:** When you register an account, the Application collects your chosen username and a hashed version of your password. Your password is never stored in plain text.
 *   **Sign-in information:** If you choose to link a Google or Apple account, the Application receives a unique account identifier from that provider, which lets you sign in to your account with it. Depending on what you allow on the provider's sign-in screen, this may include the email address on that account. If you use Apple's "Hide My Email", only the relay address Apple gives us is received. The Application never sees or stores your Google or Apple password.
 *   **Game progress:** Your gameplay data (including stage progress, currencies, companions, artifacts, achievements, and other in-game state) is stored locally on your device and synced to our servers for cloud save functionality.
-*   **Device information:** The Application collects your device model, operating system and version, screen resolution, and language/locale. This information helps the Service Provider understand what devices players use and debug issues.
+*   **Device information:** The Application collects your device model, operating system and version, screen resolution, language/locale and the region set on your device. This information helps the Service Provider understand what devices players use and debug issues.
+*   **Device identifier:** The Application collects the identifier your phone's system gives this app (on iOS the "identifier for vendor", on Android the app's device ID). It is not an advertising ID and is never used for advertising or tracking. It is used to prevent fraud (for example, spotting a banned player's new accounts on the same device) and to tell which accounts belong together when you ask support to recover or merge an account.
+*   **Crash reports:** If the game hits an error, it sends a short error report (the error message, where in the game's code it happened, the game version and the platform) with your account ID. Crash reports are deleted automatically after 30 days.
 *   **Leaderboard data:** If you register an account, your username, world, and max stage may be displayed publicly on the in-game leaderboards, and your username is shown to other players in guilds and Dungeons.
 *   **Purchase records:** When you buy something, the store's transaction number, the product, the purchase date and its refund status are stored with your account ID, so purchases can be checked, restored and refunded.
 *   **Anti-cheat:** Game progress is checked on our servers. Suspected cheating is recorded as strikes or bans with your account ID.
+*   **Player reports:** If you report a guild or a player, the report (who reported, what was reported and when) is stored so it can be reviewed.
 
 The Application does not collect your precise location, phone number, or any other personal contact information. An email address is received only if you link a Google or Apple account and allow it on their sign-in screen.
+
+**Your Rights under the GDPR (European Economic Area, UK and Switzerland)**
+
+The Service Provider processes your information on these legal bases:
+
+*   **Contract:** to provide the game you asked for: your account, cloud saves, leaderboards, guilds, purchases and support.
+*   **Legitimate interest:** to keep the game fair and safe: anti-cheat checks, fraud prevention with the device identifier, crash reports and player reports.
+*   **Legal obligation:** to keep purchase records for as long as tax and accounting law requires.
+
+You have the right to access the data held about you, to get a copy of it (data portability), to have it corrected, to have it deleted, to restrict its use and to object to processing based on legitimate interest. To use any of these rights, email support@phmn-solutions.com with your Account ID or username; the Service Provider answers within one month. You can delete your account yourself at any time in the game (see Opt-Out Rights below). You also have the right to lodge a complaint with a data protection supervisory authority, in particular in the country where you live or work.
 
 **In-App Purchases**
 
@@ -22,7 +35,7 @@ The Application offers optional in-app purchases processed entirely through Appl
 
 **Third Party Access**
 
-Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service.
+The Application uses no advertising or analytics services and sells no data. Your data is shared only with the services below, which run the Application for the Service Provider.
 
 The Application utilises the following third-party services:
 
@@ -64,7 +77,7 @@ The Service Provider is concerned about safeguarding the confidentiality of your
 
 This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
 
-This privacy policy is effective as of 2026-12-04.
+This privacy policy is effective as of 2026-12-05.
 
 **Your Consent**
 
