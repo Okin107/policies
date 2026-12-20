@@ -12,20 +12,38 @@ layout: base
     {% if g.theme == "ia" %}<img class="hero-island" src="/IdleAdventure/assets/scene/island.png" alt="" width="128" height="192">{% endif %}
     <p class="lede">{{ page.lede }}</p>
     {% include stores.html game=g %}
+    {% if g.perks %}<ul class="ticks perks">{% for p in g.perks %}<li>{{ p }}</li>{% endfor %}</ul>{% endif %}
   </div>
 </section>
-{% if g.shots %}<section class="section media-sec">
+{% if g.shots %}{% assign store = g.url | append: "assets/store/" %}<section class="section media-sec">
   <div class="wrap">
     <h2 class="sec-title">See it in action</h2>
     <p class="sub">{{ g.media_sub }}</p>
     <div class="media">
-      <div class="phone">
-        {% if g.video %}<video class="trailer" src="{{ g.video }}" poster="{{ g.poster }}" muted loop playsinline preload="metadata" aria-label="{{ g.name }} trailer"></video>
-        <button class="sound" type="button" aria-label="Turn sound on">🔇</button>
-        {% else %}<img class="cover" src="{{ g.cover }}" alt="{{ g.cover_label }}" loading="lazy"><span class="cover-label">{{ g.cover_label }}</span>{% endif %}
+      <div class="player">
+        {% assign v0 = g.videos | first %}<div class="phone" style="aspect-ratio:{{ g.video_ratio }}">
+          <video class="trailer" src="{{ v0.src }}" poster="{{ v0.poster }}" muted loop playsinline preload="metadata" aria-label="{{ g.name }} trailer"></video>
+          <button class="sound" type="button" aria-label="Turn sound on">🔇</button>
+        </div>
+        {% if g.videos.size > 1 %}<div class="vtabs" role="group" aria-label="Pick a video">{% for v in g.videos %}<button type="button" class="vtab{% if forloop.first %} on{% endif %}" data-src="{{ v.src }}" data-poster="{{ v.poster }}" aria-pressed="{{ forloop.first }}">{{ v.label }}</button>{% endfor %}</div>{% endif %}
       </div>
-      <div class="shots" style="--n:{{ g.shots | size }}">
-        {% for s in g.shots %}<figure class="shot"><img src="{{ s.src }}" alt="{{ s.alt }}" width="480" height="1043" loading="lazy"></figure>{% endfor %}
+      <div class="shots" style="--n:{{ g.shots | size }}" data-lb>
+        {% for s in g.shots %}<figure class="shot"><a href="{{ store }}phone-{{ s.n }}.webp" data-lb-item data-alt="{{ s.alt }}"><img src="{{ store }}phone-{{ s.n }}.webp" alt="{{ s.alt }}" width="720" height="1564" loading="lazy"></a></figure>{% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section tablet-sec">
+  <div class="wrap">
+    <h2 class="sec-title">Made for tablets too</h2>
+    <p class="sub">{{ g.tablet_sub }}</p>
+    {% assign t0 = g.shots | first %}<div class="tablet-show" data-lb>
+      <div class="tablet">
+        <a class="tablet-main" href="{{ store }}tab-{{ t0.n }}.webp" data-lb-item data-alt="{{ t0.alt }}"><img src="{{ store }}tab-{{ t0.n }}.webp" alt="{{ t0.alt }}, on a tablet" width="1600" height="1200" loading="lazy"></a>
+        <button class="tnav prev" type="button" aria-label="Previous screen">‹</button><button class="tnav next" type="button" aria-label="Next screen">›</button>
+      </div>
+      <div class="tthumbs" style="--cols:{% if g.shots.size > 8 %}5{% else %}4{% endif %}">
+        {% for s in g.shots %}<button type="button" class="tthumb{% if forloop.first %} on{% endif %}" data-full="{{ store }}tab-{{ s.n }}.webp" data-alt="{{ s.alt }}" aria-label="Show on the tablet: {{ s.alt }}" aria-pressed="{{ forloop.first }}"><img src="{{ store }}tab-{{ s.n }}-s.webp" alt="" width="400" height="300" loading="lazy"></button>{% endfor %}
       </div>
     </div>
   </div>

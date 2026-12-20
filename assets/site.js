@@ -73,6 +73,85 @@
   });
 })();
 
+// Game page video picker: swaps the trailer in the phone frame (keeps sound on or off as it was)
+(function () {
+  document.querySelectorAll('.player').forEach(function (pl) {
+    var v = pl.querySelector('video.trailer');
+    var tabs = pl.querySelectorAll('.vtab');
+    tabs.forEach(function (t) {
+      t.addEventListener('click', function () {
+        if (t.classList.contains('on')) return;
+        tabs.forEach(function (o) { o.classList.toggle('on', o === t); o.setAttribute('aria-pressed', String(o === t)); });
+        v.poster = t.dataset.poster; v.src = t.dataset.src;
+        var p = v.play(); if (p && p.catch) p.catch(function () {});
+      });
+    });
+  });
+})();
+
+// Tablet showcase: thumbnails and arrows pick the big screen
+(function () {
+  document.querySelectorAll('.tablet-show').forEach(function (box) {
+    var main = box.querySelector('.tablet-main'), img = main.querySelector('img');
+    var thumbs = Array.prototype.slice.call(box.querySelectorAll('.tthumb')), at = 0;
+    function show(i) {
+      at = (i + thumbs.length) % thumbs.length;
+      var t = thumbs[at];
+      thumbs.forEach(function (o) { o.classList.toggle('on', o === t); o.setAttribute('aria-pressed', String(o === t)); });
+      img.src = t.dataset.full; img.alt = t.dataset.alt + ', on a tablet';
+      main.href = t.dataset.full; main.dataset.alt = t.dataset.alt;
+    }
+    thumbs.forEach(function (t, i) { t.addEventListener('click', function () { show(i); }); });
+    box.querySelector('.tnav.prev').addEventListener('click', function () { show(at - 1); });
+    box.querySelector('.tnav.next').addEventListener('click', function () { show(at + 1); });
+    box._items = function () { return thumbs.map(function (t) { return { src: t.dataset.full, alt: t.dataset.alt }; }); };
+    box._at = function () { return at; };
+  });
+})();
+
+// Screen viewer: tap a screen to see the whole of it, then step through its set (arrows, keys, swipe)
+(function () {
+  var groups = document.querySelectorAll('[data-lb]');
+  if (!groups.length) return;
+  var lb = document.createElement('div');
+  lb.className = 'lb'; lb.hidden = true;
+  lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true'); lb.setAttribute('aria-label', 'Screenshot viewer');
+  lb.innerHTML = '<img alt=""><p></p><button class="lb-x" type="button" aria-label="Close">✕</button>' +
+    '<button class="lb-prev" type="button" aria-label="Previous screen">‹</button><button class="lb-next" type="button" aria-label="Next screen">›</button>';
+  document.body.appendChild(lb);
+  var img = lb.querySelector('img'), cap = lb.querySelector('p'), items = [], at = 0, back = null;
+  function show(i) { at = (i + items.length) % items.length; img.src = items[at].src; img.alt = items[at].alt; cap.textContent = items[at].alt + '  (' + (at + 1) + ' of ' + items.length + ')'; }
+  function open(list, i, from) { items = list; back = from; show(i); lb.hidden = false; document.body.classList.add('lb-open'); lb.querySelector('.lb-x').focus(); }
+  function close() { lb.hidden = true; document.body.classList.remove('lb-open'); img.removeAttribute('src'); if (back) back.focus(); }
+  groups.forEach(function (g) {
+    g.addEventListener('click', function (e) {
+      var a = e.target.closest('[data-lb-item]');
+      if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      if (g._items) return open(g._items(), g._at(), a);
+      var all = Array.prototype.slice.call(g.querySelectorAll('[data-lb-item]'));
+      open(all.map(function (x) { return { src: x.getAttribute('href'), alt: x.dataset.alt }; }), all.indexOf(a), a);
+    });
+  });
+  lb.querySelector('.lb-x').addEventListener('click', close);
+  lb.querySelector('.lb-prev').addEventListener('click', function () { show(at - 1); });
+  lb.querySelector('.lb-next').addEventListener('click', function () { show(at + 1); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
+  document.addEventListener('keydown', function (e) {
+    if (lb.hidden) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowLeft') show(at - 1);
+    else if (e.key === 'ArrowRight') show(at + 1);
+  });
+  var x0 = null;
+  lb.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  lb.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 40) show(at + (dx < 0 ? 1 : -1));
+  });
+})();
+
 // The visit so far, in this tab only (sessionStorage: no cookie, gone when the tab closes, never sent anywhere but with a
 // store tap below): where it came from, the reel link it came with, the pages seen and when, the trailer played. A tab
 // quiet for 30 minutes starts a new visit.

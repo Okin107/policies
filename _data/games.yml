@@ -12,18 +12,24 @@
   short: Build your team, discover artifacts, prestige for permanent power and conquer the endless worlds.
   apple: https://apps.apple.com/us/app/idleadventure/id6769121473
   google: https://play.google.com/store/apps/details?id=com.pmn.idleadventure&referrer=utm_source%3Dwebsite%26utm_medium%3Dsite
-  media_sub: A 15 second look, then the screens.
-  video: /IdleAdventure/assets/trailer.mp4
-  poster: /IdleAdventure/assets/trailer-poster.jpg
+  media_sub: "Three short looks at the game, then the screens. Tap a screen to see it big."
+  video_ratio: "540 / 1170"
+  videos:
+    - {src: /IdleAdventure/assets/preview-1.mp4, poster: /IdleAdventure/assets/preview-1-poster.jpg, label: Gameplay}
+    - {src: /IdleAdventure/assets/preview-2.mp4, poster: /IdleAdventure/assets/preview-2-poster.jpg, label: Grow stronger}
+    - {src: /IdleAdventure/assets/preview-3.mp4, poster: /IdleAdventure/assets/preview-3-poster.jpg, label: Play your way}
+  tablet_sub: "Every screen has its own landscape layout for iPad and Android tablets: the battle on one side, your team and upgrades on the other. Register and your save follows you to any device."
+  perks: ["No ads", "No energy", "No timers", "Phone, tablet and foldable"]
+  # Store screens (captions burned in), from the SSD's App Store sets: assets/store/phone-NN.webp (720 wide), tab-NN.webp (iPad, 1600) + tab-NN-s.webp (400)
   shots:
-    - {src: /IdleAdventure/assets/shots/pixel-01.jpg, alt: "Battle at Thunder Peak"}
-    - {src: /IdleAdventure/assets/shots/pixel-02.jpg, alt: "Artifacts on the Sunny Beach"}
-    - {src: /IdleAdventure/assets/shots/pixel-03.jpg, alt: "Prestige"}
-    - {src: /IdleAdventure/assets/shots/pixel-04.jpg, alt: "Idle Progress while you were away"}
-    - {src: /IdleAdventure/assets/shots/pixel-05.jpg, alt: "Hero Mastery tree"}
-    - {src: /IdleAdventure/assets/shots/pixel-06.jpg, alt: "Leaderboard"}
-    - {src: /IdleAdventure/assets/shots/pixel-07.jpg, alt: "The Trials"}
-    - {src: /IdleAdventure/assets/shots/pixel-08.jpg, alt: "Achievements"}
+    - {n: "01", alt: "The idle RPG that's fair"}
+    - {n: "02", alt: "Climb the leaderboard"}
+    - {n: "03", alt: "Progress while you sleep"}
+    - {n: "04", alt: "Hire heroes to fight for you"}
+    - {n: "05", alt: "Unlock Hero Mastery"}
+    - {n: "06", alt: "Explore the Rune Temple"}
+    - {n: "07", alt: "Forge epic gear"}
+    - {n: "08", alt: "Conquer every world"}
   docs:
     - {file: privacy-policy, title: Privacy policy}
     - {file: account-deletion, title: Account and data deletion}
@@ -44,19 +50,24 @@
   short: Recruit heroes, build your squad and battle across the realms.
   apple: https://apps.apple.com/us/app/idle-adventure-champions/id6807158171
   google: https://play.google.com/store/apps/details?id=com.phmn.idleadventurechampions&referrer=utm_source%3Dwebsite%26utm_medium%3Dsite
-  media_sub: The screens at a glance.
-  cover: /IdleAdventureChampions/assets/shots/03.jpg
-  cover_label: Battle
+  media_sub: "A 30 second look, then the screens. Tap a screen to see it big."
+  video_ratio: "540 / 1170"
+  videos:
+    - {src: /IdleAdventureChampions/assets/preview-1.mp4, poster: /IdleAdventureChampions/assets/preview-1-poster.jpg, label: Gameplay}
+  tablet_sub: "On iPad and Android tablets the battle and the map get the whole width, with your deck right beside them. Sign in with Google or Apple to take your save to a new device."
+  perks: ["No ads", "No energy", "Auto Play", "Phone, tablet and foldable"]
+  # Store screens (captions burned in), from the SSD's App Store sets: assets/store/phone-NN.webp (720 wide), tab-NN.webp (iPad, 1600) + tab-NN-s.webp (400)
   shots:
-    - {src: /IdleAdventureChampions/assets/shots/01.jpg, alt: "Campaign map"}
-    - {src: /IdleAdventureChampions/assets/shots/02.jpg, alt: "Stage preview"}
-    - {src: /IdleAdventureChampions/assets/shots/04.jpg, alt: "Your deck"}
-    - {src: /IdleAdventureChampions/assets/shots/05.jpg, alt: "Hero card"}
-    - {src: /IdleAdventureChampions/assets/shots/06.jpg, alt: "Arena"}
-    - {src: /IdleAdventureChampions/assets/shots/07.jpg, alt: "Deckhouse draw"}
-    - {src: /IdleAdventureChampions/assets/shots/08.jpg, alt: "Observatory towers"}
-    - {src: /IdleAdventureChampions/assets/shots/09.jpg, alt: "Town"}
-    - {src: /IdleAdventureChampions/assets/shots/10.jpg, alt: "Leaderboard"}
+    - {n: "01", alt: "Collect heroes, conquer worlds"}
+    - {n: "02", alt: "Outplay enemy decks"}
+    - {n: "03", alt: "Epic card battles"}
+    - {n: "04", alt: "Build your dream deck"}
+    - {n: "05", alt: "Level up legendary heroes"}
+    - {n: "06", alt: "Brave the Wildlands"}
+    - {n: "07", alt: "Draw new champions"}
+    - {n: "08", alt: "Scale the towers"}
+    - {n: "09", alt: "Join a guild with friends"}
+    - {n: "10", alt: "Climb the leaderboard"}
   docs:
     - {file: privacy-policy, title: Privacy policy}
     - {file: account-deletion, title: Account and data deletion}
@@ -78,20 +89,24 @@
   beta: /GemfallChampions/closed-beta
   genre: ["Puzzle game", "Role-playing game"]
   short: Match gems to power up your heroes, unleash their skills and battle through a world of chapters, towers and arenas.
-  media_sub: A 28 second look, then the screens.
-  video: /GemfallChampions/assets/trailer.mp4
-  poster: /GemfallChampions/assets/trailer-poster.jpg
+  media_sub: "A 28 second look, then the screens. Tap a screen to see it big."
+  video_ratio: "9 / 16"
+  videos:
+    - {src: /GemfallChampions/assets/trailer.mp4, poster: /GemfallChampions/assets/trailer-poster.jpg, label: Gameplay}
+  tablet_sub: "On iPad and Android tablets the gem board and your team sit side by side, with room to breathe. Foldables get the same layout when open."
+  perks: ["No ads", "No energy", "Phone, tablet and foldable"]
+  # Store screens (captions burned in), from the SSD's App Store sets: assets/store/phone-NN.webp (720 wide), tab-NN.webp (iPad, 1600) + tab-NN-s.webp (400)
   shots:
-    - {src: /GemfallChampions/assets/shots/01.jpg, alt: "Battle on the gem board in the crystal caves"}
-    - {src: /GemfallChampions/assets/shots/02.jpg, alt: "Hana's Ultimate is ready in the lava fields"}
-    - {src: /GemfallChampions/assets/shots/03.jpg, alt: "Your heroes and team power"}
-    - {src: /GemfallChampions/assets/shots/04.jpg, alt: "Summon heroes from the Dawn Guard"}
-    - {src: /GemfallChampions/assets/shots/05.jpg, alt: "Campaign map, Chapter 2"}
-    - {src: /GemfallChampions/assets/shots/06.jpg, alt: "Arena opponents and your defence"}
-    - {src: /GemfallChampions/assets/shots/07.jpg, alt: "The Tower, floor by floor"}
-    - {src: /GemfallChampions/assets/shots/08.jpg, alt: "Mateo's skills and level up"}
-    - {src: /GemfallChampions/assets/shots/09.jpg, alt: "A special gem on the board at the portal ruins"}
-    - {src: /GemfallChampions/assets/shots/10.jpg, alt: "Daily quests"}
+    - {n: "01", alt: "No ads, no energy: just match and battle"}
+    - {n: "02", alt: "Unleash hero skills"}
+    - {n: "03", alt: "Collect 39 heroes"}
+    - {n: "04", alt: "Summon legends, a free draw every day"}
+    - {n: "05", alt: "200 stages of adventure"}
+    - {n: "06", alt: "PvP Arena: climb the ranks"}
+    - {n: "07", alt: "Endless Tower, a new climb every week"}
+    - {n: "08", alt: "Level up and star up"}
+    - {n: "09", alt: "Skills and special gems build big combos"}
+    - {n: "10", alt: "Daily quests and rewards"}
   docs:
     - {file: closed-beta, title: Closed beta}
     - {file: privacy-policy, title: Privacy policy}
