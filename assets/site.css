@@ -457,9 +457,19 @@ body.menu-open { overflow: hidden; }
 .theme-gf .band { background: radial-gradient(700px 260px at 50% 50%, rgba(154,92,240,.18), transparent 70%); }
 .theme-gf .band .big { color: transparent; }
 @media (max-width: 720px) { .theme-gf .game-hero::after { background: linear-gradient(180deg, rgba(11,18,48,.4) 0%, rgba(11,18,48,.78) 45%, #141d44 100%); } }
-.beta-join { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0; }
-.prose .beta-join a.btn { color: #2a1804; text-decoration: none; }
 .beta-cta { flex: 1 1 100%; min-height: 52px; font-size: 17px; }
+/* Beta page: one card per phone, numbered steps so Android's two steps can't be missed */
+.beta-ways { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 22px 0; align-items: start; }
+.beta-way { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+.prose .beta-way h3 { margin: 0 0 16px; display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+.beta-tag { font-size: 12px; font-weight: 800; letter-spacing: .6px; text-transform: uppercase; color: var(--gold); background: var(--accent-deep); padding: 4px 10px; border-radius: 999px; }
+.beta-step { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 16px; }
+.beta-step > div { flex: 1; min-width: 0; }
+.beta-num { flex: none; width: 34px; height: 34px; margin-top: 9px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: #fff; font-weight: 900; }
+.beta-way .btn { width: 100%; }
+.prose .beta-way a.btn { color: #2a1804; text-decoration: none; }
+.prose .beta-note { margin: 8px 0 0; font-size: 14px; line-height: 1.5; color: var(--muted); }
+@media (max-width: 720px) { .beta-ways { grid-template-columns: 1fr; } }
 
 /* ===== Game pages: store screens, video picker, tablet showcase, screen viewer ===== */
 .perks { margin-top: 22px; }
