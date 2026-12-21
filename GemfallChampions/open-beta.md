@@ -10,7 +10,7 @@ No email needed, just pick your phone below. Feel free to share this page with f
 
 <p class="beta-join">
   <a class="btn btn-gold" href="https://testflight.apple.com/join/C4Mm2qXY">Join on iPhone or iPad</a>
-  <a class="btn btn-gold" href="https://groups.google.com/g/gemfall-closed-beta">Join on Android</a>
+  <a class="btn btn-gold" href="https://play.google.com/apps/testing/com.phmn.gemfallchampions">Join on Android</a>
 </p>
 
 **iPhone or iPad**
