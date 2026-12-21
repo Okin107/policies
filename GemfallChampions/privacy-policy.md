@@ -14,7 +14,7 @@ Every game action is checked on the game's servers, so your game lives on the se
 *   **Crash reports:** If the game hits an error, it sends a short report (the error message, where in the game's code it happened, the game version and the platform) with your player ID.
 *   **Fair play records:** The servers replay battles to check them. A battle that is refused or flagged is recorded with your player ID and player name, and a ban is stored on your account.
 *   **Gift codes:** Which codes you redeemed and when.
-*   **Closed beta sign-up:** If you email to join the closed beta (see the [closed beta page](/GemfallChampions/closed-beta)), your email and the store account email you give are used only to add you as a tester: for iPhone and iPad it is given to Apple, which sends your TestFlight invite; for Android it is added to the Google Play test list and sent the testing link. You can ask for it to be removed at any time.
+*   **Closed beta sign-up:** If you join the closed beta on Android (see the [closed beta page](/GemfallChampions/closed-beta)), you join a Google Group, and I can see the Google account email you join with. It is used only to give you access to the test on Google Play. On iPhone and iPad you join through a TestFlight public link, and I don't get your email. You can leave the group, or ask me to remove you, at any time.
 
 Your player name and progress are not shown to other players. The Application has no ads, no analytics or tracking tools and no push notifications. It does not collect your precise location, phone number, contacts, photos, advertising ID or any other personal content from your device.
 
@@ -90,7 +90,7 @@ The Service Provider is concerned about safeguarding the confidentiality of your
 
 This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
 
-This privacy policy is effective as of 2026-12-18.
+This privacy policy is effective as of 2026-12-21.
 
 **Your Consent**
 

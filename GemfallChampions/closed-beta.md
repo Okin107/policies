@@ -6,30 +6,23 @@ Gemfall Champions comes to the stores in January 2027. Until then a small group 
 
 ## How to join
 
-1. Pick your phone below. Your email app opens with a short message already written.
-2. Add the email address of your store account:
-   - **iPhone or iPad:** your Apple ID email. Your TestFlight invite goes there.
-   - **Android:** the Google account you use on Google Play.
-3. Send it. I add every tester by hand, so it can take a day or two.
+No email needed, just pick your phone below. Feel free to share this page with friends too.
 
 <p class="beta-join">
-  <a class="btn btn-gold" href="mailto:{{ site.email }}?subject=Gemfall%20Champions%20closed%20beta&body=Hi%21%20I%20would%20like%20to%20join%20the%20Gemfall%20Champions%20closed%20beta%20on%20iPhone%20or%20iPad.%0AMy%20Apple%20ID%20email%20%28for%20TestFlight%29%3A%20%0A">Join on iPhone or iPad</a>
-  <a class="btn btn-gold" href="mailto:{{ site.email }}?subject=Gemfall%20Champions%20closed%20beta&body=Hi%21%20I%20would%20like%20to%20join%20the%20Gemfall%20Champions%20closed%20beta%20on%20Android.%0AMy%20Google%20Play%20email%3A%20%0A">Join on Android</a>
+  <a class="btn btn-gold" href="https://testflight.apple.com/join/C4Mm2qXY">Join on iPhone or iPad</a>
+  <a class="btn btn-gold" href="https://groups.google.com/g/gemfall-closed-beta">Join on Android</a>
 </p>
 
-No email app on this device? Write to [{{ site.email }}](mailto:{{ site.email }}) with the subject **"Gemfall Champions closed beta"**, your phone type and your store account email.
-
-## After I add you
-
 **iPhone or iPad**
-1. You get an email from TestFlight.
-2. Install the free [TestFlight app](https://apps.apple.com/app/testflight/id899247664) from the App Store.
-3. Open the invite and tap **Install**. New test builds show up in TestFlight.
+1. Install the free [TestFlight app](https://apps.apple.com/app/testflight/id899247664) from the App Store.
+2. Open the [TestFlight link](https://testflight.apple.com/join/C4Mm2qXY) on your iPhone or iPad and tap **Accept**, then **Install**. New test builds show up in TestFlight.
 
 **Android**
-1. You get an email from me with the testing link.
-2. Open it on your phone, signed in to the same Google account, and tap **Become a tester**.
+1. Join the [tester group](https://groups.google.com/g/gemfall-closed-beta) with the Google account you use on Google Play.
+2. Open the [testing page](https://play.google.com/apps/testing/com.phmn.gemfallchampions), signed in to the same account, and tap **Become a tester**.
 3. Install Gemfall Champions from Google Play. Updates come through Google Play as usual.
+
+Google Play says the app is not available for you? Then you are signed in with a different Google account than the one in the group. (It can also take a few minutes after joining.)
 
 ## Purchases in the beta
 
@@ -41,5 +34,5 @@ No email app on this device? Write to [{{ site.email }}](mailto:{{ site.email }}
 - Test builds can have bugs, and things change between builds.
 - Your beta progress may be reset before launch. Your Android purchases are not lost: they come back to your account at launch.
 - Found a bug or have an idea? Tell me on the [Discord server]({{ site.discord }}).
-- You can leave any time: delete the app, or on iPhone tap **Stop Testing** in TestFlight.
-- I only use your email address to add you as a tester. More in the [privacy policy](/GemfallChampions/privacy-policy).
+- You can leave any time: on iPhone tap **Stop Testing** in TestFlight, on Android tap **Leave the program** on the testing page.
+- When you join the Android tester group I can see your Google account email. I only use it to keep you in the test. More in the [privacy policy](/GemfallChampions/privacy-policy).
