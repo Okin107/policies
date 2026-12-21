@@ -85,8 +85,8 @@
   # coming = no store buttons, a "Coming <launch>" badge instead. At release: status out, add apple + google (+ taps), drop launch.
   status: coming
   launch: January 2027
-  # beta = a "Join the Closed Beta" button under the Coming badge (home card + game page); drop at release
-  beta: /GemfallChampions/closed-beta
+  # beta = a "Join the Open Beta" button under the Coming badge (home card + game page); drop at release
+  beta: /GemfallChampions/open-beta
   genre: ["Puzzle game", "Role-playing game"]
   short: Match gems to power up your heroes, unleash their skills and battle through a world of chapters, towers and arenas.
   media_sub: "A 28 second look, then the screens. Tap a screen to see it big."
@@ -108,7 +108,7 @@
     - {n: "09", alt: "Skills and special gems build big combos"}
     - {n: "10", alt: "Daily quests and rewards"}
   docs:
-    - {file: closed-beta, title: Closed beta}
+    - {file: open-beta, title: Open beta}
     - {file: privacy-policy, title: Privacy policy}
     - {file: account-deletion, title: Account and data deletion}
     - {file: attributions, title: Attributions}

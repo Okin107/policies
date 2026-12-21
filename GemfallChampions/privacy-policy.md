@@ -14,7 +14,7 @@ Every game action is checked on the game's servers, so your game lives on the se
 *   **Crash reports:** If the game hits an error, it sends a short report (the error message, where in the game's code it happened, the game version and the platform) with your player ID.
 *   **Fair play records:** The servers replay battles to check them. A battle that is refused or flagged is recorded with your player ID and player name, and a ban is stored on your account.
 *   **Gift codes:** Which codes you redeemed and when.
-*   **Closed beta sign-up:** If you join the closed beta on Android (see the [closed beta page](/GemfallChampions/closed-beta)), you join a Google Group, and I can see the Google account email you join with. It is used only to give you access to the test on Google Play. On iPhone and iPad you join through a TestFlight public link, and I don't get your email. You can leave the group, or ask me to remove you, at any time.
+*   **Open beta sign-up:** If you join the open beta on Android (see the [open beta page](/GemfallChampions/open-beta)), you join a Google Group, and I can see the Google account email you join with. It is used only to give you access to the test on Google Play. On iPhone and iPad you join through a TestFlight public link, and I don't get your email. You can leave the group, or ask me to remove you, at any time.
 
 Your player name and progress are not shown to other players. The Application has no ads, no analytics or tracking tools and no push notifications. It does not collect your precise location, phone number, contacts, photos, advertising ID or any other personal content from your device.
 

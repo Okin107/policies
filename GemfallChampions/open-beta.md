@@ -1,8 +1,8 @@
 ---
-title: Closed beta
-description: Join the Gemfall Champions closed beta on iPhone, iPad or Android and play before launch.
+title: Open beta
+description: Join the Gemfall Champions open beta on iPhone, iPad or Android and play before launch.
 ---
-Gemfall Champions comes to the stores in January 2027. Until then a small group plays the test builds first, and what you tell me shapes the game before launch.
+Gemfall Champions comes to the stores in January 2027. Until then anyone can play the test builds first, and what you tell me shapes the game before launch.
 
 ## How to join
 
