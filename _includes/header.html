@@ -22,16 +22,17 @@
     <a class="btn btn-gold btn-sm head-cta" href="/contact/">Contact us</a>
     <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
   </div>
-  <div class="mnav" id="mnav" hidden>
-    <div class="wrap">
-      <p class="mnav-h">Games</p>
-      {% for g in site.data.games %}<a class="dd-game" href="{{ g.url }}"><img src="{{ g.icon }}" alt="" width="44" height="44"><span><b>{{ g.name }}</b><small class="{{ g.status }}">{% include status.html game=g %}</small></span></a>
-      {% endfor %}
-      <a class="mnav-link" href="/#community">Community</a>
-      {% for g in site.data.games %}<details class="mnav-group"><summary>{{ g.name }}: support</summary>{% for d in g.docs %}<a href="{{ g.url }}{{ d.file }}">{{ d.title }}</a>{% endfor %}</details>
-      {% endfor %}
-      <a class="mnav-link" href="/impressum/">Impressum</a>
-      <a class="btn btn-gold btn-block" href="/contact/">Contact us</a>
-    </div>
-  </div>
 </header>
+{% comment %}Outside the header: its backdrop-filter would trap this fixed menu inside the bar{% endcomment %}
+<div class="mnav" id="mnav" hidden>
+  <div class="wrap">
+    <p class="mnav-h">Games</p>
+    {% for g in site.data.games %}<a class="dd-game" href="{{ g.url }}"><img src="{{ g.icon }}" alt="" width="44" height="44"><span><b>{{ g.name }}</b><small class="{{ g.status }}">{% include status.html game=g %}</small></span></a>
+    {% endfor %}
+    <a class="mnav-link" href="/#community">Community</a>
+    {% for g in site.data.games %}<details class="mnav-group"><summary>{{ g.name }}: support</summary>{% for d in g.docs %}<a href="{{ g.url }}{{ d.file }}">{{ d.title }}</a>{% endfor %}</details>
+    {% endfor %}
+    <a class="mnav-link" href="/impressum/">Impressum</a>
+    <a class="btn btn-gold btn-block" href="/contact/">Contact us</a>
+  </div>
+</div>
