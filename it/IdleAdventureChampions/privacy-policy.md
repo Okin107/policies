@@ -60,6 +60,7 @@ Il Fornitore conserva i tuoi dati per i seguenti periodi:
 *   **Profilo giocatore, progressi di gioco e collegamento di accesso (compreso l'eventuale indirizzo email ricevuto da Google o Apple):** finché il tuo account esiste.
 *   **Dati degli acquisti** (che cosa è stato comprato, quando, il prezzo e il numero di transazione dello store): per tutto il tempo in cui le leggi contabili e fiscali impongono al Fornitore di conservarli, anche dopo l'eliminazione dell'account, ma in quel caso senza il tuo ID giocatore né il tuo nome.
 *   **Cronologia di dispositivi e accessi** (identificativo del dispositivo, informazioni sul dispositivo, indirizzi IP in forma di hash, eventi dell'account): la scheda di ogni dispositivo viene eliminata automaticamente **12 mesi dopo l'ultimo utilizzo di quel dispositivo** con il tuo account, e ogni evento dell'account 12 mesi dopo che si è verificato.
+*   **Cronologia delle azioni:** 7 giorni. **Dati sul fair play:** 12 mesi. Entrambi vengono eliminati insieme all'account.
 *   **Segnalazioni di crash:** 30 giorni, anche dopo l'eliminazione dell'account.
 *   **Registri del server** delle singole richieste: solo per un breve periodo, per correggere i problemi e mantenere in funzione il servizio.
 
@@ -70,7 +71,7 @@ Quando elimini l'account, tutto ciò che vi è associato, compresa la cronologia
 Se ti trovi nello Spazio economico europeo, nel Regno Unito o in Svizzera, il Fornitore tratta le tue informazioni:
 
 *   per fornirti il gioco che hai richiesto: il tuo account, il salvataggio, la sincronizzazione nel cloud, gli acquisti e l'accesso (esecuzione di un contratto);
-*   per i suoi legittimi interessi a mantenere sicuri gli account e corretto il gioco: la cronologia di dispositivi e accessi descritta sopra (legittimo interesse);
+*   per i suoi legittimi interessi a mantenere sicuri gli account, correggere gli errori e mantenere corretto il gioco: la cronologia di dispositivi e accessi, le segnalazioni di crash, la cronologia delle azioni e i dati sul fair play descritti sopra (legittimo interesse);
 *   quando lo richiede la legge (obbligo legale).
 
 Hai il diritto di chiedere una copia dei tuoi dati, di farli rettificare, di farli cancellare, di riceverli in un formato portabile, di limitarne il trattamento e di opporti al trattamento basato su legittimi interessi. Per esercitare uno di questi diritti, contatta il Fornitore all'indirizzo support@phmn-solutions.com indicando il tuo ID giocatore (copialo da **Impostazioni → Account**). Hai inoltre il diritto di proporre reclamo all'autorità per la protezione dei dati del luogo in cui vivi.

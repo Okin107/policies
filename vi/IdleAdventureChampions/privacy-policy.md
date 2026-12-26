@@ -60,6 +60,7 @@ Nhà cung cấp dịch vụ giữ dữ liệu của bạn trong các khoảng th
 *   **Hồ sơ người chơi, tiến trình trò chơi và liên kết đăng nhập (gồm cả địa chỉ email nhận được từ Google hoặc Apple, nếu có):** chừng nào tài khoản của bạn còn tồn tại.
 *   **Hồ sơ giao dịch** (đã mua gì, khi nào, giá bao nhiêu và mã giao dịch của cửa hàng): trong thời gian luật kế toán và thuế yêu cầu lưu giữ, kể cả sau khi bạn xóa tài khoản, nhưng khi đó không còn ID hay tên người chơi của bạn.
 *   **Lịch sử thiết bị và đăng nhập** (mã định danh thiết bị, thông tin thiết bị, địa chỉ IP đã băm, sự kiện tài khoản): mỗi bản ghi thiết bị tự động bị xóa **12 tháng sau lần cuối thiết bị đó được dùng** với tài khoản của bạn, và mỗi sự kiện tài khoản bị xóa 12 tháng sau khi xảy ra.
+*   **Lịch sử thao tác:** 7 ngày. **Hồ sơ chơi công bằng:** 12 tháng. Cả hai đều bị xóa cùng với tài khoản của bạn.
 *   **Báo cáo sự cố:** 30 ngày, kể cả sau khi bạn xóa tài khoản.
 *   **Nhật ký máy chủ** về từng yêu cầu: chỉ trong thời gian ngắn, để khắc phục sự cố và duy trì hoạt động của dịch vụ.
 
@@ -70,7 +71,7 @@ Khi bạn xóa tài khoản, mọi thứ gắn với tài khoản đó, gồm c�
 Nếu bạn ở Khu vực Kinh tế châu Âu, Vương quốc Anh hoặc Thụy Sĩ, Nhà cung cấp dịch vụ xử lý thông tin của bạn:
 
 *   để cung cấp trò chơi mà bạn yêu cầu: tài khoản, dữ liệu lưu, đồng bộ đám mây, giao dịch mua và đăng nhập (thực hiện hợp đồng);
-*   vì lợi ích hợp pháp của mình trong việc giữ an toàn cho tài khoản và giữ trò chơi công bằng: lịch sử thiết bị và đăng nhập nêu trên (lợi ích hợp pháp);
+*   vì lợi ích hợp pháp của mình trong việc giữ an toàn cho tài khoản, sửa lỗi và giữ trò chơi công bằng: lịch sử thiết bị và đăng nhập, báo cáo sự cố, lịch sử thao tác và hồ sơ chơi công bằng nêu trên (lợi ích hợp pháp);
 *   khi pháp luật yêu cầu (nghĩa vụ pháp lý).
 
 Bạn có quyền yêu cầu một bản sao dữ liệu của mình, yêu cầu chỉnh sửa, yêu cầu xóa, nhận dữ liệu ở định dạng có thể chuyển sang nơi khác, yêu cầu hạn chế xử lý và phản đối việc xử lý dựa trên lợi ích hợp pháp. Để thực hiện bất kỳ quyền nào trong số này, hãy liên hệ với Nhà cung cấp dịch vụ qua support@phmn-solutions.com, kèm ID người chơi (sao chép trong **Cài đặt → Tài khoản**). Bạn cũng có quyền khiếu nại với cơ quan bảo vệ dữ liệu tại nơi bạn sống.

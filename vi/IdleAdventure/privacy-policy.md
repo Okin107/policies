@@ -34,6 +34,8 @@ Nhà cung cấp dịch vụ xử lý thông tin của bạn dựa trên các cơ
 
 Bạn có quyền truy cập dữ liệu được lưu giữ về mình, nhận một bản sao của dữ liệu đó (quyền di chuyển dữ liệu), yêu cầu chỉnh sửa, yêu cầu xóa, yêu cầu hạn chế sử dụng và phản đối việc xử lý dựa trên lợi ích hợp pháp. Để thực hiện bất kỳ quyền nào trong số này, hãy gửi email đến support@phmn-solutions.com, kèm ID tài khoản hoặc tên đăng nhập; Nhà cung cấp dịch vụ sẽ trả lời trong vòng một tháng. Bạn có thể tự xóa tài khoản trong trò chơi bất cứ lúc nào (xem mục "Quyền từ chối thu thập thông tin" bên dưới). Bạn cũng có quyền khiếu nại với cơ quan giám sát về bảo vệ dữ liệu, đặc biệt là tại quốc gia nơi bạn sống hoặc làm việc.
 
+Máy chủ của trò chơi đặt tại Đức (Hetzner), cơ sở dữ liệu đặt tại Liên minh châu Âu (MongoDB Atlas), và dữ liệu của bạn được lưu trữ ở đó. MongoDB và Cloudflare là các công ty Hoa Kỳ; mọi truy cập từ ngoài EU đều được điều chỉnh bởi các điều khoản xử lý dữ liệu của họ, trong đó có Các điều khoản hợp đồng tiêu chuẩn (Standard Contractual Clauses) của Ủy ban châu Âu. Việc đăng nhập bằng Google hoặc Apple do chính các công ty đó xử lý theo chính sách bảo mật riêng của họ.
+
 **Địa chỉ IP**
 
 Các kết nối đến máy chủ đi qua Cloudflare. Địa chỉ IP của bạn chỉ được dùng trong bộ nhớ để giới hạn số yêu cầu mà một địa chỉ có thể gửi; địa chỉ này không được lưu cùng tài khoản của bạn.

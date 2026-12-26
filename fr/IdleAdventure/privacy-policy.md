@@ -34,6 +34,8 @@ L'Éditeur traite tes informations sur les bases juridiques suivantes :
 
 Tu as le droit d'accéder aux données détenues à ton sujet, d'en obtenir une copie (portabilité des données), de les faire rectifier, de les faire effacer, d'en faire limiter l'utilisation et de t'opposer au traitement fondé sur l'intérêt légitime. Pour exercer l'un de ces droits, écris à support@phmn-solutions.com en indiquant l'ID du compte ou ton nom d'utilisateur ; l'Éditeur répond dans un délai d'un mois. Tu peux supprimer toi-même ton compte à tout moment dans le jeu (voir « Droit de mettre fin à la collecte » ci-dessous). Tu as également le droit d'introduire une réclamation auprès d'une autorité de contrôle de la protection des données, en particulier dans le pays où tu vis ou travailles.
 
+Les serveurs du jeu se trouvent en Allemagne (Hetzner) et sa base de données dans l'Union européenne (MongoDB Atlas) ; c'est là que tes données sont stockées. MongoDB et Cloudflare sont des sociétés américaines ; tout accès depuis un pays situé hors de l'UE est encadré par leurs conditions relatives au traitement des données, qui comprennent les clauses contractuelles types de la Commission européenne. La connexion avec Google ou Apple est gérée par ces sociétés, selon leurs propres politiques de confidentialité.
+
 **Adresses IP**
 
 Les connexions passent par Cloudflare avant d'atteindre les serveurs. Ton adresse IP est utilisée uniquement en mémoire, pour limiter le nombre de requêtes qu'une même adresse peut envoyer ; elle n'est pas enregistrée avec ton compte.

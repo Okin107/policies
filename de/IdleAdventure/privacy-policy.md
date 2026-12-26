@@ -34,6 +34,8 @@ Der Anbieter verarbeitet deine Daten auf folgenden Rechtsgrundlagen:
 
 Du hast das Recht auf Auskunft über die zu dir gespeicherten Daten, auf eine Kopie dieser Daten (Datenübertragbarkeit), auf Berichtigung, auf Löschung und auf Einschränkung der Verarbeitung sowie das Recht, der Verarbeitung auf Grundlage des berechtigten Interesses zu widersprechen. Um eines dieser Rechte auszuüben, schreib eine E-Mail mit deiner Konto-ID oder deinem Benutzernamen an support@phmn-solutions.com; der Anbieter antwortet innerhalb eines Monats. Dein Konto kannst du jederzeit selbst im Spiel löschen (siehe unten „Datenerhebung beenden (Opt-out)“). Außerdem hast du das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren, insbesondere in dem Land, in dem du lebst oder arbeitest.
 
+Die Server des Spiels stehen in Deutschland (Hetzner), seine Datenbank liegt in der Europäischen Union (MongoDB Atlas), und dort werden deine Daten gespeichert. MongoDB und Cloudflare sind US-Unternehmen; jeder Zugriff von außerhalb der EU unterliegt ihren Bedingungen zur Datenverarbeitung, die die Standardvertragsklauseln der Europäischen Kommission enthalten. Die Anmeldung über Google oder Apple wickeln diese Unternehmen nach ihren eigenen Datenschutzerklärungen ab.
+
 **IP-Adressen**
 
 Verbindungen zu den Servern laufen über Cloudflare. Deine IP-Adresse wird nur im Arbeitsspeicher verwendet, um zu begrenzen, wie viele Anfragen eine Adresse senden kann; sie wird nicht mit deinem Konto gespeichert.

@@ -34,6 +34,8 @@ Hizmet Sağlayıcı, bilgilerini şu hukuki dayanaklarla işler:
 
 Hakkında tutulan verilere erişme, bunların bir kopyasını alma (veri taşınabilirliği), verilerini düzelttirme, sildirme, kullanımını kısıtlatma ve meşru menfaate dayalı işlemeye itiraz etme hakkına sahipsin. Bu haklardan herhangi birini kullanmak için Hesap Kimliğini veya kullanıcı adını belirterek support@phmn-solutions.com adresine e-posta gönder; Hizmet Sağlayıcı bir ay içinde yanıt verir. Hesabını istediğin zaman oyunun içinden kendin de silebilirsin (aşağıdaki "Veri Toplanmasını Durdurma Hakkın" bölümüne bak). Ayrıca, özellikle yaşadığın veya çalıştığın ülkedeki bir veri koruma denetim makamına şikâyette bulunma hakkına sahipsin.
 
+Oyunun sunucuları Almanya'da (Hetzner), veritabanı ise Avrupa Birliği'ndedir (MongoDB Atlas) ve verilerin orada saklanır. MongoDB ve Cloudflare ABD şirketleridir; AB dışından yapılan her türlü erişim, Avrupa Komisyonu'nun Standart Sözleşme Maddeleri'ni de içeren veri işleme koşullarına tabidir. Google veya Apple ile giriş, bu şirketler tarafından kendi gizlilik politikalarına göre yürütülür.
+
 **IP Adresleri**
 
 Bağlantılar sunuculara Cloudflare üzerinden ulaşır. IP adresin, tek bir adresin gönderebileceği istek sayısını sınırlamak için yalnızca bellekte kullanılır; hesabınla birlikte kaydedilmez.

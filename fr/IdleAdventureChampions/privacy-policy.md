@@ -60,6 +60,7 @@ L'Éditeur conserve tes données pendant les durées suivantes :
 *   **Profil de joueur, progression dans le jeu et association de connexion (y compris toute adresse e-mail reçue de Google ou d'Apple) :** aussi longtemps que ton compte existe.
 *   **Historique des achats** (ce qui a été acheté, quand, à quel prix, et le numéro de transaction du magasin) : aussi longtemps que le droit comptable et fiscal impose à l'Éditeur de le conserver, y compris après la suppression de ton compte, mais alors sans ton ID de joueur ni ton nom.
 *   **Historique des appareils et des connexions** (identifiant de l'appareil, informations sur l'appareil, adresses IP hachées, événements du compte) : la fiche de chaque appareil est supprimée automatiquement **12 mois après la dernière utilisation de cet appareil** avec ton compte, et chaque événement du compte 12 mois après sa survenue.
+*   **Historique des actions :** 7 jours. **Données de fair-play :** 12 mois. Les deux sont supprimés avec ton compte.
 *   **Rapports de plantage :** 30 jours, y compris après la suppression de ton compte.
 *   **Journaux du serveur** relatifs aux requêtes individuelles : une courte durée seulement, pour corriger les problèmes et assurer le fonctionnement du service.
 
@@ -70,7 +71,7 @@ Lorsque tu supprimes ton compte, tout ce qui y est associé, y compris l'histori
 Si tu te trouves dans l'Espace économique européen, au Royaume-Uni ou en Suisse, l'Éditeur traite tes informations :
 
 *   pour te fournir le jeu que tu as demandé : ton compte, ta sauvegarde, la synchronisation dans le cloud, les achats et la connexion (exécution d'un contrat) ;
-*   aux fins de ses intérêts légitimes, à savoir la sécurité des comptes et l'équité du jeu : l'historique des appareils et des connexions décrit ci-dessus (intérêt légitime) ;
+*   aux fins de ses intérêts légitimes, à savoir la sécurité des comptes, la correction des erreurs et l'équité du jeu : l'historique des appareils et des connexions, les rapports de plantage, l'historique des actions et les données de fair-play décrits ci-dessus (intérêt légitime) ;
 *   lorsque la loi l'exige (obligation légale).
 
 Tu as le droit de demander une copie de tes données, de les faire rectifier, de les faire effacer, de les recevoir dans un format portable, d'en faire limiter le traitement et de t'opposer au traitement fondé sur des intérêts légitimes. Pour exercer l'un de ces droits, contacte l'Éditeur à l'adresse support@phmn-solutions.com en indiquant ton ID de joueur (copie-le depuis **Réglages → Compte**). Tu as également le droit d'introduire une réclamation auprès de l'autorité de protection des données de ton lieu de résidence.

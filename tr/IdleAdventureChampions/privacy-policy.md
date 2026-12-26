@@ -60,6 +60,7 @@ Hizmet Sağlayıcı verilerini şu süreler boyunca saklar:
 *   **Oyuncu profili, oyun ilerlemesi ve giriş bağlantısı (varsa Google veya Apple'dan gelen e-posta adresi dahil):** hesabın var olduğu sürece.
 *   **Satın alma kayıtları** (ne alındığı, ne zaman alındığı, fiyatı ve mağazanın işlem numarası): muhasebe ve vergi mevzuatının saklanmasını gerektirdiği süre boyunca; hesabını sildikten sonra da saklanır, ancak o zaman oyuncu kimliğin veya adın olmadan.
 *   **Cihaz ve giriş geçmişi** (cihaz kimliği, cihaz bilgileri, hash'lenmiş IP adresleri, hesap olayları): her cihaz kaydı, **o cihazın hesabınla son kullanımından 12 ay sonra**, her hesap olayı ise gerçekleşmesinden 12 ay sonra otomatik olarak silinir.
+*   **İşlem geçmişi:** 7 gün. **Adil oyun kayıtları:** 12 ay. İkisi de hesabınla birlikte silinir.
 *   **Çökme raporları:** 30 gün; hesabını sildikten sonra da.
 *   Tek tek isteklere ait **sunucu günlükleri**: yalnızca kısa bir süre, sorunları gidermek ve hizmeti çalışır durumda tutmak için.
 
@@ -70,7 +71,7 @@ Hesabını sildiğinde, cihaz ve giriş geçmişi dahil hesapla ilişkili her ş
 Avrupa Ekonomik Alanı'nda, Birleşik Krallık'ta veya İsviçre'deysen Hizmet Sağlayıcı bilgilerini şu dayanaklarla işler:
 
 *   istediğin oyunu sunmak için: hesabın, oyun kaydın, bulut eşitlemesi, satın almalar ve giriş (sözleşmenin ifası);
-*   hesapları güvende ve oyunu adil tutmaya yönelik meşru menfaatleri için: yukarıda açıklanan cihaz ve giriş geçmişi (meşru menfaat);
+*   hesapları güvende tutmaya, hataları gidermeye ve oyunu adil tutmaya yönelik meşru menfaatleri için: yukarıda açıklanan cihaz ve giriş geçmişi, çökme raporları, işlem geçmişi ve adil oyun kayıtları (meşru menfaat);
 *   yasaların gerektirdiği hâllerde (hukuki yükümlülük).
 
 Verilerinin bir kopyasını isteme, verilerini düzelttirme, sildirme, taşınabilir bir biçimde alma, işlenmesini kısıtlatma ve meşru menfaate dayalı işlemeye itiraz etme hakkına sahipsin. Bu haklardan herhangi birini kullanmak için oyuncu kimliğini belirterek (**Ayarlar → Hesap** bölümünden kopyalayabilirsin) support@phmn-solutions.com adresinden Hizmet Sağlayıcı ile iletişime geç. Ayrıca bulunduğun yerdeki veri koruma makamına şikâyette bulunma hakkına sahipsin.

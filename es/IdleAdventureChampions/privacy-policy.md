@@ -60,6 +60,7 @@ El Proveedor conserva tus datos durante estos plazos:
 *   **Perfil de jugador, progreso del juego y vínculo de inicio de sesión (incluida cualquier dirección de email recibida de Google o Apple):** mientras exista tu cuenta.
 *   **Registros de compras** (qué se compró, cuándo, el precio y el número de transacción de la tienda): durante el tiempo que la ley contable y fiscal obligue al Proveedor a conservarlos, también después de que elimines tu cuenta, pero entonces sin tu ID de jugador ni tu nombre.
 *   **Historial de dispositivos e inicios de sesión** (identificador del dispositivo, información del dispositivo, direcciones IP con hash, eventos de la cuenta): el registro de cada dispositivo se elimina automáticamente **12 meses después de la última vez que ese dispositivo se usó** con tu cuenta, y cada evento de la cuenta, 12 meses después de producirse.
+*   **Historial de acciones:** 7 días. **Registros de juego limpio:** 12 meses. Ambos se eliminan junto con tu cuenta.
 *   **Informes de fallos:** 30 días, también después de que elimines tu cuenta.
 *   **Registros del servidor** de solicitudes individuales: solo durante un breve periodo, para corregir problemas y mantener el servicio en funcionamiento.
 
@@ -70,7 +71,7 @@ Cuando eliminas tu cuenta, todo lo asociado a ella, incluido su historial de dis
 Si te encuentras en el Espacio Económico Europeo, el Reino Unido o Suiza, el Proveedor trata tu información:
 
 *   para ofrecerte el juego que has solicitado: tu cuenta, tu partida, la sincronización en la nube, las compras y el inicio de sesión (ejecución de un contrato);
-*   por sus intereses legítimos en que las cuentas se mantengan seguras y el juego sea justo: el historial de dispositivos e inicios de sesión descrito más arriba (interés legítimo);
+*   por sus intereses legítimos en que las cuentas se mantengan seguras, los errores se corrijan y el juego sea justo: el historial de dispositivos e inicios de sesión, los informes de fallos, el historial de acciones y los registros de juego limpio descritos más arriba (interés legítimo);
 *   cuando la ley lo exige (obligación legal).
 
 Tienes derecho a pedir una copia de tus datos, a que se rectifiquen, a que se supriman, a recibirlos en un formato portable, a limitar su tratamiento y a oponerte al tratamiento basado en intereses legítimos. Para ejercer cualquiera de estos derechos, escribe al Proveedor a support@phmn-solutions.com e indica tu ID de jugador (cópialo en **Ajustes → Cuenta**). También tienes derecho a presentar una reclamación ante la autoridad de protección de datos de tu lugar de residencia.

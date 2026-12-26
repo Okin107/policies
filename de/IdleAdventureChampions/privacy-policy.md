@@ -60,6 +60,7 @@ Der Anbieter speichert deine Daten für folgende Zeiträume:
 *   **Spielerprofil, Spielfortschritt und Anmeldeverknüpfung (einschließlich einer von Google oder Apple erhaltenen E-Mail-Adresse):** solange dein Konto besteht.
 *   **Kaufdaten** (was wann zu welchem Preis gekauft wurde und die Transaktionsnummer des Stores): so lange, wie das Handels- und Steuerrecht ihre Aufbewahrung verlangt, auch nachdem du dein Konto gelöscht hast, dann aber ohne deine Spieler-ID und deinen Namen.
 *   **Geräte- und Anmeldeverlauf** (Gerätekennung, Geräteinformationen, gehashte IP-Adressen, Kontoereignisse): Jeder Geräteeintrag wird automatisch **12 Monate nach der letzten Nutzung dieses Geräts** mit deinem Konto gelöscht, jedes Kontoereignis 12 Monate, nachdem es stattgefunden hat.
+*   **Aktionsverlauf:** 7 Tage. **Fair-Play-Daten:** 12 Monate. Beides wird mit deinem Konto gelöscht.
 *   **Absturzberichte:** 30 Tage, auch nachdem du dein Konto gelöscht hast.
 *   **Serverprotokolle** einzelner Anfragen: nur kurze Zeit, um Probleme zu beheben und den Dienst am Laufen zu halten.
 
@@ -70,7 +71,7 @@ Wenn du dein Konto löschst, wird alles, was damit verbunden ist, auch sein Ger�
 Wenn du dich im Europäischen Wirtschaftsraum, im Vereinigten Königreich oder in der Schweiz befindest, verarbeitet der Anbieter deine Daten:
 
 *   um das Spiel bereitzustellen, das du nutzen möchtest: dein Konto, deinen Spielstand, die Cloud-Synchronisierung, Käufe und die Anmeldung (Erfüllung eines Vertrags);
-*   wegen seiner berechtigten Interessen, Konten zu schützen und das Spiel fair zu halten: der oben beschriebene Geräte- und Anmeldeverlauf (berechtigtes Interesse);
+*   wegen seiner berechtigten Interessen, Konten zu schützen, Fehler zu beheben und das Spiel fair zu halten: der Geräte- und Anmeldeverlauf, die Absturzberichte, der Aktionsverlauf und die Fair-Play-Daten, wie oben beschrieben (berechtigtes Interesse);
 *   wenn das Gesetz es verlangt (rechtliche Verpflichtung).
 
 Du hast das Recht, eine Kopie deiner Daten zu verlangen, sie berichtigen oder löschen zu lassen, sie in einem übertragbaren Format zu erhalten, ihre Verarbeitung einschränken zu lassen und der Verarbeitung auf Grundlage berechtigter Interessen zu widersprechen. Um eines dieser Rechte auszuüben, wende dich mit deiner Spieler-ID (kopiere sie unter **Optionen → Konto**) an den Anbieter unter support@phmn-solutions.com. Außerdem hast du das Recht, dich bei der für dich zuständigen Datenschutz-Aufsichtsbehörde zu beschweren.

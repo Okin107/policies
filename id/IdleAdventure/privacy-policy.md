@@ -34,6 +34,8 @@ Penyedia Layanan memproses informasimu dengan dasar hukum berikut:
 
 Kamu berhak mengakses data yang disimpan tentangmu, mendapatkan salinannya (portabilitas data), meminta datamu diperbaiki, meminta datamu dihapus, membatasi penggunaannya, dan mengajukan keberatan atas pemrosesan yang didasarkan pada kepentingan yang sah. Untuk menggunakan hak-hak ini, kirim email ke support@phmn-solutions.com dengan menyertakan ID Akun atau nama penggunamu; Penyedia Layanan menjawab dalam waktu satu bulan. Kamu bisa menghapus akunmu sendiri kapan saja di dalam game (lihat "Hak untuk Menghentikan Pengumpulan Data" di bawah). Kamu juga berhak mengajukan pengaduan kepada otoritas pengawas pelindungan data, khususnya di negara tempat kamu tinggal atau bekerja.
 
+Server game berada di Jerman (Hetzner) dan database-nya berada di Uni Eropa (MongoDB Atlas), dan datamu disimpan di sana. MongoDB dan Cloudflare adalah perusahaan Amerika Serikat; setiap akses dari luar Uni Eropa tunduk pada ketentuan pemrosesan data mereka, yang mencakup Klausul Kontrak Standar dari Komisi Eropa. Proses masuk dengan Google atau Apple ditangani oleh perusahaan-perusahaan tersebut menurut kebijakan privasi masing-masing.
+
 **Alamat IP**
 
 Koneksi mencapai server melalui Cloudflare. Alamat IP-mu hanya digunakan di dalam memori untuk membatasi jumlah permintaan yang bisa dikirim satu alamat; alamat itu tidak disimpan bersama akunmu.

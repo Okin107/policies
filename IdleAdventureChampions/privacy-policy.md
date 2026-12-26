@@ -55,6 +55,7 @@ The Service Provider keeps your data for these periods:
 *   **Player profile, game progress and sign-in link (including any email address received from Google or Apple):** for as long as your account exists.
 *   **Purchase records** (what was bought, when, the price and the store's transaction number): for as long as accounting and tax law requires us to keep them, also after you delete your account, but then without your player ID or name.
 *   **Device and sign-in history** (device identifier, device information, hashed IP addresses, account events): each device record is deleted automatically **12 months after that device was last used** with your account, and each account event 12 months after it happened.
+*   **Action history:** 7 days. **Fair play records:** 12 months. Both are deleted with your account.
 *   **Crash reports:** 30 days, also after you delete your account.
 *   **Server logs** of individual requests: a short time only, for fixing problems and keeping the service running.
 
@@ -65,7 +66,7 @@ When you delete your account, everything associated with it, including its devic
 If you are in the European Economic Area, the United Kingdom or Switzerland, the Service Provider processes your information:
 
 *   to provide the game you asked for: your account, save, cloud sync, purchases and sign-in (performance of a contract);
-*   for its legitimate interests in keeping accounts secure and the game fair: the device and sign-in history described above (legitimate interest);
+*   for its legitimate interests in keeping accounts secure, fixing errors and keeping the game fair: the device and sign-in history, crash reports, action history and fair play records described above (legitimate interest);
 *   where the law requires it (legal obligation).
 
 You have the right to ask for a copy of your data, to have it corrected, to have it deleted, to receive it in a portable format, to restrict its processing and to object to processing based on legitimate interests. To use any of these rights, contact the Service Provider at support@phmn-solutions.com with your player ID (copy it from **Settings → Account**). You also have the right to complain to your local data protection authority.

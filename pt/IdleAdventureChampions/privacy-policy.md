@@ -60,6 +60,7 @@ O Prestador do Serviço mantém seus dados por estes períodos:
 *   **Perfil de jogador, progresso no jogo e vínculo de login (incluindo qualquer endereço de e-mail recebido do Google ou da Apple):** enquanto sua conta existir.
 *   **Registros de compras** (o que foi comprado, quando, o preço e o número da transação na loja): pelo tempo que a legislação contábil e fiscal exigir, inclusive depois que você excluir a conta, mas, nesse caso, sem seu ID nem seu nome de jogador.
 *   **Histórico de aparelhos e logins** (identificador do aparelho, informações do aparelho, endereços IP em forma de hash, eventos da conta): cada registro de aparelho é excluído automaticamente **12 meses depois do último uso desse aparelho** com a sua conta, e cada evento da conta, 12 meses depois de ocorrer.
+*   **Histórico de ações:** 7 dias. **Registros de jogo limpo:** 12 meses. Os dois são excluídos junto com a conta.
 *   **Relatórios de falhas:** 30 dias, inclusive depois que você excluir a conta.
 *   **Registros do servidor** sobre solicitações individuais: apenas por pouco tempo, para corrigir problemas e manter o serviço funcionando.
 
@@ -70,7 +71,7 @@ Quando você exclui a conta, tudo o que está associado a ela, incluindo o hist�
 Se você está no Espaço Econômico Europeu, no Reino Unido ou na Suíça, o Prestador do Serviço trata suas informações:
 
 *   para oferecer o jogo que você pediu: sua conta, seus dados salvos, a sincronização na nuvem, as compras e o login (execução de um contrato);
-*   pelo legítimo interesse em manter as contas seguras e o jogo justo: o histórico de aparelhos e logins descrito acima (legítimo interesse);
+*   pelo legítimo interesse em manter as contas seguras, corrigir erros e manter o jogo justo: o histórico de aparelhos e logins, os relatórios de falhas, o histórico de ações e os registros de jogo limpo descritos acima (legítimo interesse);
 *   quando a lei exige (obrigação legal).
 
 Você tem o direito de pedir uma cópia dos seus dados, de corrigi-los, de excluí-los, de recebê-los em um formato portável, de limitar o tratamento deles e de se opor ao tratamento baseado em legítimo interesse. Para exercer qualquer um desses direitos, entre em contato com o Prestador do Serviço pelo e-mail support@phmn-solutions.com e informe o seu ID do jogador (copie-o em **Ajustes → Conta**). Você também tem o direito de apresentar uma reclamação à autoridade de proteção de dados do lugar onde mora.

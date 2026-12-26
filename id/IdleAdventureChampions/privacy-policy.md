@@ -60,6 +60,7 @@ Penyedia Layanan menyimpan datamu selama jangka waktu berikut:
 *   **Profil pemain, progres game, dan tautan masuk (termasuk alamat email yang diterima dari Google atau Apple, jika ada):** selama akunmu ada.
 *   **Catatan pembelian** (apa yang dibeli, kapan, harganya, dan nomor transaksi dari toko): selama diwajibkan oleh hukum akuntansi dan pajak, juga setelah kamu menghapus akunmu, tetapi setelah itu tanpa ID pemain atau namamu.
 *   **Riwayat perangkat dan masuk** (ID perangkat, informasi perangkat, alamat IP yang di-hash, aktivitas akun): setiap catatan perangkat dihapus otomatis **12 bulan setelah perangkat itu terakhir digunakan** dengan akunmu, dan setiap aktivitas akun 12 bulan setelah terjadi.
+*   **Riwayat aksi:** 7 hari. **Catatan fair play:** 12 bulan. Keduanya dihapus bersama akunmu.
 *   **Laporan crash:** 30 hari, juga setelah kamu menghapus akunmu.
 *   **Log server** untuk setiap permintaan: hanya sebentar, untuk memperbaiki masalah dan menjaga layanan tetap berjalan.
 
@@ -70,7 +71,7 @@ Saat kamu menghapus akunmu, semua yang terkait dengannya, termasuk riwayat peran
 Jika kamu berada di Wilayah Ekonomi Eropa, Inggris Raya, atau Swiss, Penyedia Layanan memproses informasimu:
 
 *   untuk menyediakan game yang kamu minta: akunmu, save, sinkronisasi cloud, pembelian, dan proses masuk (pelaksanaan kontrak);
-*   untuk kepentingannya yang sah dalam menjaga akun tetap aman dan game tetap adil: riwayat perangkat dan masuk yang dijelaskan di atas (kepentingan yang sah);
+*   untuk kepentingannya yang sah dalam menjaga akun tetap aman, memperbaiki error, dan menjaga game tetap adil: riwayat perangkat dan masuk, laporan crash, riwayat aksi, dan catatan fair play yang dijelaskan di atas (kepentingan yang sah);
 *   jika diwajibkan oleh hukum (kewajiban hukum).
 
 Kamu berhak meminta salinan datamu, meminta datamu diperbaiki, meminta datamu dihapus, menerima datamu dalam format yang portabel, membatasi pemrosesannya, dan mengajukan keberatan atas pemrosesan yang didasarkan pada kepentingan yang sah. Untuk menggunakan hak-hak ini, hubungi Penyedia Layanan di support@phmn-solutions.com dengan menyertakan ID pemainmu (salin dari **Pengaturan → Akun**). Kamu juga berhak mengajukan pengaduan kepada otoritas pelindungan data setempat.

@@ -34,6 +34,8 @@ O Prestador do Serviço trata suas informações com estas bases legais:
 
 Você tem o direito de acessar os dados mantidos sobre você, de obter uma cópia deles (portabilidade dos dados), de corrigi-los, de excluí-los, de limitar o uso deles e de se opor ao tratamento baseado em legítimo interesse. Para exercer qualquer um desses direitos, envie um e-mail para support@phmn-solutions.com com o ID da sua conta ou seu nome de usuário; o Prestador do Serviço responde em até um mês. Você mesmo pode excluir sua conta a qualquer momento no jogo (veja "Direito de interromper a coleta" abaixo). Você também tem o direito de apresentar uma reclamação a uma autoridade supervisora de proteção de dados, em especial no país onde mora ou trabalha.
 
+Os servidores do jogo ficam na Alemanha (Hetzner) e o banco de dados fica na União Europeia (MongoDB Atlas), e é lá que seus dados são armazenados. A MongoDB e a Cloudflare são empresas dos Estados Unidos; qualquer acesso de fora da UE é coberto pelos termos de tratamento de dados delas, que incluem as Cláusulas Contratuais Padrão da Comissão Europeia. O login com Google ou Apple é feito por essas empresas, conforme suas próprias políticas de privacidade.
+
 **Endereços IP**
 
 As conexões chegam aos servidores pela Cloudflare. Seu endereço IP é usado apenas na memória, para limitar quantas solicitações um mesmo endereço pode enviar; ele não é salvo com a sua conta.

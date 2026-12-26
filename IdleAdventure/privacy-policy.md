@@ -29,6 +29,8 @@ The Service Provider processes your information on these legal bases:
 
 You have the right to access the data held about you, to get a copy of it (data portability), to have it corrected, to have it deleted, to restrict its use and to object to processing based on legitimate interest. To use any of these rights, email support@phmn-solutions.com with your Account ID or username; the Service Provider answers within one month. You can delete your account yourself at any time in the game (see Opt-Out Rights below). You also have the right to lodge a complaint with a data protection supervisory authority, in particular in the country where you live or work.
 
+The game's servers are in Germany (Hetzner) and its database is in the European Union (MongoDB Atlas), and your data is stored there. MongoDB and Cloudflare are US companies; any access from outside the EU is covered by their data processing terms, which include the European Commission's Standard Contractual Clauses. Signing in with Google or Apple is handled by those companies under their own privacy policies.
+
 **IP Addresses**
 
 Connections reach the servers through Cloudflare. Your IP address is used only in memory to limit how many requests one address can send; it is not saved with your account.
@@ -61,7 +63,7 @@ The Service Provider may disclose User Provided and Automatically Collected Info
 
 You can stop all collection of information by the Application easily by uninstalling it. You may use the standard uninstall processes as may be available as part of your mobile device or via the mobile application marketplace.
 
-You can delete your account in the game under Settings → Account → Delete account, or by emailing the Service Provider at support@phmn-solutions.com. Deleting your account also removes any Google or Apple account linked to it. See the [account deletion page](/IdleAdventure/account-deletion) for what is deleted and what is kept.
+You can delete your account in the game under Settings → cloud button (Account) → Delete account, or by emailing the Service Provider at support@phmn-solutions.com. Deleting your account also removes any Google or Apple account linked to it. See the [account deletion page](/IdleAdventure/account-deletion) for what is deleted and what is kept.
 
 **Data Retention Policy**
 
