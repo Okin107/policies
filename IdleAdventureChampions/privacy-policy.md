@@ -56,7 +56,7 @@ The Service Provider keeps your data for these periods:
 *   **Device and sign-in history** (device identifier, device information, hashed IP addresses, account events): each device record is deleted automatically **12 months after that device was last used** with your account, and each account event 12 months after it happened.
 *   **Server logs** of individual requests: a short time only, for fixing problems and keeping the service running.
 
-When you delete your account, everything associated with it, including its device and sign-in history, is removed from our servers straight away and replaced on your device by a new, empty profile. Only the purchase records and an anonymous summary (no player ID, name, email or device information) stay; see [Account & Data Deletion](/IdleAdventureChampions/account-deletion). If you'd like the Service Provider to delete your data another way, please contact them at support@phmn-solutions.com and they will respond in a reasonable time.
+When you delete your account, everything associated with it, including its device and sign-in history, is removed from our servers straight away and replaced on your device by a new, empty profile. Only the purchase records and a short deletion record stay (it has your player ID and player name for 90 days, then it is anonymous); see [Account & Data Deletion](/IdleAdventureChampions/account-deletion). If you'd like the Service Provider to delete your data another way, please contact them at support@phmn-solutions.com and they will respond in a reasonable time.
 
 **Legal Basis and Your Rights**
 

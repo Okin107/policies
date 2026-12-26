@@ -22,7 +22,7 @@ You can also reach me on the [Discord server]({{ site.discord }}).
 ## What gets kept
 
 - **Purchase records**: what was bought, when, the price, the store's country and transaction number, with your player ID. They are needed for accounts and taxes and to handle refunds.
-- **A short deletion record**: your player ID, when the account was made, last played and deleted, the platform and game version, which sign-in types it had, your player level and furthest stage, and any fair play strikes or ban. It has no name, email or device ID.
+- **A short deletion record**: your player ID, when the account was made, last played and deleted, the platform and game version, which sign-in types it had, your player level and furthest stage, and any fair play strikes or ban. It also has your player name for 90 days, for our accounts, refunds and disputes. It never has an email or device ID.
 - **Fair play records and gift codes**: battles the server refused or flagged (with your player ID and player name) and the gift codes you redeemed, to prevent fraud and cheating.
 - **If the account was banned**: the hashed device IDs stay banned, so a deleted account can't be used to get around a ban.
 - **Crash reports and server logs** with your player ID, until they expire on their own (30 days, error logs 90 days).
