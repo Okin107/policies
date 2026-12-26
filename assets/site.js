@@ -45,6 +45,7 @@ var T = window.PHMN_T || {};
       e.stopPropagation();
       var open = !dd.classList.contains('open');
       closeAll(dd);
+      if (mnav && !mnav.hidden) setMenu(false);
       dd.classList.toggle('open', open);
       btn.setAttribute('aria-expanded', String(open));
     });

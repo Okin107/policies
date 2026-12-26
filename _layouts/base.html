@@ -19,7 +19,7 @@
 <link rel="icon" href="/assets/brand/favicon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="preload" href="/assets/LilitaOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=16">
+<link rel="stylesheet" href="/assets/site.css?v=17">
 {% if page.robots %}<meta name="robots" content="{{ page.robots }}">{% endif %}
 {% include seo.html title=ftitle desc=fdesc game=g doc=d %}
 </head>
@@ -31,7 +31,7 @@
 </main>
 {% include footer.html %}
 <script>window.PHMN_T = {{ t.ui | jsonify }}; window.PHMN_L = {code: {{ L | jsonify }}, bare: {{ bare | jsonify }}, alts: {{ alts | jsonify }}, hints: { {% for l in site.data.langs %}{% if alts contains l.code %}{{ l.code | jsonify }}: {{ site.data.i18n[l.code].ui.suggest | jsonify }},{% endif %}{% endfor %} }};</script>
-<script src="/assets/site.js?v=6" defer></script>
+<script src="/assets/site.js?v=7" defer></script>
 <!-- Cloudflare Web Analytics (no cookies). ?me=1 marks this browser as the owner's: it is never counted (?me=0 undoes it) -->
 <script>
 (function () {

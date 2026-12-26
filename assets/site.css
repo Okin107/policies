@@ -531,12 +531,22 @@ body.lb-open { overflow: hidden; }
 }
 
 /* ===== Languages ===== */
-.globe { width: 20px; height: 20px; vertical-align: -5px; }
+.globe { display: block; width: 24px; height: 24px; }
+.lang-dd .dd-btn { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border-radius: 12px; background: rgba(255,255,255,.07); color: #fff; }
+.lang-dd .dd-btn:hover, .lang-dd.open .dd-btn { background: rgba(255,255,255,.14); }
+.lang-dd .dd-btn::after { display: none; }
 .lang-menu { left: auto; right: 0; min-width: 340px; display: grid; grid-template-columns: 1fr 1fr; gap: 2px; transform: translateY(6px); }
 .dd.open .lang-menu { transform: translateY(0); }
+@media (max-width: 900px) {
+  .bar { gap: 10px; }
+  .lang-dd { position: static; margin-left: auto; }
+  .lang-dd + .head-cta + .burger { margin-left: 0; }
+  .lang-menu { top: calc(100% + 8px); right: 16px; min-width: 0; width: min(360px, calc(100vw - 32px)); max-height: calc(100dvh - var(--head-h) - 24px); overflow-y: auto; }
+  .lang-menu a { padding: 11px 12px; }
+}
 .lang-menu a { padding: 9px 12px; border-radius: 10px; color: #d9e3ea; font-size: 14px; }
 .lang-menu a:hover { background: rgba(255,255,255,.06); color: #fff; }
-.lang-menu a.on, .mnav-lang a.on { color: var(--gold); font-weight: 800; }
+.lang-menu a.on { color: var(--gold); font-weight: 800; }
 .lang-hint { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 6px 16px; background: var(--accent-deep); font-size: 14px; }
 .lang-hint[hidden] { display: none; }
 .lang-hint a { padding: 8px 4px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
