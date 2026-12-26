@@ -68,7 +68,7 @@ Hizmet Sağlayıcı, kullanıcının verdiği bilgileri ve otomatik olarak topla
 
 Uygulama'yı kaldırarak Uygulama'nın her türlü bilgi toplamasını kolayca durdurabilirsin. Bunun için mobil cihazında veya mobil uygulama mağazasında sunulan standart kaldırma yöntemlerini kullanabilirsin.
 
-Hesabını oyunda Ayarlar → Hesap → Hesabı sil yolundan ya da support@phmn-solutions.com adresinden Hizmet Sağlayıcı'ya e-posta göndererek silebilirsin. Hesabını sildiğinde ona bağlı Google veya Apple hesabının bağlantısı da kaldırılır. Nelerin silindiğini ve nelerin saklandığını [hesap silme sayfasında](/tr/IdleAdventure/account-deletion) görebilirsin.
+Hesabını oyunda Ayarlar → bulut butonu (Hesap) → Hesabı sil yolundan ya da support@phmn-solutions.com adresinden Hizmet Sağlayıcı'ya e-posta göndererek silebilirsin. Hesabını sildiğinde ona bağlı Google veya Apple hesabının bağlantısı da kaldırılır. Nelerin silindiğini ve nelerin saklandığını [hesap silme sayfasında](/tr/IdleAdventure/account-deletion) görebilirsin.
 
 **Veri Saklama Politikası**
 

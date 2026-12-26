@@ -68,7 +68,7 @@ Penyedia Layanan dapat mengungkapkan informasi yang diberikan pengguna dan infor
 
 Kamu bisa dengan mudah menghentikan semua pengumpulan informasi oleh Aplikasi dengan menghapus instalasinya. Gunakan cara standar untuk menghapus instalasi yang tersedia di perangkat selulermu atau lewat toko aplikasi seluler.
 
-Kamu bisa menghapus akunmu di dalam game lewat Pengaturan → Akun → Hapus akun, atau dengan mengirim email kepada Penyedia Layanan di support@phmn-solutions.com. Menghapus akun juga menghapus tautan ke akun Google atau Apple yang terhubung dengannya. Lihat [halaman penghapusan akun](/id/IdleAdventure/account-deletion) untuk mengetahui apa yang dihapus dan apa yang disimpan.
+Kamu bisa menghapus akunmu di dalam game lewat Pengaturan → tombol cloud (Akun) → Hapus akun, atau dengan mengirim email kepada Penyedia Layanan di support@phmn-solutions.com. Menghapus akun juga menghapus tautan ke akun Google atau Apple yang terhubung dengannya. Lihat [halaman penghapusan akun](/id/IdleAdventure/account-deletion) untuk mengetahui apa yang dihapus dan apa yang disimpan.
 
 **Kebijakan Penyimpanan Data**
 
