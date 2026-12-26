@@ -99,11 +99,11 @@
   shots:
     - {n: "01", alt: "No ads, no energy: just match and battle"}
     - {n: "02", alt: "Unleash hero skills"}
-    - {n: "03", alt: "Collect 39 heroes"}
+    - {n: "03", alt: "Collect 42 heroes"}
     - {n: "04", alt: "Summon legends, a free draw every day"}
-    - {n: "05", alt: "200 stages of adventure"}
+    - {n: "05", alt: "400 stages of adventure"}
     - {n: "06", alt: "PvP Arena: climb the ranks"}
-    - {n: "07", alt: "Endless Tower, a new climb every week"}
+    - {n: "07", alt: "Endless Tower: climb as high as you can"}
     - {n: "08", alt: "Level up and star up"}
     - {n: "09", alt: "Skills and special gems build big combos"}
     - {n: "10", alt: "Daily quests and rewards"}
