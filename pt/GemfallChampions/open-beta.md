@@ -45,4 +45,4 @@ As atualizações chegam normalmente pelo TestFlight e pelo Google Play.
 - Seu progresso no beta vai ser zerado no lançamento, e todo mundo começa do zero. As compras feitas no Android não se perdem: elas voltam para a sua conta no lançamento.
 - Achou um bug ou teve uma ideia? Conte para mim no [servidor do Discord]({{ site.discord }}){:target="_blank" rel="noopener"}.
 - Dá para sair quando quiser: no iPhone, toque em **Parar de Testar** no TestFlight; no Android, toque em **Sair do programa** na página de teste.
-- Quando você entra no grupo de testadores do Android, eu consigo ver o e-mail da sua conta Google. Só uso esse e-mail para manter você no teste. Saiba mais na [política de privacidade](/GemfallChampions/privacy-policy).
+- Quando você entra no grupo de testadores do Android, eu consigo ver o e-mail da sua conta Google. Só uso esse e-mail para manter você no teste. Saiba mais na [política de privacidade](/pt/GemfallChampions/privacy-policy).

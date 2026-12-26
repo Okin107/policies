@@ -16,7 +16,7 @@ Você também pode falar comigo no [servidor do Discord](https://discord.gg/G6ew
 ## O que é excluído
 
 - Seu perfil de jogador (ID do jogador, nome de jogador, retrato)
-- O vínculo de login com Google ou Apple e qualquer endereço de e-mail ou nome recebido por ele
+- Seu login com Google, Apple ou nome de usuário, qualquer endereço de e-mail ou nome recebido do Google ou da Apple e o hash da sua senha
 - Todo o progresso e os dados salvos do jogo (cartas, equipamento, moedas, progresso, correio, ajustes)
 - Suas posições nos rankings e na Arena
 - Sua participação em guilda
@@ -26,6 +26,7 @@ Você também pode falar comigo no [servidor do Discord](https://discord.gg/G6ew
 
 - **Registros de compras**: o que foi comprado, quando, o preço e o número da transação na loja. Eles são necessários para a contabilidade, os impostos e o tratamento de reembolsos. Esses registros não trazem mais seu ID nem seu nome de jogador. Por 90 dias, ainda podem ser ligados a você pelo registro de exclusão abaixo; depois disso, não mais.
 - **Um breve registro da exclusão**: seu ID e seu nome de jogador por 90 dias, para a contabilidade, os reembolsos e as contestações. Ele também traz os dias em que a conta foi criada, usada pela última vez e excluída, a plataforma, a versão do jogo, o nível de jogador e até onde você chegou, se o login era com Google ou Apple e se a conta foi banida. Depois de 90 dias, o ID e o nome são apagados e fica só um resumo anônimo. Ele nunca contém e-mail nem informações do aparelho.
+- **Relatórios de falhas** com seu ID do jogador, até se apagarem sozinhos depois de 30 dias.
 
 As compras são processadas pela Apple ou pelo Google. Por isso, os registros de pagamento deles ficam com eles, conforme suas próprias políticas de privacidade, e não comigo. Excluir a conta não cancela nem reembolsa compras já feitas.
 

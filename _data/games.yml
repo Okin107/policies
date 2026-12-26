@@ -22,7 +22,7 @@
   # Store screens (captions burned in), from the SSD's App Store sets: assets/store/phone-NN.webp (720 wide), tab-NN.webp (iPad, 1600) + tab-NN-s.webp (400)
   shots: ["01", "02", "03", "04", "05", "06", "07", "08"]
   docs:
-    - {file: privacy-policy}
+    - {file: privacy-policy, loc: true}
     - {file: account-deletion, loc: true}
     - {file: attributions}
 - key: IdleAdventureChampions
@@ -47,7 +47,7 @@
   # Store screens (captions burned in), from the SSD's App Store sets: assets/store/phone-NN.webp (720 wide), tab-NN.webp (iPad, 1600) + tab-NN-s.webp (400)
   shots: ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10"]
   docs:
-    - {file: privacy-policy}
+    - {file: privacy-policy, loc: true}
     - {file: account-deletion, loc: true}
     - {file: refund-policy, loc: true}
     - {file: attributions}
@@ -75,6 +75,6 @@
   shots: ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10"]
   docs:
     - {file: open-beta, loc: true}
-    - {file: privacy-policy}
+    - {file: privacy-policy, loc: true}
     - {file: account-deletion, loc: true}
     - {file: attributions}

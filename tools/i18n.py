@@ -86,6 +86,10 @@ def doc(c, g, d, err, warn):
     want = dict(layout='doc', lang=c, game=g['key'])
     if any(front.get(k) != v for k, v in want.items()):
         err.append(f'{path}: front matter needs {want}')
+    # the "English version applies" line of a translated policy links the English page on purpose
+    if d == 'privacy-policy':
+        if f'](/{g}/{d})' not in b: err.append(f'{path}: no link to the English version')
+        b = b.replace(f'](/{g}/{d})', ']', 1)
     plain = lambda s: sorted((x or y).replace(f'/{c}/', '/', 1) if (x or y).startswith('/') else (x or y) for x, y in links(s))
     if plain(a) != plain(b):
         err.append(f'{path}: links differ {sorted(set(plain(a)) ^ set(plain(b)))}')

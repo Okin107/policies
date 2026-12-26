@@ -16,7 +16,7 @@ También puedes escribirme en el [servidor de Discord](https://discord.gg/G6ewzK
 ## Qué se elimina
 
 - Tu perfil de jugador (ID de jugador, nombre de jugador, retrato)
-- El vínculo con tu inicio de sesión de Google o Apple y la dirección de email o el nombre que se hayan recibido de él
+- Tu inicio de sesión con Google, Apple o usuario, la dirección de email o el nombre que se hayan recibido de Google o Apple y el hash de tu contraseña
 - Todo el progreso y los datos de la partida (cartas, equipo, monedas, progreso, correo, ajustes)
 - Tus entradas en las clasificaciones y en la Arena
 - Tu puesto en el gremio
@@ -26,6 +26,7 @@ También puedes escribirme en el [servidor de Discord](https://discord.gg/G6ewzK
 
 - **Registros de compras**: qué se compró, cuándo, el precio y el número de transacción de la tienda. Los necesito para la contabilidad, los impuestos y la gestión de reembolsos. Ya no llevan tu ID de jugador ni tu nombre. Durante 90 días aún se pueden relacionar contigo mediante el registro de eliminación de abajo; después, ya no.
 - **Un breve registro de la eliminación**: tu ID y tu nombre de jugador durante 90 días, para la contabilidad, los reembolsos y las disputas. También incluye los días en que se creó la cuenta, se jugó por última vez y se eliminó, la plataforma, la versión del juego, el nivel de jugador y hasta dónde llegaste, si iniciaba sesión con Google o Apple y si estaba baneada. Pasados los 90 días se borran el ID y el nombre, y solo queda un resumen anónimo. Nunca contiene email ni información del dispositivo.
+- **Informes de fallos** con tu ID de jugador, hasta que se eliminan solos a los 30 días.
 
 Las compras las procesan Apple o Google, así que son ellos, y no yo, quienes conservan sus propios registros de cada pago según sus políticas de privacidad. Eliminar tu cuenta no cancela ni reembolsa las compras anteriores.
 

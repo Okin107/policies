@@ -45,4 +45,4 @@ Güncellemeler her zamanki gibi TestFlight ve Google Play üzerinden gelir.
 - Beta ilerlemen oyun çıkınca sıfırlanacak, herkes baştan başlayacak. Android'deki satın almaların kaybolmaz: oyun çıkınca hesabına geri gelir.
 - Hata mı buldun, fikrin mi var? [Discord sunucusunda]({{ site.discord }}){:target="_blank" rel="noopener"} bana yaz.
 - İstediğin zaman ayrılabilirsin: iPhone'da TestFlight'taki **Testi Durdur**'a, Android'de test sayfasındaki **Programdan ayrılın**'a dokun.
-- Android test grubuna katıldığında Google hesabının e-posta adresini görebilirim. Onu yalnızca seni testte tutmak için kullanırım. Ayrıntılar [gizlilik politikasında](/GemfallChampions/privacy-policy).
+- Android test grubuna katıldığında Google hesabının e-posta adresini görebilirim. Onu yalnızca seni testte tutmak için kullanırım. Ayrıntılar [gizlilik politikasında](/tr/GemfallChampions/privacy-policy).
