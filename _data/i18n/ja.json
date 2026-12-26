@@ -24,6 +24,7 @@
   "out_now": "配信中",
   "out_now_long": "iOSとAndroidで配信中",
   "platforms": "iOS / Android",
+  "preorder_small": "予約注文は",
   "apple_small": "ダウンロードは",
   "apple_big": "App Store",
   "google_small": "ダウンロードは",
@@ -64,9 +65,9 @@
   "description": "個人開発のフェアなスマホゲーム。Idle AdventureとIdle Adventure Championsが配信中、Gemfall Championsは2027年1月配信予定です。",
   "eyebrow": "インディースタジオ",
   "title": "ひとりで作る、フェアなゲーム。",
-  "lede": "強制広告なし。スタミナ制なし。時間をかける価値のあるゲームだけ。",
+  "lede": "広告なし。スタミナ制なし。時間をかける価値のあるゲームだけ。",
   "ticks": [
-   "強制広告なし",
+   "広告なし",
    "クラウドセーブ",
    "iOS / Android"
   ],
@@ -75,7 +76,7 @@
   "values": [
    {
     "emo": "🚫",
-    "title": "強制広告なし",
+    "title": "広告なし",
     "text": "プレイを広告で中断されることはありません。"
    },
    {
@@ -108,8 +109,8 @@
  "games": {
   "IdleAdventure": {
    "short": "チームを組み、アーティファクトを見つけ、転生で永続の力を手に入れて、果てしないワールドを制覇しましょう。",
-   "seo_title": "Idle Adventure：強制広告なしの無料放置RPG（iOS・Android）",
-   "description": "強制広告もスタミナもない無料の放置RPG。仲間とチームを組んで8つのワールドと果てしない虚空に挑み、転生で永続的に強くなれます。留守中も成長は続きます。",
+   "seo_title": "Idle Adventure：広告なしの無料放置RPG（iOS・Android）",
+   "description": "広告もスタミナもない無料の放置RPG。仲間とチームを組んで8つのワールドと果てしない虚空に挑み、転生で永続的に強くなれます。留守中も成長は続きます。",
    "lede": "ヒーローと仲間たちを率いて、ステージとボスが待つ8つのワールドを突破し、その先の果てしない虚空へ。仲間を雇い、鍛え、昇華させ、転生で永続の力を手に入れましょう。遊んでいない間も冒険は進みます。",
    "perks": [
     "広告なし",

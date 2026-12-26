@@ -24,6 +24,7 @@
   "out_now": "Disponibile",
   "out_now_long": "Disponibile su iOS e Android",
   "platforms": "iOS e Android",
+  "preorder_small": "Preordina su",
   "apple_small": "Scarica su",
   "apple_big": "App Store",
   "google_small": "Disponibile su",
@@ -64,9 +65,9 @@
   "description": "Giochi mobile onesti, fatti da uno sviluppatore indie. Idle Adventure e Idle Adventure Champions sono già disponibili, Gemfall Champions arriva a gennaio 2027.",
   "eyebrow": "Studio indie",
   "title": "Giochi onesti, fatti da una sola persona.",
-  "lede": "Niente pubblicità forzate. Niente barre dell'energia. Solo giochi che meritano il tuo tempo.",
+  "lede": "Niente pubblicità. Niente barre dell'energia. Solo giochi che meritano il tuo tempo.",
   "ticks": [
-   "Niente pubblicità forzate",
+   "Niente pubblicità",
    "Salvataggi in cloud",
    "iOS e Android"
   ],
@@ -75,7 +76,7 @@
   "values": [
    {
     "emo": "🚫",
-    "title": "Niente pubblicità forzate",
+    "title": "Niente pubblicità",
     "text": "Nessuna interruzione mentre giochi."
    },
    {
@@ -108,8 +109,8 @@
  "games": {
   "IdleAdventure": {
    "short": "Crea la tua squadra, scopri artefatti, ottieni potenza permanente a ogni prestigio e conquista mondi senza fine.",
-   "seo_title": "Idle Adventure: RPG idle gratis, senza pubblicità forzate",
-   "description": "Un RPG idle gratis per iOS e Android, senza pubblicità forzate né energia. Crea la tua squadra, supera otto mondi e il Vuoto infinito, e cresci anche mentre sei via.",
+   "seo_title": "Idle Adventure: RPG idle gratis, senza pubblicità",
+   "description": "Un RPG idle gratis per iOS e Android, senza pubblicità né energia. Crea la tua squadra, supera otto mondi e il Vuoto infinito, e cresci anche mentre sei via.",
    "lede": "Guida un eroe e la sua squadra di compagni attraverso otto mondi pieni di tappe e boss, poi entra nel Vuoto, che non ha fine. Potenzia, assolda, ascendi, ottieni potenza permanente a ogni prestigio e continua a progredire anche mentre sei via.",
    "perks": [
     "Niente pubblicità",

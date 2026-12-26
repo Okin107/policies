@@ -24,6 +24,7 @@
   "out_now": "Jetzt erhältlich",
   "out_now_long": "Jetzt erhältlich für iOS und Android",
   "platforms": "iOS und Android",
+  "preorder_small": "Vorbestellen im",
   "apple_small": "Laden im",
   "apple_big": "App Store",
   "google_small": "Jetzt bei",
@@ -64,9 +65,9 @@
   "description": "Faire Handyspiele von einem Indie-Entwickler: Idle Adventure ist erhältlich, Idle Adventure Champions jetzt live, Gemfall Champions kommt im Januar 2027.",
   "eyebrow": "Indie-Studio",
   "title": "Faire Spiele vom Solo-Entwickler.",
-  "lede": "Keine Zwangswerbung. Keine Energieleiste. Einfach Spiele, die deine Zeit wert sind.",
+  "lede": "Keine Werbung. Keine Energieleiste. Einfach Spiele, die deine Zeit wert sind.",
   "ticks": [
-   "Keine Zwangswerbung",
+   "Keine Werbung",
    "Cloud-Speicher",
    "iOS und Android"
   ],
@@ -75,7 +76,7 @@
   "values": [
    {
     "emo": "🚫",
-    "title": "Keine Zwangswerbung",
+    "title": "Keine Werbung",
     "text": "Nichts reißt dich aus dem Spiel."
    },
    {
@@ -108,8 +109,8 @@
  "games": {
   "IdleAdventure": {
    "short": "Stell dein Team zusammen, entdecke Artefakte, mach Prestige für dauerhafte Stärke und erobere endlose Welten.",
-   "seo_title": "Idle Adventure: Gratis-Idle-RPG ohne Zwangswerbung",
-   "description": "Gratis-Idle-RPG für iOS und Android, ohne Zwangswerbung und ohne Energie. Acht Welten, dann die endlose Leere: Dein Team wächst, auch wenn du weg bist.",
+   "seo_title": "Idle Adventure: Gratis-Idle-RPG ohne Werbung",
+   "description": "Gratis-Idle-RPG für iOS und Android, ohne Werbung und ohne Energie. Acht Welten, dann die endlose Leere: Dein Team wächst, auch wenn du weg bist.",
    "lede": "Führ deinen Helden und seine Gefährten durch acht Welten voller Stages und Bosse und dann in die endlose Leere. Werte auf, heuere an, lass Gefährten aufsteigen und mach Prestige für dauerhafte Stärke. Voran geht's auch, während du weg bist.",
    "perks": [
     "Keine Werbung",

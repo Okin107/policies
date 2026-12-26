@@ -24,6 +24,7 @@
   "out_now": "Đã phát hành",
   "out_now_long": "Đã phát hành trên iOS và Android",
   "platforms": "iOS và Android",
+  "preorder_small": "Đặt trước trên",
   "apple_small": "Tải về trên",
   "apple_big": "App Store",
   "google_small": "Tải trên",
@@ -64,9 +65,9 @@
   "description": "Game công bằng cho iOS và Android, một người tự làm. Đã có Idle Adventure và Idle Adventure Champions, Gemfall Champions ra mắt tháng 1/2027.",
   "eyebrow": "Studio game độc lập",
   "title": "Game công bằng, một người làm.",
-  "lede": "Không ép xem quảng cáo. Không thanh thể lực. Chỉ có những game đáng để bạn bỏ thời gian.",
+  "lede": "Không quảng cáo. Không thanh thể lực. Chỉ có những game đáng để bạn bỏ thời gian.",
   "ticks": [
-   "Không ép xem quảng cáo",
+   "Không quảng cáo",
    "Lưu đám mây",
    "iOS và Android"
   ],
@@ -75,7 +76,7 @@
   "values": [
    {
     "emo": "🚫",
-    "title": "Không ép xem quảng cáo",
+    "title": "Không quảng cáo",
     "text": "Đang chơi thì không có gì chen ngang."
    },
    {
@@ -109,7 +110,7 @@
   "IdleAdventure": {
    "short": "Lập đội, khám phá cổ vật, Tái Sinh để nhận sức mạnh vĩnh viễn và chinh phục những thế giới vô tận.",
    "seo_title": "Idle Adventure: Game nhập vai treo máy miễn phí cho iOS, Android",
-   "description": "Game nhập vai treo máy miễn phí, không ép xem quảng cáo, không giới hạn thể lực. Lập đội, vượt tám thế giới, Tái Sinh, tắt game vẫn mạnh lên. iOS và Android.",
+   "description": "Game nhập vai treo máy miễn phí, không quảng cáo, không giới hạn thể lực. Lập đội, vượt tám thế giới, Tái Sinh, tắt game vẫn mạnh lên. iOS và Android.",
    "lede": "Dẫn dắt anh hùng cùng cả đội đồng hành vượt màn, hạ Trùm qua tám thế giới, rồi tiến vào Hư Không vô tận. Nâng cấp, thuê thêm người, thăng hoa và Tái Sinh để nhận sức mạnh vĩnh viễn. Tắt game đi, đội vẫn tiến bước.",
    "perks": [
     "Không quảng cáo",

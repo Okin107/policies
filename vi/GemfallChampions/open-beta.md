@@ -42,7 +42,7 @@ Các bản cập nhật vẫn đến qua TestFlight và Google Play như bình t
 ## Nên biết trước
 
 - Bản thử nghiệm có thể có lỗi, và mỗi bản có thể thay đổi so với bản trước.
-- Tiến trình trong bản beta có thể bị đặt lại trước ngày ra mắt. Giao dịch trên Android không mất mà sẽ về lại tài khoản của bạn khi game ra mắt.
+- Tiến trình trong bản beta sẽ bị đặt lại khi game ra mắt, để ai cũng bắt đầu từ đầu. Giao dịch trên Android không mất mà sẽ về lại tài khoản của bạn khi game ra mắt.
 - Gặp lỗi hay có ý tưởng? Nhắn cho mình trên [máy chủ Discord]({{ site.discord }}){:target="_blank" rel="noopener"}.
 - Muốn dừng lúc nào cũng được: trên iPhone, chạm **Dừng thử nghiệm** trong TestFlight; trên Android, chạm **Rời khỏi chương trình** ở trang thử nghiệm.
 - Khi bạn vào nhóm thử nghiệm Android, mình thấy được địa chỉ email Tài khoản Google của bạn. Mình chỉ dùng nó để giữ bạn trong đợt thử nghiệm. Xem thêm trong [chính sách bảo mật](/GemfallChampions/privacy-policy).

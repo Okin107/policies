@@ -24,6 +24,7 @@
   "out_now": "Yayında",
   "out_now_long": "iOS ve Android'de yayında",
   "platforms": "iOS ve Android",
+  "preorder_small": "Ön sipariş ver",
   "apple_small": "Hemen indir",
   "apple_big": "App Store",
   "google_small": "Hemen indir",
@@ -64,9 +65,9 @@
   "description": "Tek bir bağımsız geliştiriciden iOS ve Android için adil oyunlar. Idle Adventure ve Idle Adventure Champions yayında, Gemfall Champions Ocak 2027'de geliyor.",
   "eyebrow": "Bağımsız stüdyo",
   "title": "Tek geliştirici, adil oyunlar.",
-  "lede": "Zorunlu reklam yok. Enerji barı yok. Sadece vaktine değecek oyunlar.",
+  "lede": "Reklam yok. Enerji barı yok. Sadece vaktine değecek oyunlar.",
   "ticks": [
-   "Zorunlu reklam yok",
+   "Reklam yok",
    "Bulut kaydı",
    "iOS ve Android"
   ],
@@ -75,7 +76,7 @@
   "values": [
    {
     "emo": "🚫",
-    "title": "Zorunlu reklam yok",
+    "title": "Reklam yok",
     "text": "Oyunun hiç bölünmez."
    },
    {
@@ -108,8 +109,8 @@
  "games": {
   "IdleAdventure": {
    "short": "Takımını kur, artefaktları keşfet, prestij yapıp kalıcı güç kazan ve sonu gelmeyen dünyaları fethet.",
-   "seo_title": "Idle Adventure: Ücretsiz idle RPG, zorunlu reklam yok",
-   "description": "iOS ve Android için ücretsiz idle RPG: zorunlu reklam yok, enerji sınırı yok. Yoldaşlarını topla, sekiz dünyayı ve sonsuz Boşluk'u aş, sen yokken de güçlen.",
+   "seo_title": "Idle Adventure: Ücretsiz idle RPG, reklam yok",
+   "description": "iOS ve Android için ücretsiz idle RPG: reklam yok, enerji sınırı yok. Yoldaşlarını topla, sekiz dünyayı ve sonsuz Boşluk'u aş, sen yokken de güçlen.",
    "lede": "Kahramanın ve yoldaşlarınla aşamalar ve Boss'larla dolu sekiz dünyayı geç, sonra sonsuz Boşluk'a dal. Yükselt, işe al, kademe atlat, prestij yapıp kalıcı güç kazan. Sen yokken bile ilerlemeye devam edersin.",
    "perks": [
     "Reklam yok",

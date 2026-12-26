@@ -24,6 +24,7 @@
   "out_now": "Tersedia",
   "out_now_long": "Tersedia di iOS dan Android",
   "platforms": "iOS dan Android",
+  "preorder_small": "Pesan lebih awal di",
   "apple_small": "Download di",
   "apple_big": "App Store",
   "google_small": "Dapatkan di",
@@ -64,9 +65,9 @@
   "description": "Game yang adil untuk iOS dan Android, buatan satu developer indie. Idle Adventure dan Idle Adventure Champions sudah rilis, Gemfall Champions menyusul Januari 2027.",
   "eyebrow": "Studio indie",
   "title": "Game adil, buatan satu developer.",
-  "lede": "Tanpa iklan paksa. Tanpa batas energi. Cuma game yang sepadan dengan waktumu.",
+  "lede": "Tanpa iklan. Tanpa batas energi. Cuma game yang sepadan dengan waktumu.",
   "ticks": [
-   "Tanpa iklan paksa",
+   "Tanpa iklan",
    "Save cloud",
    "iOS dan Android"
   ],
@@ -75,7 +76,7 @@
   "values": [
    {
     "emo": "🚫",
-    "title": "Tanpa iklan paksa",
+    "title": "Tanpa iklan",
     "text": "Tidak ada yang menyela permainanmu."
    },
    {
@@ -108,8 +109,8 @@
  "games": {
   "IdleAdventure": {
    "short": "Susun timmu, temukan artefak, prestige demi kekuatan permanen, dan taklukkan dunia yang tak ada habisnya.",
-   "seo_title": "Idle Adventure: Idle RPG gratis tanpa iklan paksa",
-   "description": "Idle RPG gratis untuk iOS dan Android, tanpa iklan paksa dan tanpa energi. Rekrut rekan, tembus delapan dunia dan Void tanpa akhir, dan makin kuat bahkan saat kamu pergi.",
+   "seo_title": "Idle Adventure: Idle RPG gratis tanpa iklan",
+   "description": "Idle RPG gratis untuk iOS dan Android, tanpa iklan dan tanpa energi. Rekrut rekan, tembus delapan dunia dan Void tanpa akhir, dan makin kuat bahkan saat kamu pergi.",
    "lede": "Pimpin hero dan rekan-rekanmu menembus delapan dunia penuh stage dan bos, lalu masuk ke Void yang tak berujung. Tingkatkan, rekrut, naik tier, dan prestige demi kekuatan permanen. Progresmu tetap jalan bahkan saat kamu pergi.",
    "perks": [
     "Tanpa iklan",

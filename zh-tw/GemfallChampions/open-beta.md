@@ -42,7 +42,7 @@ Gemfall Champions 將於 2027 年 1 月在商店上架。在那之前，任何�
 ## 參加前先知道
 
 - 測試版可能會有 bug，不同版本之間也會有變動。
-- 測試進度可能會在上市前重置。Android 上的購買不會消失，上市時會回到你的帳號。
+- 遊戲上市時，測試進度會重置，所有人從零開始。Android 上的購買不會消失，上市時會回到你的帳號。
 - 發現 bug，或是有什麼點子？到 [Discord 伺服器]({{ site.discord }}){:target="_blank" rel="noopener"}告訴我。
 - 隨時都能退出：iPhone 請在 TestFlight 裡點擊**停止測試**，Android 請在測試頁面點擊**退出計畫**。
 - 加入 Android 測試群組後，我會看到你的 Google 帳號電子郵件地址，只會用來保留你的測試資格。詳情請看[隱私權政策](/GemfallChampions/privacy-policy)。

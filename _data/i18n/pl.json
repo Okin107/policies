@@ -24,6 +24,7 @@
   "out_now": "Już w sklepach",
   "out_now_long": "Już w sklepach na iOS i Androida",
   "platforms": "iOS i Android",
+  "preorder_small": "Zamów przed premierą w",
   "apple_small": "Pobierz w",
   "apple_big": "App Store",
   "google_small": "Pobierz z",
@@ -64,9 +65,9 @@
   "description": "Uczciwe gry na iOS i Androida od jednego twórcy indie. Zagraj już teraz w Idle Adventure i Idle Adventure Champions. Gemfall Champions wychodzi w styczniu 2027.",
   "eyebrow": "Studio indie",
   "title": "Uczciwe gry od jednego twórcy.",
-  "lede": "Bez wymuszonych reklam. Bez limitu energii. Po prostu gry warte twojego czasu.",
+  "lede": "Bez reklam. Bez limitu energii. Po prostu gry warte twojego czasu.",
   "ticks": [
-   "Bez wymuszonych reklam",
+   "Bez reklam",
    "Zapis w chmurze",
    "iOS i Android"
   ],
@@ -75,7 +76,7 @@
   "values": [
    {
     "emo": "🚫",
-    "title": "Bez wymuszonych reklam",
+    "title": "Bez reklam",
     "text": "Nic nie przerywa ci gry."
    },
    {
@@ -108,8 +109,8 @@
  "games": {
   "IdleAdventure": {
    "short": "Zbierz drużynę, odkrywaj artefakty, zdobywaj stałą moc za prestiż i podbijaj niekończące się światy.",
-   "seo_title": "Idle Adventure: darmowe idle RPG bez wymuszonych reklam",
-   "description": "Darmowe idle RPG na iOS i Androida, bez wymuszonych reklam i limitu energii. Zbierz drużynę, przejdź osiem światów, rusz w Otchłań i rośnij w siłę także offline.",
+   "seo_title": "Idle Adventure: darmowe idle RPG bez reklam",
+   "description": "Darmowe idle RPG na iOS i Androida, bez reklam i limitu energii. Zbierz drużynę, przejdź osiem światów, rusz w Otchłań i rośnij w siłę także offline.",
    "lede": "Poprowadź bohatera i jego drużynę przez osiem światów pełnych etapów i bossów, a potem prosto w nieskończoną Otchłań. Zatrudniaj, ulepszaj i wznoś towarzyszy, a za prestiż zgarniaj stałą moc. Drużyna robi postępy nawet wtedy, gdy nie grasz.",
    "perks": [
     "Bez reklam",

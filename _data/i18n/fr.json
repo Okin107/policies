@@ -24,6 +24,7 @@
   "out_now": "Disponible",
   "out_now_long": "Disponible sur iOS et Android",
   "platforms": "iOS et Android",
+  "preorder_small": "Précommander dans l'",
   "apple_small": "Télécharger dans l'",
   "apple_big": "App Store",
   "google_small": "Disponible sur",
@@ -64,9 +65,9 @@
   "description": "Des jeux mobiles fair-play, faits par un dev indé en solo. Idle Adventure et Idle Adventure Champions sont disponibles, Gemfall Champions arrive en janvier 2027.",
   "eyebrow": "Studio indé",
   "title": "Des jeux fair-play, faits par un seul dev.",
-  "lede": "Pas de pub imposée. Pas de barre d'énergie. Juste des jeux qui valent le temps que tu y passes.",
+  "lede": "Pas de pub. Pas de barre d'énergie. Juste des jeux qui valent le temps que tu y passes.",
   "ticks": [
-   "Pas de pub imposée",
+   "Pas de pub",
    "Sauvegarde cloud",
    "iOS et Android"
   ],
@@ -75,7 +76,7 @@
   "values": [
    {
     "emo": "🚫",
-    "title": "Pas de pub imposée",
+    "title": "Pas de pub",
     "text": "Rien ne vient couper ta partie."
    },
    {
@@ -108,8 +109,8 @@
  "games": {
   "IdleAdventure": {
    "short": "Monte ton équipe, découvre des artefacts, gagne de la puissance permanente à chaque prestige et pars à la conquête de mondes sans fin.",
-   "seo_title": "Idle Adventure : RPG idle gratuit, sans pub imposée",
-   "description": "Un RPG idle gratuit sur iOS et Android, sans pub imposée ni énergie. Monte ton équipe, traverse huit mondes puis le Néant sans fin, et progresse même hors ligne.",
+   "seo_title": "Idle Adventure : RPG idle gratuit, sans pub",
+   "description": "Un RPG idle gratuit sur iOS et Android, sans pub ni énergie. Monte ton équipe, traverse huit mondes puis le Néant sans fin, et progresse même hors ligne.",
    "lede": "Mène ton héros et ses compagnons à travers huit mondes remplis d'étapes et de boss, puis plonge dans le Néant, qui n'a pas de fin. Améliore, recrute, élève ton héros, gagne de la puissance permanente à chaque prestige et continue de progresser même pendant ton absence.",
    "perks": [
     "Pas de pub",

@@ -42,7 +42,7 @@ Update datang lewat TestFlight dan Google Play seperti biasa.
 ## Yang perlu kamu tahu
 
 - Versi uji bisa punya bug, dan isinya bisa berubah dari satu versi ke versi berikutnya.
-- Progres beta-mu bisa direset sebelum rilis. Pembelian Android-mu tidak hilang: semuanya kembali ke akunmu saat rilis.
+- Progres beta-mu akan direset saat rilis, jadi semua orang mulai dari awal. Pembelian Android-mu tidak hilang: semuanya kembali ke akunmu saat rilis.
 - Menemukan bug atau punya ide? Kabari aku di [server Discord]({{ site.discord }}){:target="_blank" rel="noopener"}.
 - Kamu bisa keluar kapan saja: di iPhone ketuk **Berhenti Menguji** di TestFlight, di Android ketuk **Keluar dari program** di halaman pengujian.
 - Kalau kamu gabung ke grup penguji Android, aku bisa melihat email akun Google-mu. Email itu hanya kupakai supaya kamu tetap ikut di pengujian. Selengkapnya di [kebijakan privasi](/GemfallChampions/privacy-policy).

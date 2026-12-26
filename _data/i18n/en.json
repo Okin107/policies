@@ -24,6 +24,7 @@
   "out_now": "Out now",
   "out_now_long": "Out now on iOS and Android",
   "platforms": "iOS and Android",
+  "preorder_small": "Pre-order on the",
   "apple_small": "Download on the",
   "apple_big": "App Store",
   "google_small": "Get it on",
@@ -64,9 +65,9 @@
   "description": "Fair games for iOS and Android, made by one indie dev. Idle Adventure is out now, Idle Adventure Champions is live now, Gemfall Champions is coming in January 2027.",
   "eyebrow": "Indie studio",
   "title": "Fair games, made by one dev.",
-  "lede": "No forced ads. No energy bars. Just games worth your time.",
+  "lede": "No ads. No energy bars. Just games worth your time.",
   "ticks": [
-   "No forced ads",
+   "No ads",
    "Cloud saves",
    "iOS and Android"
   ],
@@ -75,7 +76,7 @@
   "values": [
    {
     "emo": "🚫",
-    "title": "No forced ads",
+    "title": "No ads",
     "text": "Nothing interrupts your game."
    },
    {
@@ -108,8 +109,8 @@
  "games": {
   "IdleAdventure": {
    "short": "Build your team, discover artifacts, prestige for permanent power and conquer the endless worlds.",
-   "seo_title": "Idle Adventure: Free idle RPG for iOS and Android, no forced ads",
-   "description": "A free idle RPG for iOS and Android with no forced ads and no energy. Build a team of companions, push through eight worlds and the endless Void, prestige for permanent power and keep growing while you're away.",
+   "seo_title": "Idle Adventure: Free idle RPG for iOS and Android, no ads",
+   "description": "A free idle RPG for iOS and Android with no ads and no energy. Build a team of companions, push through eight worlds and the endless Void, prestige for permanent power and keep growing while you're away.",
    "lede": "Lead a hero and a team of companions through eight worlds of stages and bosses, then into the endless Void. Upgrade, hire, ascend and prestige for permanent power, and keep progressing even while you're away.",
    "perks": [
     "No ads",

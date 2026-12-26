@@ -24,6 +24,7 @@
   "out_now": "Já disponível",
   "out_now_long": "Já disponível para iOS e Android",
   "platforms": "iOS e Android",
+  "preorder_small": "Pré-encomende na",
   "apple_small": "Baixar na",
   "apple_big": "App Store",
   "google_small": "Disponível no",
@@ -64,9 +65,9 @@
   "description": "Jogos justos para iOS e Android, feitos por um dev indie. Jogue Idle Adventure e Idle Adventure Champions agora. Gemfall Champions chega em janeiro de 2027.",
   "eyebrow": "Estúdio indie",
   "title": "Jogos justos, feitos por um dev só.",
-  "lede": "Sem anúncios forçados. Sem barra de energia. Só jogos que valem o seu tempo.",
+  "lede": "Sem anúncios. Sem barra de energia. Só jogos que valem o seu tempo.",
   "ticks": [
-   "Sem anúncios forçados",
+   "Sem anúncios",
    "Progresso na nuvem",
    "iOS e Android"
   ],
@@ -75,7 +76,7 @@
   "values": [
    {
     "emo": "🚫",
-    "title": "Sem anúncios forçados",
+    "title": "Sem anúncios",
     "text": "Nada interrompe a sua partida."
    },
    {
@@ -108,8 +109,8 @@
  "games": {
   "IdleAdventure": {
    "short": "Monte sua equipe, descubra artefatos, faça prestígio para ganhar poder permanente e conquiste mundos sem fim.",
-   "seo_title": "Idle Adventure: RPG idle grátis, sem anúncios forçados",
-   "description": "RPG idle grátis para iOS e Android, sem anúncios forçados e sem energia. Monte sua equipe, vença oito mundos, encare o Vazio infinito e evolua até offline.",
+   "seo_title": "Idle Adventure: RPG idle grátis, sem anúncios",
+   "description": "RPG idle grátis para iOS e Android, sem anúncios e sem energia. Monte sua equipe, vença oito mundos, encare o Vazio infinito e evolua até offline.",
    "lede": "Lidere um herói e sua equipe por oito mundos cheios de fases e chefes, até chegar ao Vazio infinito. Contrate, melhore e ascenda companheiros, e faça prestígio para ganhar poder permanente. O progresso continua até quando você está fora.",
    "perks": [
     "Sem anúncios",

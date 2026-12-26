@@ -24,6 +24,7 @@
   "out_now": "서비스 중",
   "out_now_long": "iOS·Android 서비스 중",
   "platforms": "iOS / Android",
+  "preorder_small": "지금 사전 주문",
   "apple_small": "지금 다운로드",
   "apple_big": "App Store",
   "google_small": "지금 다운로드",
@@ -64,9 +65,9 @@
   "description": "1인 개발자가 만드는 착한 모바일 게임. Idle Adventure와 Idle Adventure Champions는 지금 플레이할 수 있고, Gemfall Champions는 2027년 1월에 출시돼요.",
   "eyebrow": "인디 스튜디오",
   "title": "혼자서 만드는 착한 게임.",
-  "lede": "강제 광고도, 행동력도 없어요. 시간이 아깝지 않은 게임만 만들어요.",
+  "lede": "광고도, 행동력도 없어요. 시간이 아깝지 않은 게임만 만들어요.",
   "ticks": [
-   "강제 광고 없음",
+   "광고 없음",
    "클라우드 저장",
    "iOS / Android"
   ],
@@ -75,7 +76,7 @@
   "values": [
    {
     "emo": "🚫",
-    "title": "강제 광고 없음",
+    "title": "광고 없음",
     "text": "광고 때문에 게임이 끊기지 않아요."
    },
    {
@@ -108,8 +109,8 @@
  "games": {
   "IdleAdventure": {
    "short": "팀을 꾸리고, 유물을 발견하고, 환생으로 영구적인 힘을 얻어 끝없는 월드를 정복하세요.",
-   "seo_title": "Idle Adventure: 강제 광고 없는 무료 방치형 RPG (iOS·Android)",
-   "description": "강제 광고도 행동력도 없는 무료 방치형 RPG. 동료들과 팀을 꾸려 8개 월드와 끝없는 공허에 도전하고, 환생으로 영구히 강해지세요. 자리를 비운 동안에도 계속 성장해요.",
+   "seo_title": "Idle Adventure: 광고 없는 무료 방치형 RPG (iOS·Android)",
+   "description": "광고도 행동력도 없는 무료 방치형 RPG. 동료들과 팀을 꾸려 8개 월드와 끝없는 공허에 도전하고, 환생으로 영구히 강해지세요. 자리를 비운 동안에도 계속 성장해요.",
    "lede": "영웅과 동료들을 이끌고 스테이지와 보스가 가득한 8개 월드를 지나 끝없는 공허로 떠나세요. 동료를 고용해 강화하고, 승급시키고, 환생으로 영구적인 힘을 얻으세요. 자리를 비운 동안에도 모험은 계속돼요.",
    "perks": [
     "광고 없음",

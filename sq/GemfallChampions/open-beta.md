@@ -42,7 +42,7 @@ Përditësimet vijnë si zakonisht nga TestFlight dhe Google Play.
 ## Mirë ta dish
 
 - Versionet e provës mund të kenë gabime, dhe disa gjëra ndryshojnë nga një version te tjetri.
-- Progresi yt në beta mund të fshihet para se të dalë loja. Blerjet e tua në Android nuk humbin: të kthehen në llogari kur të dalë loja.
+- Progresi yt në beta do të fshihet kur të dalë loja, që të gjithë ta nisin nga e para. Blerjet e tua në Android nuk humbin: të kthehen në llogari kur të dalë loja.
 - Gjete një gabim apo ke një ide? Më trego në [serverin e Discord-it]({{ site.discord }}){:target="_blank" rel="noopener"}.
 - Mund të dalësh kur të duash: në iPhone prek **Stop Testing** (ndalo testimin) te TestFlight, në Android prek **Leave the program** (dil nga programi) te faqja e testimit.
 - Kur hyn në grupin e testuesve për Android, unë e shoh emailin e llogarisë tënde Google. E përdor vetëm që të të mbaj në test. Më shumë te [politika e privatësisë](/GemfallChampions/privacy-policy).

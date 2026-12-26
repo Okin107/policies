@@ -24,6 +24,7 @@
   "out_now": "Ka dalë",
   "out_now_long": "Ka dalë në iOS dhe Android",
   "platforms": "iOS dhe Android",
+  "preorder_small": "Rezervoje në",
   "apple_small": "Shkarkoje në",
   "apple_big": "App Store",
   "google_small": "Merre në",
@@ -64,9 +65,9 @@
   "description": "Lojëra të ndershme për celular nga një zhvillues indie. Idle Adventure dhe Idle Adventure Champions kanë dalë, Gemfall Champions vjen në janar 2027.",
   "eyebrow": "Studio indie",
   "title": "Lojëra të ndershme, nga një njeri i vetëm.",
-  "lede": "Pa reklama të detyruara. Pa shirita energjie. Vetëm lojëra që ia vlejnë kohën tënde.",
+  "lede": "Pa reklama. Pa shirita energjie. Vetëm lojëra që ia vlejnë kohën tënde.",
   "ticks": [
-   "Pa reklama të detyruara",
+   "Pa reklama",
    "Ruajtje në cloud",
    "iOS dhe Android"
   ],
@@ -75,7 +76,7 @@
   "values": [
    {
     "emo": "🚫",
-    "title": "Pa reklama të detyruara",
+    "title": "Pa reklama",
     "text": "Asgjë nuk ta ndërpret lojën."
    },
    {

@@ -40,7 +40,7 @@ Updates come through TestFlight and Google Play as usual.
 ## Good to know
 
 - Test builds can have bugs, and things change between builds.
-- Your beta progress may be reset before launch. Your Android purchases are not lost: they come back to your account at launch.
+- Your beta progress will be reset at launch, so everyone starts fresh. Your Android purchases are not lost: they come back to your account at launch.
 - Found a bug or have an idea? Tell me on the [Discord server]({{ site.discord }}){:target="_blank" rel="noopener"}.
 - You can leave any time: on iPhone tap **Stop Testing** in TestFlight, on Android tap **Leave the program** on the testing page.
 - When you join the Android tester group I can see your Google account email. I only use it to keep you in the test. More in the [privacy policy](/GemfallChampions/privacy-policy).

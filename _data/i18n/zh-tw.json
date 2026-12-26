@@ -24,6 +24,7 @@
   "out_now": "已推出",
   "out_now_long": "iOS 和 Android 皆已推出",
   "platforms": "iOS 和 Android",
+  "preorder_small": "立即預購",
   "apple_small": "立即前往",
   "apple_big": "App Store",
   "google_small": "立即前往",
@@ -64,9 +65,9 @@
   "description": "獨立開發者一個人做的公平手遊，支援 iOS 和 Android。Idle Adventure 和 Idle Adventure Champions 皆已推出，Gemfall Champions 將於 2027 年 1 月登場。",
   "eyebrow": "獨立遊戲工作室",
   "title": "一個人做的公平遊戲。",
-  "lede": "沒有強制廣告，沒有體力條，只有值得你花時間的遊戲。",
+  "lede": "沒有廣告，沒有體力條，只有值得你花時間的遊戲。",
   "ticks": [
-   "沒有強制廣告",
+   "沒有廣告",
    "雲端存檔",
    "iOS 和 Android"
   ],
@@ -75,7 +76,7 @@
   "values": [
    {
     "emo": "🚫",
-    "title": "沒有強制廣告",
+    "title": "沒有廣告",
     "text": "玩到一半，不會被任何東西打斷。"
    },
    {
@@ -108,8 +109,8 @@
  "games": {
   "IdleAdventure": {
    "short": "組建隊伍、發掘神器，靠轉生累積永久加成，征服無盡的世界。",
-   "seo_title": "Idle Adventure：免費放置 RPG 手遊，沒有強制廣告，支援 iOS 與 Android",
-   "description": "免費放置 RPG 手遊，支援 iOS 和 Android，沒有強制廣告，也沒有體力限制。雇用夥伴組隊，闖過八個世界與無盡的虛空，轉生換取永久加成，離開期間也會繼續變強。",
+   "seo_title": "Idle Adventure：免費放置 RPG 手遊，沒有廣告，支援 iOS 與 Android",
+   "description": "免費放置 RPG 手遊，支援 iOS 和 Android，沒有廣告，也沒有體力限制。雇用夥伴組隊，闖過八個世界與無盡的虛空，轉生換取永久加成，離開期間也會繼續變強。",
    "lede": "帶著英雄和一隊夥伴，一路過關打首領，闖過八個世界，再踏進無盡的虛空。升級、雇用、飛升，靠轉生累積永久加成，就算關掉遊戲，進度也不會停。",
    "perks": [
     "沒有廣告",

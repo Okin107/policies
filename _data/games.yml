@@ -65,6 +65,8 @@
   status: coming
   # beta = a "Join the Open Beta" button under the Coming badge (home card + game page); drop at release
   beta: /GemfallChampions/open-beta
+  # preorder = an App Store pre-order button under the badge; drop at release
+  preorder: https://apps.apple.com/app/gemfall-champions/id6848206681
   genre: ["Puzzle game", "Role-playing game"]
   video_ratio: "9 / 16"
   videos:

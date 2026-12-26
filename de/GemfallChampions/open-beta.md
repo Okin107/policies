@@ -42,7 +42,7 @@ Updates kommen wie gewohnt über TestFlight und Google Play.
 ## Gut zu wissen
 
 - Testversionen können Bugs haben, und von Version zu Version ändert sich einiges.
-- Dein Fortschritt aus der Beta wird vor dem Start vielleicht zurückgesetzt. Deine Android-Käufe gehen nicht verloren: Du bekommst sie zum Start auf dein Konto zurück.
+- Dein Fortschritt aus der Beta wird zum Start zurückgesetzt, dann fangen alle neu an. Deine Android-Käufe gehen nicht verloren: Du bekommst sie zum Start auf dein Konto zurück.
 - Bug gefunden oder eine Idee? Sag's mir auf dem [Discord-Server]({{ site.discord }}){:target="_blank" rel="noopener"}.
 - Du kannst jederzeit aussteigen: auf dem iPhone in TestFlight mit **Testen beenden**, auf Android auf der Testseite mit **Programm verlassen**.
 - Wenn du der Android-Testergruppe beitrittst, sehe ich die E-Mail-Adresse deines Google-Kontos. Ich nutze sie nur, um dich im Test zu behalten. Mehr dazu in der [Datenschutzerklärung](/GemfallChampions/privacy-policy).

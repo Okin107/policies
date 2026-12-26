@@ -457,6 +457,7 @@ body.menu-open { overflow: hidden; }
 .theme-gf .band { background: radial-gradient(700px 260px at 50% 50%, rgba(154,92,240,.18), transparent 70%); }
 .theme-gf .band .big { color: transparent; }
 @media (max-width: 720px) { .theme-gf .game-hero::after { background: linear-gradient(180deg, rgba(11,18,48,.4) 0%, rgba(11,18,48,.78) 45%, #141d44 100%); } }
+.store.pre { flex: 1 1 100%; }
 .beta-cta { flex: 1 1 100%; min-height: 52px; font-size: 17px; }
 /* Beta page: one card per phone, numbered steps so Android's two steps can't be missed */
 .beta-ways { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 22px 0; align-items: start; }
