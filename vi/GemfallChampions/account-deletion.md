@@ -25,7 +25,7 @@ Bạn cũng có thể nhắn cho mình trên [máy chủ Discord]({{ site.discor
 ## Những gì được giữ lại
 
 - **Hồ sơ giao dịch**: đã mua gì, khi nào, giá bao nhiêu, quốc gia của cửa hàng và mã giao dịch, kèm ID người chơi của bạn. Những thông tin này cần cho việc kế toán, khai thuế và xử lý hoàn tiền.
-- **Một bản ghi xóa ngắn gọn**: ID người chơi, thời điểm tạo tài khoản, chơi lần cuối và xóa, nền tảng và phiên bản trò chơi, các cách đăng nhập từng có, cấp người chơi và màn xa nhất, cùng các cảnh cáo hoặc lệnh cấm vì vi phạm luật chơi công bằng nếu có. Trong đó không có tên, email hay ID thiết bị.
+- **Một bản ghi xóa ngắn gọn**: ID người chơi, thời điểm tạo tài khoản, chơi lần cuối và xóa, nền tảng và phiên bản trò chơi, các cách đăng nhập từng có, cấp người chơi và màn xa nhất, cùng các cảnh cáo hoặc lệnh cấm vì vi phạm luật chơi công bằng nếu có. Bản ghi này cũng giữ tên người chơi của bạn trong 90 ngày, để làm kế toán, hoàn tiền và giải quyết tranh chấp. Trong đó không bao giờ có email hay ID thiết bị.
 - **Hồ sơ chơi công bằng và mã quà tặng**: các trận bị máy chủ từ chối hoặc đánh dấu (kèm ID và tên người chơi của bạn) và các mã quà tặng bạn đã đổi, để ngăn lừa đảo và gian lận.
 - **Nếu tài khoản từng bị cấm**: các ID thiết bị đã băm vẫn bị cấm, để không ai xóa tài khoản nhằm lách lệnh cấm.
 - **Báo cáo sự cố và nhật ký máy chủ** có ID người chơi của bạn, cho đến khi tự hết hạn (30 ngày, nhật ký lỗi 90 ngày).

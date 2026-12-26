@@ -25,7 +25,7 @@ Você também pode falar comigo no [servidor do Discord]({{ site.discord }}).
 ## O que é mantido
 
 - **Registros de compras**: o que foi comprado, quando, o preço, o país da loja e o número da transação, com seu ID de jogador. Eles são necessários para a contabilidade, os impostos e o tratamento de reembolsos.
-- **Um breve registro da exclusão**: seu ID de jogador, quando a conta foi criada, usada pela última vez e excluída, a plataforma e a versão do jogo, quais tipos de login ela tinha, seu nível de jogador e a fase mais avançada, além de eventuais advertências por jogo desleal ou banimento. Ele não contém nome, e-mail nem ID do aparelho.
+- **Um breve registro da exclusão**: seu ID de jogador, quando a conta foi criada, usada pela última vez e excluída, a plataforma e a versão do jogo, quais tipos de login ela tinha, seu nível de jogador e a fase mais avançada, além de eventuais advertências por jogo desleal ou banimento. Por 90 dias, ele também guarda seu nome de jogador, para a contabilidade, os reembolsos e as contestações. Ele nunca contém e-mail nem ID do aparelho.
 - **Registros de jogo limpo e códigos bônus**: batalhas que o servidor recusou ou sinalizou (com seu ID e seu nome de jogador) e os códigos bônus que você resgatou, para evitar fraudes e trapaças.
 - **Se a conta foi banida**: os IDs de aparelho em forma de hash continuam banidos, para que ninguém escape de um banimento excluindo a conta.
 - **Relatórios de falhas e registros do servidor** com seu ID de jogador, até expirarem sozinhos (30 dias; registros de erros, 90 dias).

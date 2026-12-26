@@ -24,8 +24,8 @@ También puedes escribirme en el [servidor de Discord](https://discord.gg/G6ewzK
 
 ## Qué se conserva
 
-- **Registros de compras**: qué se compró, cuándo, el precio y el número de transacción de la tienda. Los necesito para la contabilidad, los impuestos y la gestión de reembolsos. Ya no llevan tu ID de jugador ni tu nombre, así que no se pueden relacionar contigo.
-- **Un resumen anónimo**: los días en que se creó y se eliminó la cuenta, la plataforma, la versión del juego, el nivel de jugador y hasta dónde llegaste, si iniciaba sesión con Google o Apple y si estaba baneada. No contiene ID de jugador, nombre, email ni información del dispositivo.
+- **Registros de compras**: qué se compró, cuándo, el precio y el número de transacción de la tienda. Los necesito para la contabilidad, los impuestos y la gestión de reembolsos. Ya no llevan tu ID de jugador ni tu nombre. Durante 90 días aún se pueden relacionar contigo mediante el registro de eliminación de abajo; después, ya no.
+- **Un breve registro de la eliminación**: tu ID y tu nombre de jugador durante 90 días, para la contabilidad, los reembolsos y las disputas. También incluye los días en que se creó la cuenta, se jugó por última vez y se eliminó, la plataforma, la versión del juego, el nivel de jugador y hasta dónde llegaste, si iniciaba sesión con Google o Apple y si estaba baneada. Pasados los 90 días se borran el ID y el nombre, y solo queda un resumen anónimo. Nunca contiene email ni información del dispositivo.
 
 Las compras las procesan Apple o Google, así que son ellos, y no yo, quienes conservan sus propios registros de cada pago según sus políticas de privacidad. Eliminar tu cuenta no cancela ni reembolsa las compras anteriores.
 

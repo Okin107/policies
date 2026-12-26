@@ -25,7 +25,7 @@ Kamu juga bisa menghubungiku di [server Discord]({{ site.discord }}).
 ## Yang disimpan
 
 - **Catatan pembelian**: apa yang dibeli, kapan, harganya, negara toko, dan nomor transaksinya, beserta ID pemainmu. Catatan ini diperlukan untuk pembukuan, pajak, dan mengurus refund.
-- **Catatan penghapusan singkat**: ID pemainmu, kapan akun dibuat, terakhir dimainkan, dan dihapus, platform dan versi game, jenis cara masuk yang dipakai, level pemain dan stage terjauhmu, serta catatan pelanggaran fair play atau ban kalau ada. Tidak ada nama, email, atau ID perangkat di dalamnya.
+- **Catatan penghapusan singkat**: ID pemainmu, kapan akun dibuat, terakhir dimainkan, dan dihapus, platform dan versi game, jenis cara masuk yang dipakai, level pemain dan stage terjauhmu, serta catatan pelanggaran fair play atau ban kalau ada. Selama 90 hari, nama pemainmu juga disimpan di sini untuk pembukuan, refund, dan sengketa. Email dan ID perangkat tidak pernah ada di dalamnya.
 - **Catatan fair play dan kode hadiah**: pertempuran yang ditolak atau ditandai server (dengan ID pemain dan nama pemainmu) dan kode hadiah yang kamu tukarkan, untuk mencegah penipuan dan kecurangan.
 - **Kalau akunnya kena ban**: ID perangkat yang di-hash tetap kena ban, jadi menghapus akun tidak bisa dipakai untuk mengakali ban.
 - **Laporan crash dan log server** yang memuat ID pemainmu, sampai terhapus sendiri (30 hari, log error 90 hari).

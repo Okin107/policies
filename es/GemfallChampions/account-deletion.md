@@ -25,7 +25,7 @@ También puedes escribirme en el [servidor de Discord]({{ site.discord }}).
 ## Qué se conserva
 
 - **Registros de compras**: qué se compró, cuándo, el precio, el país de la tienda y el número de transacción, con tu ID de jugador. Hacen falta para la contabilidad, los impuestos y la gestión de reembolsos.
-- **Un breve registro de la eliminación**: tu ID de jugador, cuándo se creó la cuenta, cuándo se jugó por última vez y cuándo se eliminó, la plataforma y la versión del juego, qué tipos de inicio de sesión tenía, tu nivel de jugador y la etapa más avanzada, y las posibles sanciones por juego sucio o suspensiones. No contiene nombre, email ni ID de dispositivo.
+- **Un breve registro de la eliminación**: tu ID de jugador, cuándo se creó la cuenta, cuándo se jugó por última vez y cuándo se eliminó, la plataforma y la versión del juego, qué tipos de inicio de sesión tenía, tu nivel de jugador y la etapa más avanzada, y las posibles sanciones por juego sucio o suspensiones. Durante 90 días incluye también tu nombre de jugador, para la contabilidad, los reembolsos y las disputas. Nunca contiene email ni ID de dispositivo.
 - **Registros de juego limpio y códigos de regalo**: las batallas que el servidor rechazó o marcó como sospechosas (con tu ID y tu nombre de jugador) y los códigos de regalo que canjeaste, para evitar el fraude y las trampas.
 - **Si la cuenta estaba suspendida**: los ID de dispositivo con hash siguen bloqueados, para que nadie pueda saltarse una suspensión borrando la cuenta.
 - **Informes de fallos y registros del servidor** con tu ID de jugador, hasta que caducan solos (30 días; los registros de errores, 90 días).

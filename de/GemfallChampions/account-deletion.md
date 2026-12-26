@@ -25,7 +25,7 @@ Du erreichst mich auch auf dem [Discord-Server]({{ site.discord }}).
 ## Was gespeichert bleibt
 
 - **Kaufdaten**: was wann zu welchem Preis gekauft wurde, das Land des Stores und die Transaktionsnummer, zusammen mit deiner Spieler-ID. Sie werden für Buchhaltung und Steuern gebraucht und um Erstattungen zu bearbeiten.
-- **Ein kurzer Löschvermerk**: deine Spieler-ID, wann das Konto erstellt, zuletzt gespielt und gelöscht wurde, Plattform und Spielversion, welche Arten der Anmeldung es hatte, dein Spieler-Level und deine weiteste Stage sowie Verwarnungen wegen unfairen Spiels oder eine Sperre. Name, E-Mail-Adresse oder Geräte-ID stehen nicht darin.
+- **Ein kurzer Löschvermerk**: deine Spieler-ID, wann das Konto erstellt, zuletzt gespielt und gelöscht wurde, Plattform und Spielversion, welche Arten der Anmeldung es hatte, dein Spieler-Level und deine weiteste Stage sowie Verwarnungen wegen unfairen Spiels oder eine Sperre. 90 Tage lang steht auch dein Spielername darin, für Buchhaltung, Erstattungen und Streitfälle. Eine E-Mail-Adresse oder Geräte-ID steht nie darin.
 - **Fair-Play-Daten und Geschenkcodes**: Kämpfe, die der Server abgelehnt oder als auffällig markiert hat (mit deiner Spieler-ID und deinem Spielernamen), und die Geschenkcodes, die du eingelöst hast, um Betrug und Schummeln zu verhindern.
 - **Falls das Konto gesperrt war**: Die gehashten Geräte-IDs bleiben gesperrt, damit niemand eine Sperre umgeht, indem er das Konto löscht.
 - **Absturzberichte und Serverprotokolle** mit deiner Spieler-ID, bis sie von selbst ablaufen (30 Tage, Fehlerprotokolle 90 Tage).

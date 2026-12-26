@@ -25,7 +25,7 @@ Puoi scrivermi anche sul [server Discord]({{ site.discord }}).
 ## Cosa viene conservato
 
 - **Dati degli acquisti**: cosa è stato comprato, quando, il prezzo, il paese dello store e il numero di transazione, con il tuo ID giocatore. Servono per la contabilità, le tasse e la gestione dei rimborsi.
-- **Una breve traccia dell'eliminazione**: il tuo ID giocatore, quando l'account è stato creato, usato per l'ultima volta ed eliminato, la piattaforma e la versione del gioco, i tipi di accesso che aveva, il tuo livello giocatore e la tappa più avanzata, ed eventuali richiami per gioco scorretto o ban. Non contiene nome, email o ID del dispositivo.
+- **Una breve traccia dell'eliminazione**: il tuo ID giocatore, quando l'account è stato creato, usato per l'ultima volta ed eliminato, la piattaforma e la versione del gioco, i tipi di accesso che aveva, il tuo livello giocatore e la tappa più avanzata, ed eventuali richiami per gioco scorretto o ban. Per 90 giorni contiene anche il tuo nome giocatore, per la contabilità, i rimborsi e le contestazioni. Non contiene mai email o ID del dispositivo.
 - **Dati sul fair play e codici regalo**: le battaglie che il server ha rifiutato o segnalato (con il tuo ID giocatore e il tuo nome giocatore) e i codici regalo che hai riscattato, per prevenire frodi e imbrogli.
 - **Se l'account era bannato**: gli ID dei dispositivi in forma di hash restano bannati, così nessuno può aggirare un ban eliminando l'account.
 - **Segnalazioni di crash e registri del server** con il tuo ID giocatore, finché non scadono da soli (30 giorni, 90 giorni per i registri degli errori).

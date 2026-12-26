@@ -24,8 +24,8 @@ Du erreichst mich auch auf dem [Discord-Server](https://discord.gg/G6ewzKfB9r).
 
 ## Was gespeichert bleibt
 
-- **Kaufdaten**: was wann zu welchem Preis gekauft wurde und die Transaktionsnummer des Stores. Ich brauche sie für Buchhaltung und Steuern und um Erstattungen zu bearbeiten. Deine Spieler-ID und dein Name stehen nicht mehr dabei, sie lassen sich also nicht mehr dir zuordnen.
-- **Eine anonyme Zusammenfassung**: die Tage, an denen das Konto erstellt und gelöscht wurde, Plattform, Spielversion, Spieler-Level und wie weit du gekommen bist, ob das Konto mit Google oder Apple angemeldet war und ob es gesperrt war. Spieler-ID, Name, E-Mail-Adresse oder Geräteinformationen stehen nicht darin.
+- **Kaufdaten**: was wann zu welchem Preis gekauft wurde und die Transaktionsnummer des Stores. Ich brauche sie für Buchhaltung und Steuern und um Erstattungen zu bearbeiten. Deine Spieler-ID und dein Name stehen nicht mehr dabei. 90 Tage lang lassen sie sich über den Löschvermerk unten noch dir zuordnen, danach nicht mehr.
+- **Ein kurzer Löschvermerk**: deine Spieler-ID und dein Spielername für 90 Tage, für Buchhaltung, Erstattungen und Streitfälle. Dazu die Tage, an denen das Konto erstellt, zuletzt gespielt und gelöscht wurde, Plattform, Spielversion, Spieler-Level und wie weit du gekommen bist, ob das Konto mit Google oder Apple angemeldet war und ob es gesperrt war. Nach 90 Tagen werden Spieler-ID und Name entfernt, und nur eine anonyme Zusammenfassung bleibt. E-Mail-Adresse oder Geräteinformationen stehen nie darin.
 
 Käufe laufen über Apple oder Google. Deren eigene Zahlungsdaten liegen deshalb bei ihnen, nach ihren Datenschutzbestimmungen, und nicht bei mir. Wenn du dein Konto löschst, werden frühere Käufe weder storniert noch erstattet.
 

@@ -24,8 +24,8 @@ Bạn cũng có thể nhắn cho mình trên [máy chủ Discord](https://discor
 
 ## Những gì được giữ lại
 
-- **Hồ sơ giao dịch**: đã mua gì, khi nào, giá bao nhiêu và mã giao dịch của cửa hàng. Mình cần những thông tin này để làm kế toán, khai thuế và xử lý hoàn tiền. Hồ sơ không còn ID hay tên người chơi, nên không thể truy ngược về bạn.
-- **Một bản tóm tắt ẩn danh**: ngày tạo và ngày xóa tài khoản, nền tảng, phiên bản trò chơi, cấp người chơi và bạn đã đi được đến đâu, có đăng nhập bằng Google hoặc Apple hay không, và có từng bị cấm hay không. Trong đó không có ID người chơi, tên, email hay thông tin thiết bị.
+- **Hồ sơ giao dịch**: đã mua gì, khi nào, giá bao nhiêu và mã giao dịch của cửa hàng. Mình cần những thông tin này để làm kế toán, khai thuế và xử lý hoàn tiền. Hồ sơ không còn ID hay tên người chơi. Trong 90 ngày vẫn có thể truy ngược về bạn qua bản ghi xóa bên dưới, sau đó thì không.
+- **Một bản ghi xóa ngắn gọn**: ID và tên người chơi của bạn trong 90 ngày, để làm kế toán, hoàn tiền và giải quyết tranh chấp. Trong đó còn có ngày tạo tài khoản, ngày chơi lần cuối và ngày xóa, nền tảng, phiên bản trò chơi, cấp người chơi và bạn đã đi được đến đâu, có đăng nhập bằng Google hoặc Apple hay không, và có từng bị cấm hay không. Sau 90 ngày, ID và tên bị xóa, chỉ còn lại một bản tóm tắt ẩn danh. Trong đó không bao giờ có email hay thông tin thiết bị.
 
 Giao dịch do Apple hoặc Google xử lý, nên hồ sơ thanh toán do hai bên đó lưu theo chính sách bảo mật riêng, không phải do mình lưu. Xóa tài khoản không hủy hay hoàn tiền các giao dịch trước đây.
 

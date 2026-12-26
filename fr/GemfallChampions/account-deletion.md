@@ -25,7 +25,7 @@ Tu peux aussi me joindre sur le [serveur Discord]({{ site.discord }}).
 ## Ce qui est conservé
 
 - **L'historique des achats** : ce qui a été acheté, quand, à quel prix, le pays du magasin et le numéro de transaction, avec ton ID joueur. Ces données sont nécessaires pour la comptabilité, les impôts et le traitement des remboursements.
-- **Une courte trace de la suppression** : ton ID joueur, les dates de création, de dernière partie et de suppression du compte, la plateforme et la version du jeu, les types de connexion utilisés, ton niveau de joueur et ton étape la plus avancée, et les éventuels avertissements ou bannissements pour triche. Elle ne contient ni nom, ni e-mail, ni ID d'appareil.
+- **Une courte trace de la suppression** : ton ID joueur, les dates de création, de dernière partie et de suppression du compte, la plateforme et la version du jeu, les types de connexion utilisés, ton niveau de joueur et ton étape la plus avancée, et les éventuels avertissements ou bannissements pour triche. Elle garde aussi ton nom de joueur pendant 90 jours, pour la comptabilité, les remboursements et les litiges. Elle ne contient jamais d'e-mail ni d'ID d'appareil.
 - **Les données de fair-play et les codes cadeaux** : les combats refusés ou signalés par le serveur (avec ton ID joueur et ton nom de joueur) et les codes cadeaux que tu as utilisés, pour empêcher la fraude et la triche.
 - **Si le compte était banni** : les ID d'appareil hachés restent bannis, pour qu'on ne puisse pas contourner un bannissement en supprimant son compte.
 - **Les rapports de plantage et les journaux du serveur** avec ton ID joueur, jusqu'à leur expiration automatique (30 jours, 90 jours pour les journaux d'erreurs).

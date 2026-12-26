@@ -24,8 +24,8 @@ Bana [Discord sunucusundan](https://discord.gg/G6ewzKfB9r) da ulaşabilirsin.
 
 ## Neler saklanır
 
-- **Satın alma kayıtları**: ne alındığı, ne zaman alındığı, fiyatı ve mağazanın işlem numarası. Muhasebe, vergi ve iade işlemleri için gereklidir. Artık oyuncu kimliğini ya da adını içermezler, yani seninle ilişkilendirilemezler.
-- **Anonim bir özet**: hesabın açıldığı ve silindiği günler, platform, oyun sürümü, oyuncu seviyesi ve ne kadar ilerlediğin, Google ya da Apple ile giriş yapılıp yapılmadığı ve hesabın yasaklı olup olmadığı. İçinde oyuncu kimliği, ad, e-posta ya da cihaz bilgisi yoktur.
+- **Satın alma kayıtları**: ne alındığı, ne zaman alındığı, fiyatı ve mağazanın işlem numarası. Muhasebe, vergi ve iade işlemleri için gereklidir. Artık oyuncu kimliğini ya da adını içermezler. 90 gün boyunca aşağıdaki silme kaydı üzerinden seninle ilişkilendirilebilirler, sonrasında ilişkilendirilemezler.
+- **Kısa bir silme kaydı**: muhasebe, iadeler ve anlaşmazlıklar için 90 gün boyunca oyuncu kimliğin ve oyuncu adın. Ayrıca hesabın açıldığı, en son oynandığı ve silindiği günler, platform, oyun sürümü, oyuncu seviyesi ve ne kadar ilerlediğin, Google ya da Apple ile giriş yapılıp yapılmadığı ve hesabın yasaklı olup olmadığı. 90 gün sonra kimlik ve ad silinir, geriye yalnızca anonim bir özet kalır. İçinde hiçbir zaman e-posta ya da cihaz bilgisi bulunmaz.
 
 Satın almaları Apple ya da Google işler. Bu yüzden ödemeyle ilgili kendi kayıtlarını ben değil, kendi gizlilik politikalarına göre onlar saklar. Hesabını silmek geçmiş satın almaları iptal etmez, iade de sağlamaz.
 

@@ -25,7 +25,7 @@ Bana [Discord sunucusundan]({{ site.discord }}) da ulaşabilirsin.
 ## Neler saklanır
 
 - **Satın alma kayıtları**: ne alındığı, ne zaman alındığı, fiyatı, mağazanın ülkesi ve işlem numarası, oyuncu ID'nle birlikte. Muhasebe, vergi ve iade işlemleri için gereklidir.
-- **Kısa bir silme kaydı**: oyuncu ID'n, hesabın ne zaman açıldığı, en son ne zaman oynandığı ve ne zaman silindiği, platform ve oyun sürümü, hangi giriş türlerinin bağlı olduğu, oyuncu seviyen ve ulaştığın en ileri aşama, varsa adil oyun ihlalleri veya yasak. İçinde ad, e-posta ya da cihaz kimliği yoktur.
+- **Kısa bir silme kaydı**: oyuncu ID'n, hesabın ne zaman açıldığı, en son ne zaman oynandığı ve ne zaman silindiği, platform ve oyun sürümü, hangi giriş türlerinin bağlı olduğu, oyuncu seviyen ve ulaştığın en ileri aşama, varsa adil oyun ihlalleri veya yasak. Muhasebe, iadeler ve anlaşmazlıklar için oyuncu adın da 90 gün boyunca bu kayıtta kalır. İçinde hiçbir zaman e-posta ya da cihaz kimliği bulunmaz.
 - **Adil oyun kayıtları ve hediye kodları**: sunucunun reddettiği ya da işaretlediği savaşlar (oyuncu ID'n ve oyuncu adınla) ve kullandığın hediye kodları, dolandırıcılığı ve hileyi önlemek için.
 - **Hesap yasaklandıysa**: hash'lenmiş cihaz kimlikleri yasaklı kalır, böylece hesap silinerek yasak aşılamaz.
 - Oyuncu ID'ni içeren **çökme raporları ve sunucu günlükleri**, süreleri kendiliğinden dolana kadar (30 gün, hata günlükleri 90 gün).

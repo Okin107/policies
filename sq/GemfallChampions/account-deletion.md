@@ -25,7 +25,7 @@ Mund të më gjesh edhe në [serverin e Discord-it]({{ site.discord }}).
 ## Çfarë ruhet
 
 - **Të dhënat e blerjeve**: çfarë u ble, kur, me çfarë çmimi, shteti i dyqanit dhe numri i transaksionit, bashkë me ID-në tënde të lojtarit. Duhen për kontabilitetin dhe taksat, si dhe për kthimin e parave.
-- **Një shënim i shkurtër për fshirjen**: ID-ja jote e lojtarit, kur u krijua llogaria, kur u luajt për herë të fundit dhe kur u fshi, platforma dhe versioni i lojës, çfarë lloj hyrjesh kishte, niveli i lojtarit dhe etapa më e largët, si dhe paralajmërimet për lojë të pandershme ose bllokimi, nëse ka pasur. Nuk përmban emër, email apo ID pajisjeje.
+- **Një shënim i shkurtër për fshirjen**: ID-ja jote e lojtarit, kur u krijua llogaria, kur u luajt për herë të fundit dhe kur u fshi, platforma dhe versioni i lojës, çfarë lloj hyrjesh kishte, niveli i lojtarit dhe etapa më e largët, si dhe paralajmërimet për lojë të pandershme ose bllokimi, nëse ka pasur. Për 90 ditë mban edhe emrin tënd të lojtarit, për llogaritë, rimbursimet dhe mosmarrëveshjet. Nuk përmban kurrë email apo ID pajisjeje.
 - **Të dhënat e lojës së ndershme dhe kodet e dhuratave**: betejat që serveri i refuzoi ose i shënoi si të dyshimta (me ID-në dhe emrin tënd të lojtarit) dhe kodet e dhuratave që ke përdorur, për të parandaluar mashtrimet dhe hilet.
 - **Nëse llogaria ishte e bllokuar**: ID-të e pajisjeve si hash mbeten të bllokuara, që askush të mos i shmanget bllokimit duke fshirë llogarinë.
 - **Raportet e gabimeve dhe regjistrat e serverit** me ID-në tënde të lojtarit, derisa të skadojnë vetë (30 ditë, regjistrat e gabimeve 90 ditë).
