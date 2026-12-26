@@ -1,5 +1,5 @@
-# Idle Adventure — Icon Attributions
-
+---
+---
 This game uses icons from [Flaticon](https://www.flaticon.com). Below are the attributions for all icons used.
 
 ## Stage Panel

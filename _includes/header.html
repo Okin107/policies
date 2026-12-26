@@ -1,38 +1,43 @@
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">{{ t.ui.skip }}</a>
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="/" aria-label="PHMN Games home"><img src="/assets/brand/phmn-logo.png" alt="PHMN Games" width="181" height="60"></a>
-    <nav class="nav" aria-label="Main">
+    <a class="brand" href="{{ pre }}/" aria-label="{{ t.ui.home_aria }}"><img src="/assets/brand/phmn-logo.png" alt="PHMN Games" width="181" height="60"></a>
+    <nav class="nav">
       <div class="dd">
-        <button class="dd-btn" type="button" aria-expanded="false">Games</button>
+        <button class="dd-btn" type="button" aria-expanded="false">{{ t.ui.games }}</button>
         <div class="dd-menu">
-          {% for g in site.data.games %}<a class="dd-game" href="{{ g.url }}"><img src="{{ g.icon }}" alt="" width="44" height="44"><span><b>{{ g.name }}</b><small class="{{ g.status }}">{% include status.html game=g %}</small></span></a>
+          {% for g in site.data.games %}<a class="dd-game" href="{% include gurl.html game=g %}"><img src="{{ g.icon }}" alt="" width="44" height="44"><span><b>{{ g.name }}</b><small class="{{ g.status }}">{% include status.html game=g %}</small></span></a>
           {% endfor %}
         </div>
       </div>
-      <a class="nav-link" href="/#community">Community</a>
+      <a class="nav-link" href="{{ pre }}/#community">{{ t.ui.community }}</a>
       <div class="dd">
-        <button class="dd-btn" type="button" aria-expanded="false">Support</button>
+        <button class="dd-btn" type="button" aria-expanded="false">{{ t.ui.support }}</button>
         <div class="dd-menu dd-wide">
-          {% for g in site.data.games %}<div class="dd-col"><h6>{{ g.name }}</h6>{% for d in g.docs %}<a href="{{ g.url }}{{ d.file }}">{{ d.title }}</a>{% endfor %}</div>
-          {% endfor %}<div class="dd-col"><h6>PHMN Games</h6><a href="/impressum/">Impressum</a><a href="{{ site.discord }}">Discord</a></div>
+          {% for g in site.data.games %}<div class="dd-col"><h6>{{ g.name }}</h6>{% for d in g.docs %}{% include dlink.html game=g doc=d %}{% endfor %}</div>
+          {% endfor %}<div class="dd-col"><h6>PHMN Games</h6><a href="/impressum/">{{ t.ui.legal_notice }}</a><a href="{{ site.discord }}">Discord</a></div>
         </div>
       </div>
+      <div class="dd lang-dd">
+        <button class="dd-btn" type="button" aria-expanded="false" aria-label="{{ t.ui.language }}"><svg class="globe" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg></button>
+        <div class="dd-menu lang-menu">{% include langs.html %}</div>
+      </div>
     </nav>
-    <a class="btn btn-gold btn-sm head-cta" href="/contact/">Contact us</a>
-    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+    <a class="btn btn-gold btn-sm head-cta" href="{{ pre }}/contact/">{{ t.ui.contact_us }}</a>
+    <button class="burger" type="button" aria-label="{{ t.ui.open_menu }}" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
   </div>
 </header>
 {% comment %}Outside the header: its backdrop-filter would trap this fixed menu inside the bar{% endcomment %}
 <div class="mnav" id="mnav" hidden>
   <div class="wrap">
-    <p class="mnav-h">Games</p>
-    {% for g in site.data.games %}<a class="dd-game" href="{{ g.url }}"><img src="{{ g.icon }}" alt="" width="44" height="44"><span><b>{{ g.name }}</b><small class="{{ g.status }}">{% include status.html game=g %}</small></span></a>
+    <p class="mnav-h">{{ t.ui.games }}</p>
+    {% for g in site.data.games %}<a class="dd-game" href="{% include gurl.html game=g %}"><img src="{{ g.icon }}" alt="" width="44" height="44"><span><b>{{ g.name }}</b><small class="{{ g.status }}">{% include status.html game=g %}</small></span></a>
     {% endfor %}
-    <a class="mnav-link" href="/#community">Community</a>
-    {% for g in site.data.games %}<details class="mnav-group"><summary>{{ g.name }}: support</summary>{% for d in g.docs %}<a href="{{ g.url }}{{ d.file }}">{{ d.title }}</a>{% endfor %}</details>
+    <a class="mnav-link" href="{{ pre }}/#community">{{ t.ui.community }}</a>
+    {% for g in site.data.games %}<details class="mnav-group"><summary>{% assign gs = t.ui.game_support | replace: '{game}', g.name %}{{ gs }}</summary>{% for d in g.docs %}{% include dlink.html game=g doc=d %}{% endfor %}</details>
     {% endfor %}
-    <a class="mnav-link" href="/impressum/">Impressum</a>
-    <a class="btn btn-gold btn-block" href="/contact/">Contact us</a>
+    <a class="mnav-link" href="/impressum/">{{ t.ui.legal_notice }}</a>
+    <details class="mnav-group mnav-lang"><summary>{{ t.ui.language }}</summary>{% include langs.html %}</details>
+    <a class="btn btn-gold btn-block" href="{{ pre }}/contact/">{{ t.ui.contact_us }}</a>
   </div>
 </div>

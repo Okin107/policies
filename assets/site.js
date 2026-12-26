@@ -1,3 +1,33 @@
+// The page's own words (menus, buttons) in its language: _data/i18n/<code>.json, put on the page by _layouts/base.html
+var T = window.PHMN_T || {};
+
+// Language: a click in the picker is remembered; a visitor whose phone speaks another language the page exists in gets one
+// line at the top with a link to it (never a forced redirect). Closing the line or picking a language ends it.
+(function () {
+  var P = window.PHMN_L, KEY = 'phmn-lang';
+  if (!P) return;
+  function keep(code) { try { localStorage.setItem(KEY, code); } catch (e) {} }
+  document.querySelectorAll('a[data-lang]').forEach(function (a) { a.addEventListener('click', function () { keep(a.dataset.lang); }); });
+  var picked = null;
+  try { picked = localStorage.getItem(KEY); } catch (e) {}
+  if (picked) return;
+  function code(tag) {
+    tag = tag.toLowerCase();
+    if (tag.indexOf('zh') === 0) return /hant|tw|hk|mo/.test(tag) ? 'zh-tw' : 'zh-cn';
+    return tag.split('-')[0].replace(/^in$/, 'id');
+  }
+  var want = null, list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+  for (var i = 0; i < list.length && !want; i++) { var c = code(list[i]); if (P.alts.indexOf(c) >= 0) want = c; }
+  var bar = document.querySelector('.lang-hint');
+  if (!want || want === P.code || !P.hints[want] || !bar) return;
+  var a = document.createElement('a'), x = document.createElement('button');
+  a.href = (want === 'en' ? '' : '/' + want) + P.bare; a.lang = want; a.textContent = P.hints[want];
+  a.addEventListener('click', function () { keep(want); });
+  x.type = 'button'; x.textContent = '✕'; x.setAttribute('aria-label', T.close);
+  x.addEventListener('click', function () { keep(P.code); bar.hidden = true; });
+  bar.appendChild(a); bar.appendChild(x); bar.hidden = false;
+})();
+
 // Header: dropdowns (hover on desktop, tap anywhere) and the phone menu
 (function () {
   var dds = document.querySelectorAll('.dd');
@@ -34,7 +64,7 @@
   var mnav = document.getElementById('mnav');
   function setMenu(open) {
     burger.setAttribute('aria-expanded', String(open));
-    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    burger.setAttribute('aria-label', open ? T.close_menu : T.open_menu);
     mnav.hidden = !open;
     document.body.classList.toggle('menu-open', open);
   }
@@ -68,7 +98,7 @@
       v.muted = !v.muted;
       if (!v.muted) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
       btn.textContent = v.muted ? '🔇' : '🔊';
-      btn.setAttribute('aria-label', v.muted ? 'Turn sound on' : 'Turn sound off');
+      btn.setAttribute('aria-label', v.muted ? T.sound_on : T.sound_off);
     });
   });
 })();
@@ -98,7 +128,7 @@
       at = (i + thumbs.length) % thumbs.length;
       var t = thumbs[at];
       thumbs.forEach(function (o) { o.classList.toggle('on', o === t); o.setAttribute('aria-pressed', String(o === t)); });
-      img.src = t.dataset.full; img.alt = t.dataset.alt + ', on a tablet';
+      img.src = t.dataset.full; img.alt = T.on_tablet.replace('{screen}', t.dataset.alt);
       main.href = t.dataset.full; main.dataset.alt = t.dataset.alt;
     }
     thumbs.forEach(function (t, i) { t.addEventListener('click', function () { show(i); }); });
@@ -115,12 +145,14 @@
   if (!groups.length) return;
   var lb = document.createElement('div');
   lb.className = 'lb'; lb.hidden = true;
-  lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true'); lb.setAttribute('aria-label', 'Screenshot viewer');
-  lb.innerHTML = '<img alt=""><p></p><button class="lb-x" type="button" aria-label="Close">✕</button>' +
-    '<button class="lb-prev" type="button" aria-label="Previous screen">‹</button><button class="lb-next" type="button" aria-label="Next screen">›</button>';
+  lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true'); lb.setAttribute('aria-label', T.viewer);
+  lb.innerHTML = '<img alt=""><p></p><button class="lb-x" type="button">✕</button><button class="lb-prev" type="button">‹</button><button class="lb-next" type="button">›</button>';
+  lb.querySelector('.lb-x').setAttribute('aria-label', T.close);
+  lb.querySelector('.lb-prev').setAttribute('aria-label', T.prev);
+  lb.querySelector('.lb-next').setAttribute('aria-label', T.next);
   document.body.appendChild(lb);
   var img = lb.querySelector('img'), cap = lb.querySelector('p'), items = [], at = 0, back = null;
-  function show(i) { at = (i + items.length) % items.length; img.src = items[at].src; img.alt = items[at].alt; cap.textContent = items[at].alt + '  (' + (at + 1) + ' of ' + items.length + ')'; }
+  function show(i) { at = (i + items.length) % items.length; img.src = items[at].src; img.alt = items[at].alt; cap.textContent = items[at].alt + '  (' + (at + 1) + '/' + items.length + ')'; }
   function open(list, i, from) { items = list; back = from; show(i); lb.hidden = false; document.body.classList.add('lb-open'); lb.querySelector('.lb-x').focus(); }
   function close() { lb.hidden = true; document.body.classList.remove('lb-open'); img.removeAttribute('src'); if (back) back.focus(); }
   groups.forEach(function (g) {

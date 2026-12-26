@@ -1,4 +1,7 @@
+# Every text lives in _data/i18n/<code>.json (en.json = the source, same shape in every language). Here: links, files, status.
+# langs = the languages the game itself speaks; docs with loc: true have a page per language, the others are English only.
 - key: IdleAdventure
+  langs: [en, el, de, fr, es, it, pt, ru, ja, ko, zh-cn, zh-tw, tr, id, th, vi, pl]
   name: Idle Adventure
   url: /IdleAdventure/
   icon: /assets/ia_icon.png
@@ -9,32 +12,21 @@
   logo_size: [801, 297]
   status: out
   taps: https://ia.phmn-solutions.com/erp/api/site/store-tap
-  short: Build your team, discover artifacts, prestige for permanent power and conquer the endless worlds.
-  apple: https://apps.apple.com/us/app/idleadventure/id6769121473
+  apple: https://apps.apple.com/app/idleadventure/id6769121473
   google: https://play.google.com/store/apps/details?id=com.pmn.idleadventure&referrer=utm_source%3Dwebsite%26utm_medium%3Dsite
-  media_sub: "Three short looks at the game, then the screens. Tap a screen to see it big."
   video_ratio: "540 / 1170"
   videos:
-    - {src: /IdleAdventure/assets/preview-1.mp4, poster: /IdleAdventure/assets/preview-1-poster.jpg, label: Gameplay}
-    - {src: /IdleAdventure/assets/preview-2.mp4, poster: /IdleAdventure/assets/preview-2-poster.jpg, label: Grow stronger}
-    - {src: /IdleAdventure/assets/preview-3.mp4, poster: /IdleAdventure/assets/preview-3-poster.jpg, label: Play your way}
-  tablet_sub: "Every screen has its own landscape layout for iPad and Android tablets: the battle on one side, your team and upgrades on the other. Register and your save follows you to any device."
-  perks: ["No ads", "No energy", "No timers", "Phone, tablet and foldable"]
+    - {src: /IdleAdventure/assets/preview-1.mp4, poster: /IdleAdventure/assets/preview-1-poster.jpg}
+    - {src: /IdleAdventure/assets/preview-2.mp4, poster: /IdleAdventure/assets/preview-2-poster.jpg}
+    - {src: /IdleAdventure/assets/preview-3.mp4, poster: /IdleAdventure/assets/preview-3-poster.jpg}
   # Store screens (captions burned in), from the SSD's App Store sets: assets/store/phone-NN.webp (720 wide), tab-NN.webp (iPad, 1600) + tab-NN-s.webp (400)
-  shots:
-    - {n: "01", alt: "The idle RPG that's fair"}
-    - {n: "02", alt: "Climb the leaderboard"}
-    - {n: "03", alt: "Progress while you sleep"}
-    - {n: "04", alt: "Hire heroes to fight for you"}
-    - {n: "05", alt: "Unlock Hero Mastery"}
-    - {n: "06", alt: "Explore the Rune Temple"}
-    - {n: "07", alt: "Forge epic gear"}
-    - {n: "08", alt: "Conquer every world"}
+  shots: ["01", "02", "03", "04", "05", "06", "07", "08"]
   docs:
-    - {file: privacy-policy, title: Privacy policy}
-    - {file: account-deletion, title: Account and data deletion}
-    - {file: attributions, title: Attributions}
+    - {file: privacy-policy}
+    - {file: account-deletion, loc: true}
+    - {file: attributions}
 - key: IdleAdventureChampions
+  langs: [en, el, de, fr, es, it, pt, ru, ja, ko, zh-cn, zh-tw, tr, id, th, vi]
   name: "Idle Adventure: Champions"
   url: /IdleAdventureChampions/
   icon: /assets/champions_icon.png
@@ -47,33 +39,20 @@
   # Just launched: a NEW tag beside "Live now" (home card, menu, game page). Remove once it is old news.
   new: true
   taps: https://champions.phmn-solutions.com/erp/api/site/store-tap
-  short: Recruit heroes, build your squad and battle across the realms.
-  apple: https://apps.apple.com/us/app/idle-adventure-champions/id6807158171
+  apple: https://apps.apple.com/app/idle-adventure-champions/id6807158171
   google: https://play.google.com/store/apps/details?id=com.phmn.idleadventurechampions&referrer=utm_source%3Dwebsite%26utm_medium%3Dsite
-  media_sub: "A 30 second look, then the screens. Tap a screen to see it big."
   video_ratio: "540 / 1170"
   videos:
-    - {src: /IdleAdventureChampions/assets/preview-1.mp4, poster: /IdleAdventureChampions/assets/preview-1-poster.jpg, label: Gameplay}
-  tablet_sub: "On iPad and Android tablets the battle and the map get the whole width, with your deck right beside them. Sign in with Google or Apple to take your save to a new device."
-  perks: ["No ads", "No energy", "Auto Play", "Phone, tablet and foldable"]
+    - {src: /IdleAdventureChampions/assets/preview-1.mp4, poster: /IdleAdventureChampions/assets/preview-1-poster.jpg}
   # Store screens (captions burned in), from the SSD's App Store sets: assets/store/phone-NN.webp (720 wide), tab-NN.webp (iPad, 1600) + tab-NN-s.webp (400)
-  shots:
-    - {n: "01", alt: "Collect heroes, conquer worlds"}
-    - {n: "02", alt: "Outplay enemy decks"}
-    - {n: "03", alt: "Epic card battles"}
-    - {n: "04", alt: "Build your dream deck"}
-    - {n: "05", alt: "Level up legendary heroes"}
-    - {n: "06", alt: "Brave the Wildlands"}
-    - {n: "07", alt: "Draw new champions"}
-    - {n: "08", alt: "Scale the towers"}
-    - {n: "09", alt: "Join a guild with friends"}
-    - {n: "10", alt: "Climb the leaderboard"}
+  shots: ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10"]
   docs:
-    - {file: privacy-policy, title: Privacy policy}
-    - {file: account-deletion, title: Account and data deletion}
-    - {file: refund-policy, title: Refund policy}
-    - {file: attributions, title: Attributions}
+    - {file: privacy-policy}
+    - {file: account-deletion, loc: true}
+    - {file: refund-policy, loc: true}
+    - {file: attributions}
 - key: GemfallChampions
+  langs: [en, el, de, fr, es, it, pt, ru, ja, ko, zh-cn, zh-tw, tr, id, th, vi, sq]
   name: Gemfall Champions
   url: /GemfallChampions/
   icon: /assets/gemfall_icon.png
@@ -82,33 +61,18 @@
   splash: /GemfallChampions/assets/splash.jpg
   logo: /GemfallChampions/assets/logo.png
   logo_size: [956, 399]
-  # coming = no store buttons, a "Coming <launch>" badge instead. At release: status out, add apple + google (+ taps), drop launch.
+  # coming = no store buttons, a "Coming" badge instead (text: games.<key>.coming in _data/i18n). At release: status out, add apple + google (+ taps).
   status: coming
-  launch: January 2027
   # beta = a "Join the Open Beta" button under the Coming badge (home card + game page); drop at release
   beta: /GemfallChampions/open-beta
   genre: ["Puzzle game", "Role-playing game"]
-  short: Match gems to power up your heroes, unleash their skills and battle through a world of chapters, towers and arenas.
-  media_sub: "A 28 second look, then the screens. Tap a screen to see it big."
   video_ratio: "9 / 16"
   videos:
-    - {src: /GemfallChampions/assets/trailer.mp4, poster: /GemfallChampions/assets/trailer-poster.jpg, label: Gameplay}
-  tablet_sub: "On iPad and Android tablets the gem board and your team sit side by side, with room to breathe. Foldables get the same layout when open."
-  perks: ["No ads", "No energy", "Phone, tablet and foldable"]
+    - {src: /GemfallChampions/assets/trailer.mp4, poster: /GemfallChampions/assets/trailer-poster.jpg}
   # Store screens (captions burned in), from the SSD's App Store sets: assets/store/phone-NN.webp (720 wide), tab-NN.webp (iPad, 1600) + tab-NN-s.webp (400)
-  shots:
-    - {n: "01", alt: "No ads, no energy: just match and battle"}
-    - {n: "02", alt: "Unleash hero skills"}
-    - {n: "03", alt: "Collect 42 heroes"}
-    - {n: "04", alt: "Summon legends, a free draw every day"}
-    - {n: "05", alt: "400 stages of adventure"}
-    - {n: "06", alt: "PvP Arena: climb the ranks"}
-    - {n: "07", alt: "Endless Tower: climb as high as you can"}
-    - {n: "08", alt: "Level up and star up"}
-    - {n: "09", alt: "Skills and special gems build big combos"}
-    - {n: "10", alt: "Daily quests and rewards"}
+  shots: ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10"]
   docs:
-    - {file: open-beta, title: Open beta}
-    - {file: privacy-policy, title: Privacy policy}
-    - {file: account-deletion, title: Account and data deletion}
-    - {file: attributions, title: Attributions}
+    - {file: open-beta, loc: true}
+    - {file: privacy-policy}
+    - {file: account-deletion, loc: true}
+    - {file: attributions}

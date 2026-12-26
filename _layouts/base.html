@@ -1,31 +1,37 @@
-<!doctype html>
-<html lang="{{ page.lang | default: 'en' }}">
+{% include i18n.html %}{% include alts.html %}{% assign pl = page.lang | default: "en" %}{% assign lrow = site.data.langs | where: "code", pl | first %}<!doctype html>
+<html lang="{{ lrow.tag }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 {% assign g = site.data.games | where: "key", page.game | first %}{% assign dname = page.name | remove: ".md" %}{% assign d = g.docs | where: "file", dname | first %}
-{% if d %}{% capture ptitle %}{{ d.title }} · {{ g.name }}{% endcapture %}{% elsif page.title %}{% assign ptitle = page.title %}{% else %}{% assign ptitle = site.title %}{% endif %}
-{% if page.seo_title %}{% assign ftitle = page.seo_title %}{% elsif ptitle == site.title %}{% assign ftitle = ptitle %}{% else %}{% capture ftitle %}{{ ptitle }} · PHMN Games{% endcapture %}{% endif %}
-<title>{{ ftitle }}</title>
-<meta name="description" content="{% if d %}{{ d.title }} for {{ g.name }}, a game by PHMN Games.{% else %}{{ page.description | default: site.description }}{% endif %}">
+{% if d %}{% capture ftitle %}{{ t.docs[d.file] }} · {{ g.name }} · PHMN Games{% endcapture %}{% assign fdesc = t.ui.doc_description | replace: '{doc}', t.docs[d.file] | replace: '{game}', g.name %}{% if page.description %}{% assign fdesc = page.description %}{% endif %}
+{% elsif page.layout == 'game' %}{% assign ftitle = t.games[g.key].seo_title %}{% assign fdesc = t.games[g.key].description %}
+{% elsif page.layout == 'home' %}{% assign ftitle = t.home.seo_title %}{% assign fdesc = t.home.description %}
+{% elsif page.layout == 'contact' %}{% capture ftitle %}{{ t.ui.contact_us }} · PHMN Games{% endcapture %}{% assign fdesc = t.contact.description %}
+{% elsif page.layout == 'notfound' %}{% capture ftitle %}{{ t.ui.not_found_title }} · PHMN Games{% endcapture %}{% assign fdesc = site.description %}
+{% else %}{% capture ftitle %}{{ page.title }} · PHMN Games{% endcapture %}{% assign fdesc = page.description | default: site.description %}{% endif %}
+<title>{{ ftitle | escape }}</title>
+<meta name="description" content="{{ fdesc | escape }}">
 <meta name="theme-color" content="#120d26">
-<meta property="og:title" content="{{ ftitle }}">
-<meta property="og:description" content="{{ page.description | default: site.description }}">
+<meta property="og:title" content="{{ ftitle | escape }}">
+<meta property="og:description" content="{{ fdesc | escape }}">
 <meta property="og:image" content="{{ site.url }}{{ page.og_image | default: '/assets/phmn_banner.jpg' }}">
 <link rel="icon" href="/assets/brand/favicon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <link rel="preload" href="/assets/LilitaOne-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=14">
+<link rel="stylesheet" href="/assets/site.css?v=15">
 {% if page.robots %}<meta name="robots" content="{{ page.robots }}">{% endif %}
-{% include seo.html title=ftitle game=g doc=d %}
+{% include seo.html title=ftitle desc=fdesc game=g doc=d %}
 </head>
 <body class="{{ page.body_class }}">
+<div class="lang-hint" hidden></div>
 {% include header.html %}
 <main id="main">
 {{ content }}
 </main>
 {% include footer.html %}
-<script src="/assets/site.js?v=5" defer></script>
+<script>window.PHMN_T = {{ t.ui | jsonify }}; window.PHMN_L = {code: {{ L | jsonify }}, bare: {{ bare | jsonify }}, alts: {{ alts | jsonify }}, hints: { {% for l in site.data.langs %}{% if alts contains l.code %}{{ l.code | jsonify }}: {{ site.data.i18n[l.code].ui.suggest | jsonify }},{% endif %}{% endfor %} }};</script>
+<script src="/assets/site.js?v=6" defer></script>
 <!-- Cloudflare Web Analytics (no cookies). ?me=1 marks this browser as the owner's: it is never counted (?me=0 undoes it) -->
 <script>
 (function () {

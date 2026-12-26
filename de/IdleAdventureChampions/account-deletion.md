@@ -1,0 +1,34 @@
+---
+layout: doc
+lang: de
+game: IdleAdventureChampions
+---
+## Konto im Spiel löschen
+
+Öffne **Optionen → Konto → Konto löschen** und bestätige. Dein Konto und alle seine Daten werden sofort von den Servern gelöscht, und das Spiel beginnt auf deinem Gerät von vorn mit einem neuen, leeren Profil.
+
+## Wenn das im Spiel nicht mehr geht
+
+Du kannst das Spiel nicht mehr öffnen? Dann schreib eine E-Mail an **support@phmn-solutions.com** mit dem Betreff **„Mein Konto löschen“** und nenn mir deine **Spieler-ID** (tippe unter Optionen → Konto daneben auf **Kopieren**) oder deinen **Spielernamen**. Falls du dich mit Google oder Apple angemeldet hast, schreib dazu, womit.
+
+Du erreichst mich auch auf dem [Discord-Server](https://discord.gg/G6ewzKfB9r).
+
+## Was gelöscht wird
+
+- Dein Spielerprofil (Spieler-ID, Spielername, Porträt)
+- Die Verknüpfung mit deinem Google- oder Apple-Konto sowie E-Mail-Adresse und Name, falls das Spiel sie darüber erhalten hat
+- Der gesamte Fortschritt und alle Spielstände (Karten, Ausrüstung, Währungen, Fortschritt, Post, Optionen)
+- Einträge in den Ranglisten und in der Arena
+- Gildenmitgliedschaft
+- Geräteinformationen sowie Geräte- und Anmeldeverlauf (Gerätekennungen, gehashte IP-Adressen, Kontoereignisse)
+
+## Was gespeichert bleibt
+
+- **Kaufdaten**: was wann zu welchem Preis gekauft wurde und die Transaktionsnummer des Stores. Ich brauche sie für Buchhaltung und Steuern und um Erstattungen zu bearbeiten. Deine Spieler-ID und dein Name stehen nicht mehr dabei, sie lassen sich also nicht mehr dir zuordnen.
+- **Eine anonyme Zusammenfassung**: die Tage, an denen das Konto erstellt und gelöscht wurde, Plattform, Spielversion, Spieler-Level und wie weit du gekommen bist, ob das Konto mit Google oder Apple angemeldet war und ob es gesperrt war. Spieler-ID, Name, E-Mail-Adresse oder Geräteinformationen stehen nicht darin.
+
+Käufe laufen über Apple oder Google. Deren eigene Zahlungsdaten liegen deshalb bei ihnen, nach ihren Datenschutzbestimmungen, und nicht bei mir. Wenn du dein Konto löschst, werden frühere Käufe weder storniert noch erstattet.
+
+## Wie lange es dauert
+
+Im Spiel wird sofort gelöscht. Eine Anfrage per E-Mail oder Discord ist spätestens **7 Tage** nach Eingang erledigt.

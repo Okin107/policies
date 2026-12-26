@@ -3,13 +3,13 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <img src="/assets/brand/phmn-logo.png" alt="PHMN Games" width="193" height="64">
-        <p>Fair idle games, made by one indie dev.</p>
+        <p>{{ t.ui.tagline }}</p>
         {% include social.html size="sm" %}
       </div>
-      <div><h6>Games</h6>{% for g in site.data.games %}<a href="{{ g.url }}">{{ g.name }}</a>{% endfor %}</div>
-      {% for g in site.data.games %}<div><h6>{{ g.name }}</h6>{% for d in g.docs %}<a href="{{ g.url }}{{ d.file }}">{{ d.title }}</a>{% endfor %}</div>{% endfor %}
-      <div><h6>Company</h6><a href="/impressum/">Impressum</a><a href="/contact/">Contact</a><a href="{{ site.discord }}">Discord</a></div>
+      <div><h6>{{ t.ui.games }}</h6>{% for g in site.data.games %}<a href="{% include gurl.html game=g %}">{{ g.name }}</a>{% endfor %}</div>
+      {% for g in site.data.games %}<div><h6>{{ g.name }}</h6>{% for d in g.docs %}{% include dlink.html game=g doc=d %}{% endfor %}</div>{% endfor %}
+      <div><h6>{{ t.ui.company }}</h6><a href="/impressum/">{{ t.ui.legal_notice }}</a><a href="{{ pre }}/contact/">{{ t.ui.contact }}</a><a href="{{ site.discord }}">Discord</a></div>
     </div>
-    <p class="foot-legal">© {{ site.time | date: "%Y" }} PHMN Software (PHMN Games) · Brand logos from Simple Icons (CC0). TikTok, Instagram, YouTube and Discord are trademarks of their owners.</p>
+    <p class="foot-legal">© {{ site.time | date: "%Y" }} PHMN Software (PHMN Games) · {{ t.ui.trademarks }}</p>
   </div>
 </footer>

@@ -1,5 +1,5 @@
-# Idle Adventure — Account & Data Deletion
-
+---
+---
 ## Delete your account in the game
 
 Open **Settings**, tap the **cloud button** (Account), then **Delete account** and confirm. This works for every player, guests included: you don't need to have registered or signed in with Google or Apple. The game needs an internet connection for this. Your account and its data are deleted from our servers straight away, and the game starts over on your device with a new, empty profile.

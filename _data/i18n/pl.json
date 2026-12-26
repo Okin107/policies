@@ -1,0 +1,214 @@
+{
+ "ui": {
+  "skip": "Przejdź do treści",
+  "home": "Start",
+  "home_aria": "Strona główna PHMN Games",
+  "games": "Gry",
+  "community": "Społeczność",
+  "support": "Pomoc",
+  "game_support": "{game}: pomoc",
+  "contact_us": "Napisz do mnie",
+  "company": "Firma",
+  "contact": "Kontakt",
+  "legal_notice": "Impressum",
+  "open_menu": "Otwórz menu",
+  "close_menu": "Zamknij menu",
+  "language": "Język",
+  "breadcrumb": "Ścieżka strony",
+  "overview": "O grze",
+  "tagline": "Uczciwe gry idle od jednego twórcy indie.",
+  "trademarks": "Logo marek: Simple Icons (CC0). TikTok, Instagram, YouTube i Discord to znaki towarowe ich właścicieli.",
+  "new": "NOWOŚĆ",
+  "live_now": "Już dostępna",
+  "live_now_long": "Już dostępna na iOS i Androida",
+  "out_now": "Już w sklepach",
+  "out_now_long": "Już w sklepach na iOS i Androida",
+  "platforms": "iOS i Android",
+  "apple_small": "Pobierz w",
+  "apple_big": "App Store",
+  "google_small": "Pobierz z",
+  "google_big": "Google Play",
+  "join_beta": "Dołącz do otwartej bety",
+  "explore": "Poznaj grę",
+  "see_action": "Zobacz grę w akcji",
+  "trailer": "{game}: zwiastun",
+  "sound_on": "Włącz dźwięk",
+  "sound_off": "Wyłącz dźwięk",
+  "pick_video": "Wybierz film",
+  "tablets_title": "Na tablecie też gra się świetnie",
+  "on_tablet": "{screen}, na tablecie",
+  "show_on_tablet": "Pokaż na tablecie: {screen}",
+  "prev": "Poprzedni ekran",
+  "next": "Następny ekran",
+  "viewer": "Podgląd zrzutów ekranu",
+  "close": "Zamknij",
+  "signing_in": "Konto i logowanie",
+  "email_us": "Napisz e-mail",
+  "join_discord": "Wpadnij na Discorda",
+  "in_english": "po angielsku",
+  "doc_description": "{doc}: {game}, gra studia PHMN Games.",
+  "suggest": "Ta strona jest też dostępna po polsku.",
+  "not_found_title": "Nie ma takiej strony",
+  "not_found_text": "Ta strona nie istnieje albo ma już inny adres.",
+  "back_home": "Wróć na stronę główną"
+ },
+ "docs": {
+  "open-beta": "Otwarta beta",
+  "privacy-policy": "Polityka prywatności",
+  "account-deletion": "Usuwanie konta i danych",
+  "refund-policy": "Zasady zwrotów",
+  "attributions": "Źródła i licencje"
+ },
+ "home": {
+  "seo_title": "PHMN Games · Uczciwe gry idle na iOS i Androida",
+  "description": "Uczciwe gry na iOS i Androida od jednego twórcy indie. Zagraj już teraz w Idle Adventure i Idle Adventure Champions. Gemfall Champions wychodzi w styczniu 2027.",
+  "eyebrow": "Studio indie",
+  "title": "Uczciwe gry od jednego twórcy.",
+  "lede": "Bez wymuszonych reklam. Bez limitu energii. Po prostu gry warte twojego czasu.",
+  "ticks": [
+   "Bez wymuszonych reklam",
+   "Zapis w chmurze",
+   "iOS i Android"
+  ],
+  "fair_title": "Uczciwe z założenia",
+  "fair_sub": "Gry, w które zawsze chciałem zagrać.",
+  "values": [
+   {
+    "emo": "🚫",
+    "title": "Bez wymuszonych reklam",
+    "text": "Nic nie przerywa ci gry."
+   },
+   {
+    "emo": "⚡",
+    "title": "Bez limitu energii",
+    "text": "Graj, ile chcesz i kiedy chcesz."
+   },
+   {
+    "emo": "🎮",
+    "title": "Graj po swojemu",
+    "text": "Ciśnij godzinami albo zajrzyj na minutę. Jedno i drugie się liczy."
+   },
+   {
+    "emo": "☁️",
+    "title": "Zapis w chmurze",
+    "text": "Graj dalej od tego samego miejsca na dowolnym urządzeniu."
+   }
+  ],
+  "follow_title": "Bądź na bieżąco",
+  "follow_sub": "Codziennie nowe filmiki. Nowości najpierw trafiają na Discorda."
+ },
+ "contact": {
+  "description": "Skontaktuj się z PHMN Games w sprawie Idle Adventure, Idle Adventure Champions lub Gemfall Champions.",
+  "sub": "Pytania, błędy, zakupy, kłopoty z kontem: czytam każdą wiadomość.",
+  "email": "E-mail",
+  "email_text": "Napisz na {email}. Podaj nazwę gracza i tytuł gry, to szybko znajdę twoje konto.",
+  "discord_text": "Pogadaj z innymi graczami, zgłoś błąd i łap nowości, zanim trafią gdzie indziej: {discord}.",
+  "help": "Strony pomocy"
+ },
+ "games": {
+  "IdleAdventure": {
+   "short": "Zbierz drużynę, odkrywaj artefakty, zdobywaj stałą moc za prestiż i podbijaj niekończące się światy.",
+   "seo_title": "Idle Adventure: darmowe idle RPG bez wymuszonych reklam",
+   "description": "Darmowe idle RPG na iOS i Androida, bez wymuszonych reklam i limitu energii. Zbierz drużynę, przejdź osiem światów, rusz w Otchłań i rośnij w siłę także offline.",
+   "lede": "Poprowadź bohatera i jego drużynę przez osiem światów pełnych etapów i bossów, a potem prosto w nieskończoną Otchłań. Zatrudniaj, ulepszaj i wznoś towarzyszy, a za prestiż zgarniaj stałą moc. Drużyna robi postępy nawet wtedy, gdy nie grasz.",
+   "perks": [
+    "Bez reklam",
+    "Bez limitu energii",
+    "Bez czekania",
+    "Telefon, tablet, składany ekran"
+   ],
+   "media_sub": "Trzy krótkie filmy z gry, a pod nimi ekrany. Stuknij ekran, by go powiększyć.",
+   "videos": [
+    "Rozgrywka",
+    "Rośnij w siłę",
+    "Graj po swojemu"
+   ],
+   "shots": [
+    "Idle RPG, które gra fair",
+    "Wspinaj się w rankingu",
+    "Postęp nawet podczas snu",
+    "Zatrudnij bohaterów do walki",
+    "Odblokuj Mistrzostwo bohatera",
+    "Zbadaj Świątynię Run",
+    "Wykuj epicki ekwipunek",
+    "Podbij wszystkie światy"
+   ],
+   "tablet_sub": "Każdy ekran ma osobny układ poziomy na iPada i tablety z Androidem: z jednej strony walka, z drugiej drużyna i ulepszenia. Zarejestruj konto, a wrócisz do swojej gry na każdym urządzeniu.",
+   "features": [
+    {
+     "emo": "🧙",
+     "title": "Twój bohater, twoja drużyna",
+     "text": "Zatrudniaj towarzyszy w Tawernie. Każdy ma własną klasę, zdolności i umiejętności przebudzenia. Wybierz trójkę, która stanie do walki obok bohatera, i odkrywaj synergie wojowników, łuczników i magów."
+    },
+    {
+     "emo": "💎",
+     "title": "Coraz silniejsi",
+     "text": "Zdobywaj za prestiż szmaragdy i stałą moc, odkryj 29 artefaktów, wykuj pełne zestawy ekwipunku i odblokuj Mistrzostwa Wojownika, Offline, Chciwości i Zabójcy. Każde podejście zaczynasz z większą siłą niż poprzednie."
+    },
+    {
+     "emo": "🌙",
+     "title": "Postęp, gdy nie grasz",
+     "text": "Drużyna walczy dalej, nawet gdy gra jest zamknięta. Gdy wracasz, przebyte etapy, walki i nagrody są już doliczone. I nigdy żadnych reklam, limitów energii ani czekania."
+    }
+   ],
+   "modes_title": "Jest co podbijać",
+   "modes_sub": "Osiem światów do przejścia, a za nimi kolejne, już bez końca.",
+   "modes": [
+    {
+     "emo": "🗺️",
+     "name": "Osiem światów",
+     "text": "Od Latających Wysp po Toksyczne Bagna. W każdym czekają inni bossowie i nowe rzeczy do odblokowania."
+    },
+    {
+     "emo": "🌀",
+     "name": "Otchłań",
+     "text": "Zaczyna się za ostatnim światem i nie ma dna. Im głębiej, tym trudniej."
+    },
+    {
+     "emo": "🏛️",
+     "name": "Świątynia",
+     "text": "Ulepszaj ołtarze za runy i zyskuj moc, która nigdy się nie resetuje."
+    },
+    {
+     "emo": "🗓️",
+     "name": "Sezony",
+     "text": "Świeży start na osobnym profilu: 14 dni wyścigu z modyfikatorami, które zmieniają styl gry."
+    },
+    {
+     "emo": "🎖️",
+     "name": "Próby",
+     "text": "Cotygodniowe wyzwania, które sprawdzą twój build. Zdobywaj medale i wymieniaj je na bonusy, które działają też w głównej grze."
+    },
+    {
+     "emo": "🛡️",
+     "name": "Gildie i Lochy",
+     "text": "Rób codzienne aktywności, otwieraj skrzynie i razem z gildią pokonuj kolejne piętra Lochów."
+    },
+    {
+     "emo": "🐾",
+     "name": "Zwierzaki",
+     "text": "Grają za ciebie, gdy cię nie ma."
+    },
+    {
+     "emo": "✨",
+     "name": "Skórki bohatera",
+     "text": "Nowy wygląd z własnymi animacjami i stałymi bonusami."
+    },
+    {
+     "emo": "🏆",
+     "name": "Rankingi",
+     "text": "Sprawdź, jak wypadasz na tle wszystkich graczy."
+    }
+   ],
+   "signin": "Możesz od razu grać jako gość. Jeśli zarejestrujesz nazwę użytkownika i hasło, zapis trafi do chmury i zagrasz na dowolnym urządzeniu. Możesz też połączyć konto Google lub Apple, by logować się szybciej: gra dostaje od dostawcy tylko identyfikator konta oraz, jeśli na to pozwolisz, jego adres e-mail. Nigdy nie widzi twojego hasła do Google ani Apple. Szczegóły są w polityce prywatności.",
+   "band": "Zbierz drużynę. Rośnij w siłę bez końca."
+  },
+  "IdleAdventureChampions": {
+   "short": "Rekrutuj bohaterów, zbierz swój skład i walcz w kolejnych krainach."
+  },
+  "GemfallChampions": {
+   "short": "Łącz klejnoty, by wzmacniać bohaterów, odpalaj ich umiejętności i przebijaj się przez kolejne rozdziały, wieże i areny.",
+   "coming": "Premiera w styczniu 2027"
+  }
+ }
+}

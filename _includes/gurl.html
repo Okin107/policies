@@ -1,0 +1,1 @@
+{%- comment -%}Address of a game (or of its doc d) in the page's language, else the English one{%- endcomment -%}{%- assign ug = include.game -%}{%- assign ud = include.doc -%}{%- if ug.langs contains L -%}{%- if ud == nil or ud.loc -%}{{ pre }}{%- endif -%}{%- endif -%}{{ ug.url }}{{ ud.file }}

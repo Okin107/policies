@@ -1,0 +1,386 @@
+{
+ "ui": {
+  "skip": "Skip to content",
+  "home": "Home",
+  "home_aria": "PHMN Games home",
+  "games": "Games",
+  "community": "Community",
+  "support": "Support",
+  "game_support": "{game}: support",
+  "contact_us": "Contact us",
+  "company": "Company",
+  "contact": "Contact",
+  "legal_notice": "Impressum",
+  "open_menu": "Open menu",
+  "close_menu": "Close menu",
+  "language": "Language",
+  "breadcrumb": "Breadcrumb",
+  "overview": "Overview",
+  "tagline": "Fair idle games, made by one indie dev.",
+  "trademarks": "Brand logos from Simple Icons (CC0). TikTok, Instagram, YouTube and Discord are trademarks of their owners.",
+  "new": "NEW",
+  "live_now": "Live now",
+  "live_now_long": "Live now on iOS and Android",
+  "out_now": "Out now",
+  "out_now_long": "Out now on iOS and Android",
+  "platforms": "iOS and Android",
+  "apple_small": "Download on the",
+  "apple_big": "App Store",
+  "google_small": "Get it on",
+  "google_big": "Google Play",
+  "join_beta": "Join the Open Beta",
+  "explore": "Explore the game",
+  "see_action": "See it in action",
+  "trailer": "{game} trailer",
+  "sound_on": "Turn sound on",
+  "sound_off": "Turn sound off",
+  "pick_video": "Pick a video",
+  "tablets_title": "Made for tablets too",
+  "on_tablet": "{screen}, on a tablet",
+  "show_on_tablet": "Show on the tablet: {screen}",
+  "prev": "Previous screen",
+  "next": "Next screen",
+  "viewer": "Screenshot viewer",
+  "close": "Close",
+  "signing_in": "Signing in",
+  "email_us": "Email us",
+  "join_discord": "Join the Discord",
+  "in_english": "in English",
+  "doc_description": "{doc} for {game}, a game by PHMN Games.",
+  "suggest": "This page is also available in English.",
+  "not_found_title": "Page not found",
+  "not_found_text": "This page does not exist or has moved.",
+  "back_home": "Back to the home page"
+ },
+ "docs": {
+  "open-beta": "Open beta",
+  "privacy-policy": "Privacy policy",
+  "account-deletion": "Account and data deletion",
+  "refund-policy": "Refund policy",
+  "attributions": "Attributions"
+ },
+ "home": {
+  "seo_title": "PHMN Games · Fair idle games for iOS and Android",
+  "description": "Fair games for iOS and Android, made by one indie dev. Idle Adventure is out now, Idle Adventure Champions is live now, Gemfall Champions is coming in January 2027.",
+  "eyebrow": "Indie studio",
+  "title": "Fair games, made by one dev.",
+  "lede": "No forced ads. No energy bars. Just games worth your time.",
+  "ticks": [
+   "No forced ads",
+   "Cloud saves",
+   "iOS and Android"
+  ],
+  "fair_title": "Made to be fair",
+  "fair_sub": "The games I always wanted to play myself.",
+  "values": [
+   {
+    "emo": "🚫",
+    "title": "No forced ads",
+    "text": "Nothing interrupts your game."
+   },
+   {
+    "emo": "⚡",
+    "title": "No energy",
+    "text": "Play as long as you like, whenever you like."
+   },
+   {
+    "emo": "🎮",
+    "title": "Play at your pace",
+    "text": "Push hard or check in for a minute. Both count."
+   },
+   {
+    "emo": "☁️",
+    "title": "Cloud saves",
+    "text": "Pick up your progress on any device."
+   }
+  ],
+  "follow_title": "Follow along",
+  "follow_sub": "New clips every day. Updates land first on Discord."
+ },
+ "contact": {
+  "description": "Get in touch with PHMN Games about Idle Adventure, Idle Adventure Champions or Gemfall Champions.",
+  "sub": "Questions, bugs, purchases or account help: I read every message.",
+  "email": "Email",
+  "email_text": "Write to {email}. Add your player name and the game, so I can find your account fast.",
+  "discord_text": "Chat with other players, report bugs and get news first on the {discord}.",
+  "help": "Help pages"
+ },
+ "games": {
+  "IdleAdventure": {
+   "short": "Build your team, discover artifacts, prestige for permanent power and conquer the endless worlds.",
+   "seo_title": "Idle Adventure: Free idle RPG for iOS and Android, no forced ads",
+   "description": "A free idle RPG for iOS and Android with no forced ads and no energy. Build a team of companions, push through eight worlds and the endless Void, prestige for permanent power and keep growing while you're away.",
+   "lede": "Lead a hero and a team of companions through eight worlds of stages and bosses, then into the endless Void. Upgrade, hire, ascend and prestige for permanent power, and keep progressing even while you're away.",
+   "perks": [
+    "No ads",
+    "No energy",
+    "No timers",
+    "Phone, tablet and foldable"
+   ],
+   "media_sub": "Three short looks at the game, then the screens. Tap a screen to see it big.",
+   "videos": [
+    "Gameplay",
+    "Grow stronger",
+    "Play your way"
+   ],
+   "shots": [
+    "The idle RPG that's fair",
+    "Climb the leaderboard",
+    "Progress while you sleep",
+    "Hire heroes to fight for you",
+    "Unlock Hero Mastery",
+    "Explore the Rune Temple",
+    "Forge epic gear",
+    "Conquer every world"
+   ],
+   "tablet_sub": "Every screen has its own landscape layout for iPad and Android tablets: the battle on one side, your team and upgrades on the other. Register and your save follows you to any device.",
+   "features": [
+    {
+     "emo": "🧙",
+     "title": "Your hero, your team",
+     "text": "Hire companions in the Tavern, each with their own class, abilities and awaken skills. Pick the three who fight beside your hero and find the synergies between warriors, rangers and mages."
+    },
+    {
+     "emo": "💎",
+     "title": "Always growing",
+     "text": "Prestige for Emeralds and permanent power, discover 29 Artifacts, forge full Gear sets and unlock Masteries across the Warrior, Idle, Greed and Assassin trees. Every run starts stronger than the last."
+    },
+    {
+     "emo": "🌙",
+     "title": "Progress while you're away",
+     "text": "Your team keeps fighting while the game is closed. Come back to every stage, fight and reward counted. No ads, no energy and no timers, ever."
+    }
+   ],
+   "modes_title": "So much to conquer",
+   "modes_sub": "Eight worlds to clear, and endless more once you've done it.",
+   "modes": [
+    {
+     "emo": "🗺️",
+     "name": "Eight worlds",
+     "text": "From the Floating Islands to the Toxic Marshes, each with its own bosses and unlocks."
+    },
+    {
+     "emo": "🌀",
+     "name": "The Void",
+     "text": "Endless worlds past the last one, harder every time."
+    },
+    {
+     "emo": "🏛️",
+     "name": "The Temple",
+     "text": "Level Altars with Runes for power that never resets."
+    },
+    {
+     "emo": "🗓️",
+     "name": "Seasons",
+     "text": "A fresh 14 day race on its own profile, with modifiers that change how you play."
+    },
+    {
+     "emo": "🎖️",
+     "name": "Trials",
+     "text": "Weekly challenges that test your build. Earn medals for bonuses that carry back home."
+    },
+    {
+     "emo": "🛡️",
+     "name": "Guilds and Dungeons",
+     "text": "Team up, finish daily Activities, open chests and climb the Dungeons together."
+    },
+    {
+     "emo": "🐾",
+     "name": "Pets",
+     "text": "They keep playing for you while you're away."
+    },
+    {
+     "emo": "✨",
+     "name": "Hero skins",
+     "text": "New looks with their own animations and permanent bonuses."
+    },
+    {
+     "emo": "🏆",
+     "name": "Leaderboards",
+     "text": "See how far you've climbed against everyone else."
+    }
+   ],
+   "signin": "You can play as a guest straight away. Registering a name and password keeps your save in the cloud so you can play it on any device. You can also link a Google or Apple account to sign in faster: the game only receives an account identifier from the provider, plus the email address on that account if you allow it. It never sees your Google or Apple password. The privacy policy has the details.",
+   "band": "Build your team. Never stop growing."
+  },
+  "IdleAdventureChampions": {
+   "short": "Recruit heroes, build your squad and battle across the realms.",
+   "seo_title": "Idle Adventure: Champions · Hero card game for iOS and Android",
+   "description": "The heroes of Idle Adventure are back as cards in your hand. Build your deck, ascend your heroes, rule the realms. Live now on iOS and Android.",
+   "lede": "The heroes of Idle Adventure are back, and this time they're cards in your hand. Draw them at the Deckhouse, level them up, ascend them with copies and choose every target yourself. Or flip on Auto Play and let your deck handle it.",
+   "perks": [
+    "No ads",
+    "No energy",
+    "Auto Play",
+    "Phone, tablet and foldable"
+   ],
+   "media_sub": "A 30 second look, then the screens. Tap a screen to see it big.",
+   "videos": [
+    "Gameplay"
+   ],
+   "shots": [
+    "Collect heroes, conquer worlds",
+    "Outplay enemy decks",
+    "Epic card battles",
+    "Build your dream deck",
+    "Level up legendary heroes",
+    "Brave the Wildlands",
+    "Draw new champions",
+    "Scale the towers",
+    "Join a guild with friends",
+    "Climb the leaderboard"
+   ],
+   "tablet_sub": "On iPad and Android tablets the battle and the map get the whole width, with your deck right beside them. Sign in to take your save to a new device.",
+   "features": [
+    {
+     "emo": "🃏",
+     "title": "Your deck, your rules",
+     "text": "Stack Ironsun, Goldenvale or Tidecrest for huge faction bonuses, or mix them to cover every counter. Build around tanks, healers, mages or assassins. Every hero has their own skills and a game changing Ultimate."
+    },
+    {
+     "emo": "⚔️",
+     "title": "Always growing",
+     "text": "Level up your cards, break through to new heights, use copies to ascend them, earn stars and gear up your champions for tougher fights."
+    },
+    {
+     "emo": "🌙",
+     "title": "Keeps going without you",
+     "text": "Your champions fight on while you're away. Come back to a full Idle Chest, grab instant rewards with Swift Spoils and let Auto Campaign push through stages for you."
+    }
+   ],
+   "modes_title": "So much to conquer",
+   "modes_sub": "So many ways to play, and your deck goes with you into every one.",
+   "modes": [
+    {
+     "emo": "🗺️",
+     "name": "Campaign",
+     "text": "World after world of stages and bosses."
+    },
+    {
+     "emo": "🧭",
+     "name": "Lost Realms",
+     "text": "Hand-crafted maps full of secrets. Beat each one for boons that last for good."
+    },
+    {
+     "emo": "🌀",
+     "name": "The Hollow Rift",
+     "text": "Dive deeper on every run, no two runs the same."
+    },
+    {
+     "emo": "🌲",
+     "name": "The Wildlands",
+     "text": "Explore, clear the fog and topple the Warlord."
+    },
+    {
+     "emo": "🔭",
+     "name": "Observatory",
+     "text": "Climb the towers floor by floor."
+    },
+    {
+     "emo": "🏆",
+     "name": "Proving Grounds",
+     "text": "Beat real players and climb the ladder."
+    },
+    {
+     "emo": "🐉",
+     "name": "Guilds",
+     "text": "Team up and take down huge Hunt bosses together."
+    },
+    {
+     "emo": "🗓️",
+     "name": "Monthly events",
+     "text": "Something new every month, with its own rewards."
+    },
+    {
+     "emo": "📜",
+     "name": "Daily quests",
+     "text": "Quests, login rewards and leaderboards keep the rewards coming."
+    }
+   ],
+   "signin": "You can play as a guest straight away. Signing in with Google, Apple or a username and password is optional: it links your save to that account so you can restore it on a new device. From Google or Apple the game only receives an account identifier, plus the email address and name on that account if you allow it. It never sees your Google or Apple password. The privacy policy has the details.",
+   "band": "Build your deck. Rule the realms."
+  },
+  "GemfallChampions": {
+   "short": "Match gems to power up your heroes, unleash their skills and battle through a world of chapters, towers and arenas.",
+   "coming": "Coming January 2027",
+   "seo_title": "Gemfall Champions · Match-3 hero battles for iOS and Android",
+   "description": "Match gems to power up your heroes and unleash their skills. Collect heroes, build your team and battle through the campaign, the Tower and the Arena. Coming January 2027 to iOS and Android.",
+   "lede": "Every match on the gem board charges your heroes. Fill a skill and unleash it, chain special gems into big combos and save up for a game changing Ultimate. Collect heroes, build your team of three and battle your way through chapter after chapter.",
+   "perks": [
+    "No ads",
+    "No energy",
+    "Phone, tablet and foldable"
+   ],
+   "media_sub": "A 28 second look, then the screens. Tap a screen to see it big.",
+   "videos": [
+    "Gameplay"
+   ],
+   "shots": [
+    "No ads, no energy: just match and battle",
+    "Unleash hero skills",
+    "Collect 42 heroes",
+    "Summon legends, a free draw every day",
+    "400 stages of adventure",
+    "PvP Arena: climb the ranks",
+    "Endless Tower: climb as high as you can",
+    "Level up and star up",
+    "Skills and special gems build big combos",
+    "Daily quests and rewards"
+   ],
+   "tablet_sub": "On iPad and Android tablets the gem board and your team sit side by side, with room to breathe. Foldables get the same layout when open.",
+   "features": [
+    {
+     "emo": "💎",
+     "title": "Match to fight",
+     "text": "Swap gems, chain combos and watch your heroes strike. Four in a line makes a Rune, an L or T a Bomb, and five in a line a Prism that clears a whole color."
+    },
+    {
+     "emo": "🛡️",
+     "title": "Build your team",
+     "text": "Collect 42 heroes: tanks, warriors, mages, assassins, rangers and supports. Level them up, earn stars and find the team that breaks every wall."
+    },
+    {
+     "emo": "⚡",
+     "title": "Unleash Ultimates",
+     "text": "Every gem in your heroes' colors fills their fury. Fire their skills at the right moment and save up for a game changing Ultimate."
+    }
+   ],
+   "modes_title": "So much to battle",
+   "modes_sub": "Your team goes with you into every one.",
+   "modes": [
+    {
+     "emo": "🗺️",
+     "name": "Campaign",
+     "text": "40 chapters, 400 stages and a boss at the end of each chapter."
+    },
+    {
+     "emo": "🏰",
+     "name": "Tower",
+     "text": "Endless floors, each tougher than the last. Your climb never resets."
+    },
+    {
+     "emo": "⚔️",
+     "name": "Arena",
+     "text": "Set your defense, climb the tiers and earn weekly rewards."
+    },
+    {
+     "emo": "🌀",
+     "name": "Summon",
+     "text": "A free draw every day, and a new pair of featured heroes every week."
+    },
+    {
+     "emo": "🎯",
+     "name": "Daily Trial",
+     "text": "A fresh challenge every day."
+    },
+    {
+     "emo": "🚩",
+     "name": "Events",
+     "text": "Sagas, Tournaments and Seasons with their own rewards."
+    }
+   ],
+   "signin": "You can play as a guest straight away. Signing in with Apple, Google or a username and password is optional: it keeps your save on your account so you can get it back on a new device. From Apple or Google the game only receives an account identifier, plus the email address on that account if you allow it. It never sees your Apple or Google password. The privacy policy has the details.",
+   "band": "Match the gems. Lead the champions."
+  }
+ }
+}

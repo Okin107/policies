@@ -1,0 +1,386 @@
+{
+ "ui": {
+  "skip": "Langsung ke isi",
+  "home": "Beranda",
+  "home_aria": "Beranda PHMN Games",
+  "games": "Game",
+  "community": "Komunitas",
+  "support": "Bantuan",
+  "game_support": "{game}: bantuan",
+  "contact_us": "Hubungi aku",
+  "company": "Tentang",
+  "contact": "Kontak",
+  "legal_notice": "Impressum",
+  "open_menu": "Buka menu",
+  "close_menu": "Tutup menu",
+  "language": "Bahasa",
+  "breadcrumb": "Navigasi halaman",
+  "overview": "Ringkasan",
+  "tagline": "Game idle yang adil, buatan satu developer indie.",
+  "trademarks": "Logo merek dari Simple Icons (CC0). TikTok, Instagram, YouTube, dan Discord adalah merek dagang pemiliknya masing-masing.",
+  "new": "BARU",
+  "live_now": "Sudah rilis",
+  "live_now_long": "Sudah rilis di iOS dan Android",
+  "out_now": "Tersedia",
+  "out_now_long": "Tersedia di iOS dan Android",
+  "platforms": "iOS dan Android",
+  "apple_small": "Download di",
+  "apple_big": "App Store",
+  "google_small": "Dapatkan di",
+  "google_big": "Google Play",
+  "join_beta": "Ikut open beta",
+  "explore": "Lihat game-nya",
+  "see_action": "Lihat aksinya",
+  "trailer": "Trailer {game}",
+  "sound_on": "Nyalakan suara",
+  "sound_off": "Matikan suara",
+  "pick_video": "Pilih video",
+  "tablets_title": "Pas juga di tablet",
+  "on_tablet": "{screen} (di tablet)",
+  "show_on_tablet": "Tampilkan di tablet: {screen}",
+  "prev": "Layar sebelumnya",
+  "next": "Layar berikutnya",
+  "viewer": "Penampil screenshot",
+  "close": "Tutup",
+  "signing_in": "Cara masuk",
+  "email_us": "Kirim email",
+  "join_discord": "Gabung ke Discord",
+  "in_english": "dalam bahasa Inggris",
+  "doc_description": "{doc} {game}, game dari PHMN Games.",
+  "suggest": "Halaman ini juga tersedia dalam bahasa Indonesia.",
+  "not_found_title": "Halaman tidak ditemukan",
+  "not_found_text": "Halaman ini tidak ada atau sudah pindah alamat.",
+  "back_home": "Kembali ke beranda"
+ },
+ "docs": {
+  "open-beta": "Open beta",
+  "privacy-policy": "Kebijakan privasi",
+  "account-deletion": "Penghapusan akun dan data",
+  "refund-policy": "Kebijakan refund",
+  "attributions": "Atribusi"
+ },
+ "home": {
+  "seo_title": "PHMN Games · Game idle yang adil untuk iOS dan Android",
+  "description": "Game yang adil untuk iOS dan Android, buatan satu developer indie. Idle Adventure dan Idle Adventure Champions sudah rilis, Gemfall Champions menyusul Januari 2027.",
+  "eyebrow": "Studio indie",
+  "title": "Game adil, buatan satu developer.",
+  "lede": "Tanpa iklan paksa. Tanpa batas energi. Cuma game yang sepadan dengan waktumu.",
+  "ticks": [
+   "Tanpa iklan paksa",
+   "Save cloud",
+   "iOS dan Android"
+  ],
+  "fair_title": "Dibuat supaya adil",
+  "fair_sub": "Game yang dari dulu ingin aku mainkan sendiri.",
+  "values": [
+   {
+    "emo": "🚫",
+    "title": "Tanpa iklan paksa",
+    "text": "Tidak ada yang menyela permainanmu."
+   },
+   {
+    "emo": "⚡",
+    "title": "Tanpa energi",
+    "text": "Main sepuasnya, kapan pun kamu mau."
+   },
+   {
+    "emo": "🎮",
+    "title": "Main sesuai ritmemu",
+    "text": "Mau ngebut atau cuma mampir semenit, progresmu tetap jalan."
+   },
+   {
+    "emo": "☁️",
+    "title": "Save cloud",
+    "text": "Lanjutkan progresmu di perangkat mana pun."
+   }
+  ],
+  "follow_title": "Ikuti terus",
+  "follow_sub": "Video baru setiap hari. Kabar update selalu duluan di Discord."
+ },
+ "contact": {
+  "description": "Hubungi PHMN Games soal Idle Adventure, Idle Adventure Champions, atau Gemfall Champions.",
+  "sub": "Pertanyaan, bug, pembelian, atau masalah akun: semua pesan aku baca sendiri.",
+  "email": "Email",
+  "email_text": "Kirim email ke {email}. Sertakan nama pemain dan game-nya, supaya akunmu cepat ketemu.",
+  "discord_text": "Ngobrol dengan pemain lain, laporkan bug, dan dapatkan kabar paling awal di {discord}.",
+  "help": "Halaman bantuan"
+ },
+ "games": {
+  "IdleAdventure": {
+   "short": "Susun timmu, temukan artefak, prestige demi kekuatan permanen, dan taklukkan dunia yang tak ada habisnya.",
+   "seo_title": "Idle Adventure: Idle RPG gratis tanpa iklan paksa",
+   "description": "Idle RPG gratis untuk iOS dan Android, tanpa iklan paksa dan tanpa energi. Rekrut rekan, tembus delapan dunia dan Void tanpa akhir, dan makin kuat bahkan saat kamu pergi.",
+   "lede": "Pimpin hero dan rekan-rekanmu menembus delapan dunia penuh stage dan bos, lalu masuk ke Void yang tak berujung. Tingkatkan, rekrut, naik tier, dan prestige demi kekuatan permanen. Progresmu tetap jalan bahkan saat kamu pergi.",
+   "perks": [
+    "Tanpa iklan",
+    "Tanpa energi",
+    "Tanpa waktu tunggu",
+    "Ponsel, tablet, layar lipat"
+   ],
+   "media_sub": "Tiga video singkat dulu, lalu tampilan game-nya. Ketuk gambar untuk memperbesar.",
+   "videos": [
+    "Gameplay",
+    "Makin kuat",
+    "Main dengan gayamu"
+   ],
+   "shots": [
+    "Idle RPG yang adil",
+    "Naiki papan peringkat",
+    "Tetap maju saat kamu tidur",
+    "Rekrut hero untuk bertarung bersamamu",
+    "Buka Keahlian Hero",
+    "Jelajahi Kuil Rune",
+    "Tempa gear epik",
+    "Taklukkan semua dunia"
+   ],
+   "tablet_sub": "Setiap layar punya tata letak lanskap sendiri untuk iPad dan tablet Android: pertempuran di satu sisi, tim dan peningkatan di sisi lain. Daftar, dan save-mu ikut ke perangkat mana pun.",
+   "features": [
+    {
+     "emo": "🧙",
+     "title": "Hero-mu, timmu",
+     "text": "Rekrut rekan di Kedai, masing-masing dengan kelas, kemampuan, dan skill kebangkitannya sendiri. Pilih tiga yang bertarung di samping hero-mu, lalu temukan sinergi antara prajurit, pemanah, dan penyihir."
+    },
+    {
+     "emo": "💎",
+     "title": "Selalu makin kuat",
+     "text": "Prestige untuk Zamrud dan kekuatan permanen, temukan 29 Artefak, tempa Set Gear lengkap, dan buka Keahlian di cabang Prajurit, Idle, Keserakahan, dan Pembunuh. Setiap putaran dimulai lebih kuat dari sebelumnya."
+    },
+    {
+     "emo": "🌙",
+     "title": "Tetap maju saat kamu pergi",
+     "text": "Timmu terus bertarung walau game ditutup. Begitu kamu kembali, semua stage, pertarungan, dan hadiahnya sudah dihitung. Tanpa iklan, tanpa energi, tanpa waktu tunggu, selamanya."
+    }
+   ],
+   "modes_title": "Banyak yang bisa ditaklukkan",
+   "modes_sub": "Delapan dunia untuk ditamatkan, lalu dunia tanpa akhir setelahnya.",
+   "modes": [
+    {
+     "emo": "🗺️",
+     "name": "Delapan dunia",
+     "text": "Dari Pulau Melayang sampai Rawa Beracun, masing-masing punya bos sendiri dan hal baru untuk dibuka."
+    },
+    {
+     "emo": "🌀",
+     "name": "Void",
+     "text": "Dunia tanpa akhir setelah dunia terakhir, makin lama makin sulit."
+    },
+    {
+     "emo": "🏛️",
+     "name": "Kuil",
+     "text": "Naikkan level Altar dengan Rune untuk kekuatan yang tidak pernah direset."
+    },
+    {
+     "emo": "🗓️",
+     "name": "Musim",
+     "text": "Balapan 14 hari yang mulai dari nol di profil terpisah, dengan efek yang mengubah cara mainmu."
+    },
+    {
+     "emo": "🎖️",
+     "name": "Ujian",
+     "text": "Tantangan mingguan yang menguji racikan timmu. Raih medali untuk bonus yang juga berlaku di game utama."
+    },
+    {
+     "emo": "🛡️",
+     "name": "Guild dan Dungeon",
+     "text": "Gabung dengan pemain lain, selesaikan Aktivitas harian, buka peti, dan daki Dungeon bareng-bareng."
+    },
+    {
+     "emo": "🐾",
+     "name": "Pet",
+     "text": "Mereka tetap bermain untukmu saat kamu pergi."
+    },
+    {
+     "emo": "✨",
+     "name": "Skin Hero",
+     "text": "Tampilan baru dengan animasi sendiri dan bonus permanen."
+    },
+    {
+     "emo": "🏆",
+     "name": "Papan Peringkat",
+     "text": "Lihat posisimu di antara semua pemain lain."
+    }
+   ],
+   "signin": "Kamu bisa langsung main sebagai tamu. Kalau mendaftar dengan nama dan kata sandi, save-mu tersimpan di cloud dan bisa dimainkan di perangkat mana pun. Kamu juga bisa menautkan akun Google atau Apple supaya masuk lebih cepat: game hanya menerima ID akun dari penyedianya, ditambah alamat email akun itu kalau kamu izinkan. Kata sandi Google atau Apple-mu tidak pernah terlihat oleh game. Detailnya ada di kebijakan privasi.",
+   "band": "Susun timmu. Terus makin kuat."
+  },
+  "IdleAdventureChampions": {
+   "short": "Kumpulkan hero, susun dekmu, dan bertempur di berbagai negeri.",
+   "seo_title": "Idle Adventure: Champions · Game kartu hero",
+   "description": "Para hero Idle Adventure kembali sebagai kartu di tanganmu. Susun dekmu, naikkan tier hero-mu, kuasai semua negeri. Sudah rilis di iOS dan Android.",
+   "lede": "Para hero Idle Adventure kembali, kali ini sebagai kartu di tanganmu. Tarik mereka di Kedai Kartu, naikkan levelnya, pakai salinan untuk naik tier, dan pilih sendiri setiap target. Atau nyalakan Main Otomatis dan biarkan dekmu yang bekerja.",
+   "perks": [
+    "Tanpa iklan",
+    "Tanpa energi",
+    "Main Otomatis",
+    "Ponsel, tablet, layar lipat"
+   ],
+   "media_sub": "Video 30 detik dulu, lalu tampilan game-nya. Ketuk gambar untuk memperbesar.",
+   "videos": [
+    "Gameplay"
+   ],
+   "shots": [
+    "Kumpulkan hero, taklukkan dunia",
+    "Kalahkan dek musuh",
+    "Pertempuran kartu yang seru",
+    "Susun dek impianmu",
+    "Naikkan level hero legendaris",
+    "Hadapi Alam Liar",
+    "Tarik jagoan baru",
+    "Daki menara-menaranya",
+    "Gabung guild bareng teman",
+    "Naiki papan peringkat"
+   ],
+   "tablet_sub": "Di iPad dan tablet Android, pertempuran dan peta tampil selebar layar, dengan dekmu tepat di sampingnya. Masuk ke akunmu untuk membawa save-mu ke perangkat baru.",
+   "features": [
+    {
+     "emo": "🃏",
+     "title": "Dekmu, aturanmu",
+     "text": "Kumpulkan Ironsun, Goldenvale, atau Tidecrest dalam satu dek demi bonus fraksi yang besar, atau campur supaya siap menghadapi lawan apa pun. Andalkan tank, penyembuh, penyihir, atau pembunuh. Setiap hero punya skill sendiri dan Ultimate yang bisa membalikkan keadaan."
+    },
+    {
+     "emo": "⚔️",
+     "title": "Selalu makin kuat",
+     "text": "Naikkan level kartumu, tembus batasnya dengan Terobosan, pakai salinan untuk naik tier, kumpulkan bintang, dan lengkapi jagoanmu dengan gear untuk pertarungan yang lebih berat."
+    },
+    {
+     "emo": "🌙",
+     "title": "Tetap jalan tanpamu",
+     "text": "Jagoanmu terus bertarung saat kamu pergi. Begitu kembali, Peti Idle sudah penuh. Ambil hadiah instan lewat Rampasan Kilat, dan biarkan Kampanye Otomatis menembus stage untukmu."
+    }
+   ],
+   "modes_title": "Banyak yang bisa ditaklukkan",
+   "modes_sub": "Ada banyak cara bermain, dan dekmu ikut di semuanya.",
+   "modes": [
+    {
+     "emo": "🗺️",
+     "name": "Kampanye",
+     "text": "Dunia demi dunia penuh stage dan bos."
+    },
+    {
+     "emo": "🧭",
+     "name": "Negeri yang Hilang",
+     "text": "Peta buatan tangan yang penuh rahasia. Taklukkan satu per satu demi Anugerah permanen."
+    },
+    {
+     "emo": "🌀",
+     "name": "Celah Hampa",
+     "text": "Turun makin dalam setiap kali masuk. Tidak ada dua ekspedisi yang sama."
+    },
+    {
+     "emo": "🌲",
+     "name": "Alam Liar",
+     "text": "Jelajahi, singkap kabutnya, dan tumbangkan Panglima."
+    },
+    {
+     "emo": "🔭",
+     "name": "Observatorium",
+     "text": "Daki menara lantai demi lantai."
+    },
+    {
+     "emo": "🏆",
+     "name": "Medan Ujian",
+     "text": "Kalahkan pemain sungguhan dan naikkan peringkatmu."
+    },
+    {
+     "emo": "🐉",
+     "name": "Guild",
+     "text": "Tumbangkan bos raksasa bersama-sama di Perburuan Guild."
+    },
+    {
+     "emo": "🗓️",
+     "name": "Event Bulanan",
+     "text": "Selalu ada yang baru tiap bulan, dengan hadiahnya sendiri."
+    },
+    {
+     "emo": "📜",
+     "name": "Misi harian",
+     "text": "Hadiah terus mengalir dari misi, login, dan papan peringkat."
+    }
+   ],
+   "signin": "Kamu bisa langsung main sebagai tamu. Masuk dengan Google, Apple, atau nama pengguna dan kata sandi itu opsional: save-mu ditautkan ke akun itu, jadi bisa dipulihkan di perangkat baru. Dari Google atau Apple, game hanya menerima ID akun, ditambah alamat email dan nama di akun itu kalau kamu izinkan. Kata sandi Google atau Apple-mu tidak pernah terlihat oleh game. Detailnya ada di kebijakan privasi.",
+   "band": "Susun dekmu. Kuasai semua negeri."
+  },
+  "GemfallChampions": {
+   "short": "Cocokkan permata, isi tenaga hero-mu, lepaskan skill mereka, dan bertarung melewati bab, menara, dan arena.",
+   "coming": "Hadir Januari 2027",
+   "seo_title": "Gemfall Champions · Game match-3 dengan pertarungan hero",
+   "description": "Cocokkan permata dan lepaskan skill hero-mu. Kumpulkan hero, susun tim, lalu bertarung di Kampanye, Menara, dan Arena. Hadir Januari 2027 di iOS dan Android.",
+   "lede": "Setiap permata yang kamu cocokkan mengisi tenaga hero-mu. Isi skill sampai penuh lalu lepaskan, rangkai permata spesial jadi kombo besar, dan simpan tenaga untuk Ultimate yang membalikkan keadaan. Kumpulkan hero, susun tim berisi tiga hero, dan tembus bab demi bab.",
+   "perks": [
+    "Tanpa iklan",
+    "Tanpa energi",
+    "Ponsel, tablet, layar lipat"
+   ],
+   "media_sub": "Video 28 detik dulu, lalu tampilan game-nya. Ketuk gambar untuk memperbesar.",
+   "videos": [
+    "Gameplay"
+   ],
+   "shots": [
+    "Tanpa iklan, tanpa energi: cocokkan dan bertarung",
+    "Lepaskan skill hero",
+    "Kumpulkan 42 hero",
+    "Panggil para legenda, satu panggilan gratis tiap hari",
+    "400 stage petualangan",
+    "Arena PvP: naikkan peringkatmu",
+    "Menara tanpa akhir: daki setinggi mungkin",
+    "Naikkan level dan bintang",
+    "Skill dan permata spesial untuk kombo besar",
+    "Misi dan hadiah harian"
+   ],
+   "tablet_sub": "Di iPad dan tablet Android, papan permata dan timmu tampil berdampingan dengan lega. Ponsel lipat memakai tata letak yang sama saat dibuka.",
+   "features": [
+    {
+     "emo": "💎",
+     "title": "Cocokkan untuk bertarung",
+     "text": "Tukar permata, rangkai kombo, dan lihat hero-mu menyerang. Empat sejajar jadi Rune, bentuk L atau T jadi Bom, dan lima sejajar jadi Prisma yang menghancurkan satu warna sekaligus."
+    },
+    {
+     "emo": "🛡️",
+     "title": "Susun timmu",
+     "text": "Kumpulkan 42 hero: tank, prajurit, penyihir, pembunuh, hero jarak jauh, dan pendukung. Naikkan levelnya, kumpulkan bintang, dan temukan tim yang bisa menembus apa saja."
+    },
+    {
+     "emo": "⚡",
+     "title": "Lepaskan Ultimate",
+     "text": "Setiap permata sewarna hero-mu mengisi Amarah mereka. Keluarkan skill di saat yang tepat lalu simpan Amarah untuk Ultimate pamungkas."
+    }
+   ],
+   "modes_title": "Banyak medan untuk bertarung",
+   "modes_sub": "Timmu ikut di semuanya.",
+   "modes": [
+    {
+     "emo": "🗺️",
+     "name": "Kampanye",
+     "text": "40 bab, 400 stage, dan bos di akhir setiap bab."
+    },
+    {
+     "emo": "🏰",
+     "name": "Menara",
+     "text": "Lantai tanpa akhir, makin tinggi makin berat. Pendakianmu tidak pernah direset."
+    },
+    {
+     "emo": "⚔️",
+     "name": "Arena",
+     "text": "Atur tim pertahananmu, naiki tier, dan raih hadiah mingguan."
+    },
+    {
+     "emo": "🌀",
+     "name": "Panggil",
+     "text": "Satu panggilan gratis tiap hari, dan sepasang hero unggulan baru tiap minggu."
+    },
+    {
+     "emo": "🎯",
+     "name": "Ujian Harian",
+     "text": "Tantangan baru setiap hari."
+    },
+    {
+     "emo": "🚩",
+     "name": "Event",
+     "text": "Saga, Turnamen, dan Musim dengan hadiahnya masing-masing."
+    }
+   ],
+   "signin": "Kamu bisa langsung main sebagai tamu. Masuk dengan Apple, Google, atau nama pengguna dan kata sandi itu opsional: save-mu tersimpan di akunmu, jadi bisa diambil lagi di perangkat baru. Dari Apple atau Google, game hanya menerima ID akun, ditambah alamat email akun itu kalau kamu izinkan. Kata sandi Apple atau Google-mu tidak pernah terlihat oleh game. Detailnya ada di kebijakan privasi.",
+   "band": "Cocokkan permatanya. Pimpin para jagoan."
+  }
+ }
+}

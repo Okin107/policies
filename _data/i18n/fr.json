@@ -1,0 +1,386 @@
+{
+ "ui": {
+  "skip": "Aller au contenu",
+  "home": "Accueil",
+  "home_aria": "PHMN Games, accueil",
+  "games": "Jeux",
+  "community": "Communauté",
+  "support": "Assistance",
+  "game_support": "{game} : assistance",
+  "contact_us": "Me contacter",
+  "company": "Entreprise",
+  "contact": "Contact",
+  "legal_notice": "Impressum",
+  "open_menu": "Ouvrir le menu",
+  "close_menu": "Fermer le menu",
+  "language": "Langue",
+  "breadcrumb": "Fil d'Ariane",
+  "overview": "Présentation",
+  "tagline": "Des jeux idle fair-play, faits par un dev indé en solo.",
+  "trademarks": "Logos des marques : Simple Icons (CC0). TikTok, Instagram, YouTube et Discord sont des marques de leurs propriétaires respectifs.",
+  "new": "NOUVEAU",
+  "live_now": "Disponible maintenant",
+  "live_now_long": "Disponible maintenant sur iOS et Android",
+  "out_now": "Disponible",
+  "out_now_long": "Disponible sur iOS et Android",
+  "platforms": "iOS et Android",
+  "apple_small": "Télécharger dans l'",
+  "apple_big": "App Store",
+  "google_small": "Disponible sur",
+  "google_big": "Google Play",
+  "join_beta": "Rejoindre la bêta ouverte",
+  "explore": "Découvrir le jeu",
+  "see_action": "Le jeu en action",
+  "trailer": "Bande-annonce : {game}",
+  "sound_on": "Activer le son",
+  "sound_off": "Couper le son",
+  "pick_video": "Choisir une vidéo",
+  "tablets_title": "Pensé aussi pour les tablettes",
+  "on_tablet": "{screen}, sur tablette",
+  "show_on_tablet": "Afficher sur la tablette : {screen}",
+  "prev": "Image précédente",
+  "next": "Image suivante",
+  "viewer": "Captures d'écran en grand",
+  "close": "Fermer",
+  "signing_in": "Connexion",
+  "email_us": "M'écrire un e-mail",
+  "join_discord": "Rejoindre le Discord",
+  "in_english": "en anglais",
+  "doc_description": "{game} : {doc}. Un jeu de PHMN Games.",
+  "suggest": "Cette page existe aussi en français.",
+  "not_found_title": "Page introuvable",
+  "not_found_text": "Cette page n'existe pas ou a changé d'adresse.",
+  "back_home": "Retour à l'accueil"
+ },
+ "docs": {
+  "open-beta": "Bêta ouverte",
+  "privacy-policy": "Politique de confidentialité",
+  "account-deletion": "Suppression du compte et des données",
+  "refund-policy": "Politique de remboursement",
+  "attributions": "Crédits et licences"
+ },
+ "home": {
+  "seo_title": "PHMN Games · Des jeux idle fair-play sur iOS et Android",
+  "description": "Des jeux mobiles fair-play, faits par un dev indé en solo. Idle Adventure et Idle Adventure Champions sont disponibles, Gemfall Champions arrive en janvier 2027.",
+  "eyebrow": "Studio indé",
+  "title": "Des jeux fair-play, faits par un seul dev.",
+  "lede": "Pas de pub imposée. Pas de barre d'énergie. Juste des jeux qui valent le temps que tu y passes.",
+  "ticks": [
+   "Pas de pub imposée",
+   "Sauvegarde cloud",
+   "iOS et Android"
+  ],
+  "fair_title": "Des jeux qui te respectent",
+  "fair_sub": "Ceux auxquels j'ai toujours voulu jouer moi-même.",
+  "values": [
+   {
+    "emo": "🚫",
+    "title": "Pas de pub imposée",
+    "text": "Rien ne vient couper ta partie."
+   },
+   {
+    "emo": "⚡",
+    "title": "Pas d'énergie",
+    "text": "Joue quand tu veux, aussi longtemps que tu veux."
+   },
+   {
+    "emo": "🎮",
+    "title": "Joue à ton rythme",
+    "text": "À fond pendant des heures ou une minute en passant : les deux comptent."
+   },
+   {
+    "emo": "☁️",
+    "title": "Sauvegarde cloud",
+    "text": "Retrouve ta progression sur n'importe quel appareil."
+   }
+  ],
+  "follow_title": "Suis l'aventure",
+  "follow_sub": "De nouveaux clips chaque jour. Les nouveautés arrivent d'abord sur Discord."
+ },
+ "contact": {
+  "description": "Une question sur Idle Adventure, Idle Adventure Champions ou Gemfall Champions ? Écris à PHMN Games par e-mail ou sur Discord.",
+  "sub": "Question, bug, achat ou souci de compte : je lis tous les messages.",
+  "email": "E-mail",
+  "email_text": "Écris à {email}. Indique ton nom de joueur et le jeu concerné, je retrouverai ton compte plus vite.",
+  "discord_text": "Discute avec les autres joueurs, signale un bug et reçois les nouvelles en premier sur Discord : {discord}.",
+  "help": "Pages d'aide"
+ },
+ "games": {
+  "IdleAdventure": {
+   "short": "Monte ton équipe, découvre des artefacts, gagne de la puissance permanente à chaque prestige et pars à la conquête de mondes sans fin.",
+   "seo_title": "Idle Adventure : RPG idle gratuit, sans pub imposée",
+   "description": "Un RPG idle gratuit sur iOS et Android, sans pub imposée ni énergie. Monte ton équipe, traverse huit mondes puis le Néant sans fin, et progresse même hors ligne.",
+   "lede": "Mène ton héros et ses compagnons à travers huit mondes remplis d'étapes et de boss, puis plonge dans le Néant, qui n'a pas de fin. Améliore, recrute, élève ton héros, gagne de la puissance permanente à chaque prestige et continue de progresser même pendant ton absence.",
+   "perks": [
+    "Pas de pub",
+    "Pas d'énergie",
+    "Pas d'attente",
+    "Téléphone, tablette et pliable"
+   ],
+   "media_sub": "Trois courtes vidéos du jeu, puis les captures. Touche une image pour l'agrandir.",
+   "videos": [
+    "Le jeu",
+    "Plus de puissance",
+    "Joue à ta façon"
+   ],
+   "shots": [
+    "Le RPG idle fair-play",
+    "Grimpe au classement",
+    "Progresse en dormant",
+    "Recrute des héros qui se battent pour toi",
+    "Débloque la Maîtrise du héros",
+    "Explore le Temple des runes",
+    "Forge un équipement épique",
+    "Conquiers tous les mondes"
+   ],
+   "tablet_sub": "Chaque écran a sa propre version paysage sur iPad et tablette Android : le combat d'un côté, ton équipe et tes améliorations de l'autre. Inscris-toi et ta sauvegarde te suit sur tous tes appareils.",
+   "features": [
+    {
+     "emo": "🧙",
+     "title": "Ton héros, ton équipe",
+     "text": "Recrute des compagnons à la Taverne, chacun avec sa classe et ses compétences, y compris celles d'éveil. Choisis les trois qui se battront aux côtés de ton héros et trouve les synergies entre guerriers, rôdeurs et mages."
+    },
+    {
+     "emo": "💎",
+     "title": "Toujours plus fort",
+     "text": "Fais des prestiges pour gagner des émeraudes et de la puissance permanente, découvre 29 artefacts, forge des sets d'équipement complets et débloque des maîtrises dans les arbres Guerrier, Hors ligne, Avidité et Assassin. Chaque partie démarre plus fort que la précédente."
+    },
+    {
+     "emo": "🌙",
+     "title": "Ça avance sans toi",
+     "text": "Ton équipe continue de se battre quand le jeu est fermé. À ton retour, tout est compté : étapes, combats et récompenses. Ni pub, ni énergie, ni attente. Jamais."
+    }
+   ],
+   "modes_title": "Il y a de quoi faire",
+   "modes_sub": "Huit mondes à terminer, puis une infinité d'autres.",
+   "modes": [
+    {
+     "emo": "🗺️",
+     "name": "Huit mondes",
+     "text": "Des Îles flottantes aux Marais toxiques, chacun avec ses boss et ses nouveautés à débloquer."
+    },
+    {
+     "emo": "🌀",
+     "name": "Le Néant",
+     "text": "Des mondes sans fin après le dernier, toujours plus durs."
+    },
+    {
+     "emo": "🏛️",
+     "name": "Le Temple",
+     "text": "Améliore les autels avec tes runes : cette puissance-là ne se réinitialise jamais."
+    },
+    {
+     "emo": "🗓️",
+     "name": "Saisons",
+     "text": "Une course de 14 jours, à partir de zéro sur un profil à part, avec des modificateurs qui changent ta façon de jouer."
+    },
+    {
+     "emo": "🎖️",
+     "name": "Épreuves",
+     "text": "Des défis chaque semaine pour tester ton build. Gagne des médailles et des bonus valables aussi dans le jeu principal."
+    },
+    {
+     "emo": "🛡️",
+     "name": "Guildes et Donjons",
+     "text": "Fais équipe, termine les activités du jour, ouvre des coffres et gravis les Donjons avec ta guilde."
+    },
+    {
+     "emo": "🐾",
+     "name": "Familiers",
+     "text": "Ils continuent de jouer pour toi pendant ton absence."
+    },
+    {
+     "emo": "✨",
+     "name": "Skins du héros",
+     "text": "De nouveaux looks avec leurs propres animations et des bonus permanents."
+    },
+    {
+     "emo": "🏆",
+     "name": "Classements",
+     "text": "Vois où tu te situes face à tous les autres joueurs."
+    }
+   ],
+   "signin": "Tu peux jouer tout de suite en mode invité. Si tu t'inscris avec un nom et un mot de passe, ta sauvegarde est conservée dans le cloud et tu peux jouer sur n'importe quel appareil. Tu peux aussi associer un compte Google ou Apple pour te connecter plus vite : le jeu reçoit seulement un identifiant de compte et, si tu l'autorises, l'adresse e-mail de ce compte. Il ne voit jamais ton mot de passe Google ou Apple. Tous les détails sont dans la politique de confidentialité.",
+   "band": "Monte ton équipe. Et ne t'arrête plus."
+  },
+  "IdleAdventureChampions": {
+   "short": "Recrute des héros, construis ton deck et pars au combat à travers les royaumes.",
+   "seo_title": "Idle Adventure: Champions · Jeu de cartes et de héros",
+   "description": "Les héros d'Idle Adventure sont de retour, cette fois en cartes. Construis ton deck, élève tes héros et règne sur les royaumes. Disponible sur iOS et Android.",
+   "lede": "Les héros d'Idle Adventure sont de retour, et cette fois ce sont des cartes dans ta main. Tire-les à la Maison des cartes, monte-les de niveau, élève-les grâce à leurs copies et choisis toi-même chaque cible. Ou active le Jeu auto et laisse ton deck s'en charger.",
+   "perks": [
+    "Pas de pub",
+    "Pas d'énergie",
+    "Jeu auto",
+    "Téléphone, tablette et pliable"
+   ],
+   "media_sub": "Le jeu en 30 secondes, puis les captures. Touche une image pour l'agrandir.",
+   "videos": [
+    "Le jeu"
+   ],
+   "shots": [
+    "Collectionne les héros, conquiers les mondes",
+    "Surclasse les decks ennemis",
+    "Des combats de cartes épiques",
+    "Construis le deck de tes rêves",
+    "Renforce des héros légendaires",
+    "Affronte les Terres sauvages",
+    "Tire de nouveaux champions",
+    "Gravis les tours",
+    "Rejoins une guilde avec tes amis",
+    "Grimpe au classement"
+   ],
+   "tablet_sub": "Sur iPad et tablette Android, le combat et la carte du monde prennent toute la largeur, avec ton deck juste à côté. Connecte-toi pour retrouver ta sauvegarde sur un nouvel appareil.",
+   "features": [
+    {
+     "emo": "🃏",
+     "title": "Ton deck, tes règles",
+     "text": "Mise tout sur Ironsun, Goldenvale ou Tidecrest pour d'énormes bonus de faction, ou mélange-les pour avoir réponse à tout. Construis ton deck autour de tanks, de soigneurs, de mages ou d'assassins. Chaque héros a ses propres compétences et un Ultime capable de renverser le combat."
+    },
+    {
+     "emo": "⚔️",
+     "title": "Toujours plus fort",
+     "text": "Monte tes cartes de niveau, enchaîne les percées, élève-les grâce à leurs copies, gagne des étoiles et équipe tes champions pour des combats plus rudes."
+    },
+    {
+     "emo": "🌙",
+     "title": "Ça continue sans toi",
+     "text": "Tes champions se battent pendant ton absence. Reviens ouvrir un Coffre de butin bien rempli, empoche des récompenses immédiates avec le Butin rapide et laisse la Campagne auto enchaîner les étapes à ta place."
+    }
+   ],
+   "modes_title": "Il y a de quoi faire",
+   "modes_sub": "Plein de façons de jouer, et ton deck te suit partout.",
+   "modes": [
+    {
+     "emo": "🗺️",
+     "name": "Campagne",
+     "text": "Monde après monde, des étapes et des boss."
+    },
+    {
+     "emo": "🧭",
+     "name": "Royaumes perdus",
+     "text": "Des royaumes faits main, pleins de secrets. Conquiers-les pour gagner des Faveurs qui durent pour toujours."
+    },
+    {
+     "emo": "🌀",
+     "name": "La Faille béante",
+     "text": "Descends toujours plus loin. Aucune partie ne ressemble à la précédente."
+    },
+    {
+     "emo": "🌲",
+     "name": "Les Terres sauvages",
+     "text": "Explore, dissipe le brouillard et renverse le Seigneur de guerre."
+    },
+    {
+     "emo": "🔭",
+     "name": "Observatoire",
+     "text": "Gravis les tours, étage après étage."
+    },
+    {
+     "emo": "🏆",
+     "name": "Champ d'épreuves",
+     "text": "Bats de vrais joueurs et grimpe au classement."
+    },
+    {
+     "emo": "🐉",
+     "name": "Guildes",
+     "text": "Fais équipe et abats les énormes boss de la Chasse avec ta guilde."
+    },
+    {
+     "emo": "🗓️",
+     "name": "Événements mensuels",
+     "text": "Du nouveau chaque mois, avec ses propres récompenses."
+    },
+    {
+     "emo": "📜",
+     "name": "Quêtes du jour",
+     "text": "Quêtes, récompenses de connexion et classements : il y a toujours quelque chose à gagner."
+    }
+   ],
+   "signin": "Tu peux jouer tout de suite en mode invité. La connexion avec Google, Apple ou un identifiant et un mot de passe est facultative : elle associe ta sauvegarde à ce compte pour que tu puisses la récupérer sur un nouvel appareil. De Google ou d'Apple, le jeu reçoit seulement un ID de compte et, si tu l'autorises, l'adresse e-mail et le nom de ce compte. Il ne voit jamais ton mot de passe Google ou Apple. Tous les détails sont dans la politique de confidentialité.",
+   "band": "Construis ton deck. Règne sur les royaumes."
+  },
+  "GemfallChampions": {
+   "short": "Aligne les gemmes pour charger tes héros, déchaîne leurs compétences et bats-toi à travers chapitres, tours et arènes.",
+   "coming": "Arrive en janvier 2027",
+   "seo_title": "Gemfall Champions · Match-3 et combats de héros sur mobile",
+   "description": "Aligne les gemmes, charge tes héros et déchaîne leurs compétences dans la Campagne, la Tour et l'Arène. Un match-3 qui arrive en janvier 2027 sur iOS et Android.",
+   "lede": "Chaque alignement sur le plateau charge tes héros. Dès qu'une compétence est prête, lance-la, enchaîne les gemmes spéciales pour de gros combos et garde de quoi déclencher un Ultime capable de renverser le combat. Collectionne les héros, forme ton équipe de trois et avance, chapitre après chapitre.",
+   "perks": [
+    "Pas de pub",
+    "Pas d'énergie",
+    "Téléphone, tablette et pliable"
+   ],
+   "media_sub": "Le jeu en 28 secondes, puis les captures. Touche une image pour l'agrandir.",
+   "videos": [
+    "Le jeu"
+   ],
+   "shots": [
+    "Ni pub ni énergie : aligne et combats",
+    "Déchaîne les compétences",
+    "Collectionne 42 héros",
+    "Invoque des légendes, une invocation gratuite par jour",
+    "400 étapes d'aventure",
+    "Arène PvP : grimpe au classement",
+    "Tour sans fin : monte le plus haut possible",
+    "Gagne des niveaux et des étoiles",
+    "Compétences et gemmes spéciales : place aux gros combos",
+    "Quêtes et récompenses du jour"
+   ],
+   "tablet_sub": "Sur iPad et tablette Android, le plateau et ton équipe sont côte à côte, avec de la place pour respirer. Les téléphones pliables ont le même affichage une fois ouverts.",
+   "features": [
+    {
+     "emo": "💎",
+     "title": "Aligne pour frapper",
+     "text": "Échange les gemmes, enchaîne les combos et regarde tes héros frapper. Quatre gemmes alignées créent une Rune, un L ou un T une Bombe, et cinq alignées un Prisme qui détruit toute une couleur."
+    },
+    {
+     "emo": "🛡️",
+     "title": "Forme ton équipe",
+     "text": "Collectionne 42 héros : tanks, guerriers, mages, assassins, soutiens et combattants à distance. Monte-les de niveau, gagne des étoiles et trouve l'équipe que rien n'arrête."
+    },
+    {
+     "emo": "⚡",
+     "title": "Déchaîne les Ultimes",
+     "text": "Chaque gemme aux couleurs de tes héros remplit leur Fureur. Lance leurs compétences au bon moment et garde un Ultime en réserve pour faire basculer le combat."
+    }
+   ],
+   "modes_title": "Des combats partout",
+   "modes_sub": "Ton équipe t'accompagne dans tous les modes.",
+   "modes": [
+    {
+     "emo": "🗺️",
+     "name": "Campagne",
+     "text": "40 chapitres, 400 étapes et un boss à la fin de chaque chapitre."
+    },
+    {
+     "emo": "🏰",
+     "name": "Tour",
+     "text": "Des étages sans fin, chacun plus dur que le précédent. Ta progression n'est jamais réinitialisée."
+    },
+    {
+     "emo": "⚔️",
+     "name": "Arène",
+     "text": "Prépare ta défense, gravis les paliers et gagne des récompenses chaque semaine."
+    },
+    {
+     "emo": "🌀",
+     "name": "Invocation",
+     "text": "Une invocation gratuite par jour et deux nouveaux héros à l'affiche chaque semaine."
+    },
+    {
+     "emo": "🎯",
+     "name": "Épreuve du jour",
+     "text": "Un nouveau défi chaque jour."
+    },
+    {
+     "emo": "🚩",
+     "name": "Événements",
+     "text": "Sagas, Tournois et Saisons, avec leurs propres récompenses."
+    }
+   ],
+   "signin": "Tu peux jouer tout de suite en mode invité. La connexion avec Apple, Google ou un identifiant et un mot de passe est facultative : elle garde ta sauvegarde sur ton compte pour que tu puisses la récupérer sur un nouvel appareil. D'Apple ou de Google, le jeu reçoit seulement un ID de compte et, si tu l'autorises, l'adresse e-mail de ce compte. Il ne voit jamais ton mot de passe Apple ou Google. Tous les détails sont dans la politique de confidentialité.",
+   "band": "Aligne les gemmes. Mène les champions."
+  }
+ }
+}

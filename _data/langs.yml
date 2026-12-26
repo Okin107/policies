@@ -1,0 +1,20 @@
+# Site languages: code = folder + _data/i18n/<code>.json, tag = the html lang / hreflang, og = Open Graph locale.
+# Which game has which language: games.yml langs. A page missing in a language links to the English one.
+- {code: en, tag: en, og: en_US, name: English}
+- {code: el, tag: el, og: el_GR, name: Ελληνικά}
+- {code: de, tag: de, og: de_DE, name: Deutsch}
+- {code: fr, tag: fr, og: fr_FR, name: Français}
+- {code: es, tag: es, og: es_ES, name: Español}
+- {code: it, tag: it, og: it_IT, name: Italiano}
+- {code: pt, tag: pt-BR, og: pt_BR, name: Português (Brasil)}
+- {code: pl, tag: pl, og: pl_PL, name: Polski}
+- {code: sq, tag: sq, og: sq_AL, name: Shqip}
+- {code: ru, tag: ru, og: ru_RU, name: Русский}
+- {code: tr, tag: tr, og: tr_TR, name: Türkçe}
+- {code: ja, tag: ja, og: ja_JP, name: 日本語}
+- {code: ko, tag: ko, og: ko_KR, name: 한국어}
+- {code: zh-cn, tag: zh-Hans, og: zh_CN, name: 简体中文}
+- {code: zh-tw, tag: zh-Hant, og: zh_TW, name: 繁體中文}
+- {code: id, tag: id, og: id_ID, name: Bahasa Indonesia}
+- {code: th, tag: th, og: th_TH, name: ไทย}
+- {code: vi, tag: vi, og: vi_VN, name: Tiếng Việt}

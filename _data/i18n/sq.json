@@ -1,0 +1,198 @@
+{
+ "ui": {
+  "skip": "Kalo te përmbajtja",
+  "home": "Kreu",
+  "home_aria": "PHMN Games, faqja kryesore",
+  "games": "Lojërat",
+  "community": "Komuniteti",
+  "support": "Ndihmë",
+  "game_support": "{game}: ndihmë",
+  "contact_us": "Më shkruaj",
+  "company": "Kompania",
+  "contact": "Kontakti",
+  "legal_notice": "Impressum",
+  "open_menu": "Hap menunë",
+  "close_menu": "Mbyll menunë",
+  "language": "Gjuha",
+  "breadcrumb": "Shtegu i faqes",
+  "overview": "Përmbledhje",
+  "tagline": "Lojëra idle të ndershme, nga një zhvillues indie.",
+  "trademarks": "Logot e markave janë nga Simple Icons (CC0). TikTok, Instagram, YouTube dhe Discord janë marka tregtare të pronarëve të tyre.",
+  "new": "E RE",
+  "live_now": "Tani në dyqane",
+  "live_now_long": "Tani në iOS dhe Android",
+  "out_now": "Ka dalë",
+  "out_now_long": "Ka dalë në iOS dhe Android",
+  "platforms": "iOS dhe Android",
+  "apple_small": "Shkarkoje në",
+  "apple_big": "App Store",
+  "google_small": "Merre në",
+  "google_big": "Google Play",
+  "join_beta": "Hyr në betën e hapur",
+  "explore": "Zbulo lojën",
+  "see_action": "Shihe në veprim",
+  "trailer": "Traileri i {game}",
+  "sound_on": "Ndize zërin",
+  "sound_off": "Fike zërin",
+  "pick_video": "Zgjidh një video",
+  "tablets_title": "E bërë edhe për tablet",
+  "on_tablet": "{screen}, në tablet",
+  "show_on_tablet": "Shfaq në tablet: {screen}",
+  "prev": "Pamja e mëparshme",
+  "next": "Pamja tjetër",
+  "viewer": "Pamjet e lojës",
+  "close": "Mbyll",
+  "signing_in": "Hyrja në llogari",
+  "email_us": "Dërgo email",
+  "join_discord": "Hyr në Discord",
+  "in_english": "në anglisht",
+  "doc_description": "{doc} për {game}, një lojë nga PHMN Games.",
+  "suggest": "Kjo faqe është edhe në shqip.",
+  "not_found_title": "Faqja nuk u gjet",
+  "not_found_text": "Kjo faqe nuk ekziston ose ka ndërruar adresë.",
+  "back_home": "Kthehu te kreu"
+ },
+ "docs": {
+  "open-beta": "Beta e hapur",
+  "privacy-policy": "Politika e privatësisë",
+  "account-deletion": "Fshirja e llogarisë dhe e të dhënave",
+  "refund-policy": "Kthimi i parave",
+  "attributions": "Burimet dhe licencat"
+ },
+ "home": {
+  "seo_title": "PHMN Games · Lojëra idle të ndershme për iOS dhe Android",
+  "description": "Lojëra të ndershme për celular nga një zhvillues indie. Idle Adventure dhe Idle Adventure Champions kanë dalë, Gemfall Champions vjen në janar 2027.",
+  "eyebrow": "Studio indie",
+  "title": "Lojëra të ndershme, nga një njeri i vetëm.",
+  "lede": "Pa reklama të detyruara. Pa shirita energjie. Vetëm lojëra që ia vlejnë kohën tënde.",
+  "ticks": [
+   "Pa reklama të detyruara",
+   "Ruajtje në cloud",
+   "iOS dhe Android"
+  ],
+  "fair_title": "Të ndershme që në fillim",
+  "fair_sub": "Lojërat që gjithmonë kam dashur t'i luaj vetë.",
+  "values": [
+   {
+    "emo": "🚫",
+    "title": "Pa reklama të detyruara",
+    "text": "Asgjë nuk ta ndërpret lojën."
+   },
+   {
+    "emo": "⚡",
+    "title": "Pa energji",
+    "text": "Luaj sa të duash, kur të duash."
+   },
+   {
+    "emo": "🎮",
+    "title": "Me ritmin tënd",
+    "text": "Luaj me orë të tëra ose hyr për një minutë. Të dyja vlejnë."
+   },
+   {
+    "emo": "☁️",
+    "title": "Ruajtje në cloud",
+    "text": "Vazhdo nga aty ku e le, në çdo pajisje."
+   }
+  ],
+  "follow_title": "Më ndiq",
+  "follow_sub": "Video të reja çdo ditë. Lajmet për përditësimet dalin më parë në Discord."
+ },
+ "contact": {
+  "description": "Kontakto PHMN Games për Idle Adventure, Idle Adventure Champions ose Gemfall Champions.",
+  "sub": "Pyetje, gabime në lojë, blerje apo probleme me llogarinë: i lexoj të gjitha mesazhet.",
+  "email": "Email",
+  "email_text": "Më shkruaj te {email}. Shëno emrin e lojtarit dhe lojën, që ta gjej shpejt llogarinë tënde.",
+  "discord_text": "Bisedo me lojtarë të tjerë, më trego për gabimet dhe merri lajmet para të gjithëve në {discord}.",
+  "help": "Faqet e ndihmës"
+ },
+ "games": {
+  "IdleAdventure": {
+   "short": "Ndërto ekipin, zbulo artefakte, rilind për fuqi të përhershme dhe pushto botë pa fund."
+  },
+  "IdleAdventureChampions": {
+   "short": "Mblidh heronj, ndërto ekipin dhe lufto nëpër mbretëri."
+  },
+  "GemfallChampions": {
+   "short": "Bashko gurë, jepu fuqi heronjve, lësho aftësitë e tyre dhe lufto nëpër kapituj, kulla dhe arena.",
+   "coming": "Vjen në janar 2027",
+   "seo_title": "Gemfall Champions · Lojë match-3 me heronj për iOS dhe Android",
+   "description": "Bashko gurë dhe lësho aftësitë e heronjve. Një lojë match-3 në shqip, me Fushatë, Kullë dhe Arenë. Vjen në janar 2027 në iOS dhe Android.",
+   "lede": "Çdo bashkim në fushë i mbush heronjtë me fuqi. Mbush një aftësi dhe lëshoje, lidh gurë të veçantë në kombo të mëdha dhe ruaje Furinë për një Superfuqi që e përmbys betejën. Mblidh heronj, ndërto ekipin tënd prej tre vetash dhe lufto nga një kapitull te tjetri.",
+   "perks": [
+    "Pa reklama",
+    "Pa energji",
+    "Telefon (edhe i palosshëm) dhe tablet"
+   ],
+   "media_sub": "Një video prej 28 sekondash, pastaj pamjet nga loja. Prek një pamje që ta shohësh të madhe.",
+   "videos": [
+    "Loja"
+   ],
+   "shots": [
+    "Pa reklama, pa energji: vetëm bashko dhe lufto",
+    "Lësho aftësitë e heronjve",
+    "Mblidh 42 heronj",
+    "Thirr legjenda, një thirrje falas çdo ditë",
+    "400 etapa plot aventura",
+    "Arena PvP: ngjitu në renditje",
+    "Kulla pa fund: ngjitu sa më lart",
+    "Rrit nivelin dhe shto yje",
+    "Aftësi dhe gurë të veçantë për kombo të mëdha",
+    "Misione ditore dhe shpërblime"
+   ],
+   "tablet_sub": "Në iPad dhe tabletë Android, fusha dhe ekipi rrinë krah njëri-tjetrit, me hapësirë sa të duash. Telefonat e palosshëm e kanë të njëjtën pamje kur janë të hapur.",
+   "features": [
+    {
+     "emo": "💎",
+     "title": "Bashko dhe godit",
+     "text": "Ndërro gurët, lidh kombo njëra pas tjetrës dhe shihi heronjtë duke goditur. Katër në vijë krijojnë një Runë, një L ose T krijon një Bombë dhe pesë në vijë një Prizëm që fshin një ngjyrë të tërë."
+    },
+    {
+     "emo": "🛡️",
+     "title": "Ndërto ekipin",
+     "text": "Mblidh 42 heronj: tanke, luftëtarë, magë, vrasës, gjuajtës dhe mbështetës. Rritu nivelin, fito yje dhe gjej ekipin që rrëzon çdo mur."
+    },
+    {
+     "emo": "⚡",
+     "title": "Lësho Superfuqitë",
+     "text": "Çdo gur me ngjyrat e heronjve të tu ua mbush Furinë. Përdor aftësitë në çastin e duhur dhe ruaje Superfuqinë për radhën që e vendos betejën."
+    }
+   ],
+   "modes_title": "Kudo të pret një betejë",
+   "modes_sub": "Ekipi yt vjen me ty kudo.",
+   "modes": [
+    {
+     "emo": "🗺️",
+     "name": "Fushata",
+     "text": "40 kapituj, 400 etapa dhe një bos në fund të çdo kapitulli."
+    },
+    {
+     "emo": "🏰",
+     "name": "Kulla",
+     "text": "Kate pa fund, secili më i vështirë se ai përpara. Ngjitja jote nuk nis kurrë nga e para."
+    },
+    {
+     "emo": "⚔️",
+     "name": "Arena",
+     "text": "Vendos mbrojtjen, ngjitu në rang dhe fito shpërblime javore."
+    },
+    {
+     "emo": "🌀",
+     "name": "Thirrja",
+     "text": "Një thirrje falas çdo ditë dhe dy heronj të rinj në fokus çdo javë."
+    },
+    {
+     "emo": "🎯",
+     "name": "Sprova ditore",
+     "text": "Një sfidë e re çdo ditë."
+    },
+    {
+     "emo": "🚩",
+     "name": "Ngjarjet",
+     "text": "Saga, Turne dhe Sezone me shpërblimet e tyre."
+    }
+   ],
+   "signin": "Mund të luash menjëherë si i ftuar. Hyrja me Apple, Google ose me emër përdoruesi dhe fjalëkalim është me dëshirë: e ruan progresin në llogarinë tënde, që ta rikthesh në një pajisje të re. Nga Apple ose Google loja merr vetëm një identifikues të llogarisë dhe, nëse e lejon, adresën e emailit të asaj llogarie. Fjalëkalimin tënd të Apple ose Google nuk e sheh kurrë. Hollësitë janë te politika e privatësisë.",
+   "band": "Bashko gurët. Udhëhiq heronjtë."
+  }
+ }
+}

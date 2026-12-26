@@ -1,0 +1,386 @@
+{
+ "ui": {
+  "skip": "İçeriğe geç",
+  "home": "Ana sayfa",
+  "home_aria": "PHMN Games ana sayfası",
+  "games": "Oyunlar",
+  "community": "Topluluk",
+  "support": "Destek",
+  "game_support": "{game}: destek",
+  "contact_us": "Bana ulaş",
+  "company": "Hakkında",
+  "contact": "İletişim",
+  "legal_notice": "Impressum",
+  "open_menu": "Menüyü aç",
+  "close_menu": "Menüyü kapat",
+  "language": "Dil",
+  "breadcrumb": "Sayfa yolu",
+  "overview": "Genel bakış",
+  "tagline": "Tek bir bağımsız geliştiriciden adil idle oyunlar.",
+  "trademarks": "Marka logoları Simple Icons'tan (CC0). TikTok, Instagram, YouTube ve Discord, sahiplerinin ticari markalarıdır.",
+  "new": "YENİ",
+  "live_now": "Şimdi yayında",
+  "live_now_long": "Şimdi iOS ve Android'de yayında",
+  "out_now": "Yayında",
+  "out_now_long": "iOS ve Android'de yayında",
+  "platforms": "iOS ve Android",
+  "apple_small": "Hemen indir",
+  "apple_big": "App Store",
+  "google_small": "Hemen indir",
+  "google_big": "Google Play",
+  "join_beta": "Açık betaya katıl",
+  "explore": "Oyunu keşfet",
+  "see_action": "Oyundan görüntüler",
+  "trailer": "{game} fragmanı",
+  "sound_on": "Sesi aç",
+  "sound_off": "Sesi kapat",
+  "pick_video": "Video seç",
+  "tablets_title": "Tabletler için de tasarlandı",
+  "on_tablet": "{screen} (tablette)",
+  "show_on_tablet": "Tablette göster: {screen}",
+  "prev": "Önceki ekran",
+  "next": "Sonraki ekran",
+  "viewer": "Ekran görüntüleri",
+  "close": "Kapat",
+  "signing_in": "Giriş ve hesap",
+  "email_us": "E-posta gönder",
+  "join_discord": "Discord'a katıl",
+  "in_english": "İngilizce",
+  "doc_description": "{game}: {doc}. Bir PHMN Games oyunu.",
+  "suggest": "Bu sayfanın Türkçesi de var.",
+  "not_found_title": "Sayfa bulunamadı",
+  "not_found_text": "Bu sayfa yok ya da başka bir adrese taşınmış.",
+  "back_home": "Ana sayfaya dön"
+ },
+ "docs": {
+  "open-beta": "Açık beta",
+  "privacy-policy": "Gizlilik politikası",
+  "account-deletion": "Hesap ve veri silme",
+  "refund-policy": "İade politikası",
+  "attributions": "Atıflar"
+ },
+ "home": {
+  "seo_title": "PHMN Games · iOS ve Android için adil idle oyunlar",
+  "description": "Tek bir bağımsız geliştiriciden iOS ve Android için adil oyunlar. Idle Adventure ve Idle Adventure Champions yayında, Gemfall Champions Ocak 2027'de geliyor.",
+  "eyebrow": "Bağımsız stüdyo",
+  "title": "Tek geliştirici, adil oyunlar.",
+  "lede": "Zorunlu reklam yok. Enerji barı yok. Sadece vaktine değecek oyunlar.",
+  "ticks": [
+   "Zorunlu reklam yok",
+   "Bulut kaydı",
+   "iOS ve Android"
+  ],
+  "fair_title": "Adil olsun diye yapıldı",
+  "fair_sub": "Hep oynamak istediğim oyunları yapıyorum.",
+  "values": [
+   {
+    "emo": "🚫",
+    "title": "Zorunlu reklam yok",
+    "text": "Oyunun hiç bölünmez."
+   },
+   {
+    "emo": "⚡",
+    "title": "Enerji yok",
+    "text": "Ne zaman istersen, ne kadar istersen oyna."
+   },
+   {
+    "emo": "🎮",
+    "title": "Kendi hızında oyna",
+    "text": "İster saatlerce kas, ister bir dakikalığına uğra. İkisi de olur."
+   },
+   {
+    "emo": "☁️",
+    "title": "Bulut kaydı",
+    "text": "Hangi cihazda olursan ol, kaldığın yerden devam et."
+   }
+  ],
+  "follow_title": "Takipte kal",
+  "follow_sub": "Her gün yeni videolar. Güncelleme haberleri önce Discord'da."
+ },
+ "contact": {
+  "description": "Idle Adventure, Idle Adventure Champions ya da Gemfall Champions hakkında PHMN Games'e ulaş.",
+  "sub": "Soru, hata, satın alma ya da hesap sorunu: gelen her mesajı okuyorum.",
+  "email": "E-posta",
+  "email_text": "{email} adresine yaz. Oyuncu adını ve hangi oyunu oynadığını da ekle ki hesabını hemen bulayım.",
+  "discord_text": "Diğer oyuncularla sohbet etmek, hata bildirmek ve haberleri herkesten önce almak için: {discord}.",
+  "help": "Yardım sayfaları"
+ },
+ "games": {
+  "IdleAdventure": {
+   "short": "Takımını kur, artefaktları keşfet, prestij yapıp kalıcı güç kazan ve sonu gelmeyen dünyaları fethet.",
+   "seo_title": "Idle Adventure: Ücretsiz idle RPG, zorunlu reklam yok",
+   "description": "iOS ve Android için ücretsiz idle RPG: zorunlu reklam yok, enerji sınırı yok. Yoldaşlarını topla, sekiz dünyayı ve sonsuz Boşluk'u aş, sen yokken de güçlen.",
+   "lede": "Kahramanın ve yoldaşlarınla aşamalar ve Boss'larla dolu sekiz dünyayı geç, sonra sonsuz Boşluk'a dal. Yükselt, işe al, kademe atlat, prestij yapıp kalıcı güç kazan. Sen yokken bile ilerlemeye devam edersin.",
+   "perks": [
+    "Reklam yok",
+    "Enerji yok",
+    "Bekleme yok",
+    "Telefon, tablet, katlanabilir"
+   ],
+   "media_sub": "Önce oyundan üç kısa video, sonra ekranlar. Büyütmek için bir ekrana dokun.",
+   "videos": [
+    "Oynanış",
+    "Güçlen",
+    "Kendi tarzında oyna"
+   ],
+   "shots": [
+    "Adil bir idle RPG",
+    "Sıralamada yüksel",
+    "Sen uyurken ilerle",
+    "Senin için savaşacak kahramanlar işe al",
+    "Kahraman Ustalığını aç",
+    "Rün Tapınağı'nı keşfet",
+    "Epik ekipman üret",
+    "Bütün dünyaları fethet"
+   ],
+   "tablet_sub": "iPad ve Android tabletlerde her ekranın kendine özel yatay düzeni var: bir yanda savaş, diğer yanda takımın ve yükseltmelerin. Kayıt ol, ilerlemen hangi cihaza geçersen geç seninle gelsin.",
+   "features": [
+    {
+     "emo": "🧙",
+     "title": "Senin kahramanın, senin takımın",
+     "text": "Taverna'da yoldaş işe al: her birinin kendi sınıfı ve yetenekleri var, uyandırınca yenileri açılır. Kahramanının yanında savaşacak üç yoldaşı seç; savaşçılar, menzilliler ve büyücüler arasındaki sinerjileri yakala."
+    },
+    {
+     "emo": "💎",
+     "title": "Hep daha güçlü",
+     "text": "Prestij yapıp Zümrüt ve kalıcı güç kazan, 29 Artefakt keşfet, Ekipman setlerini tamamla; Savaşçı, Birikim, Açgözlülük ve Suikastçı dallarında Ustalıklar aç. Her seferinde bir öncekinden güçlü başlarsın."
+    },
+    {
+     "emo": "🌙",
+     "title": "Sen yokken de ilerler",
+     "text": "Oyun kapalıyken takımın savaşmayı sürdürür. Döndüğünde geçtiğin aşamalar, kazandığın savaşlar ve ödüllerin seni bekler. Reklam, enerji, bekleme yok: ne şimdi ne sonra."
+    }
+   ],
+   "modes_title": "Fethedilecek çok şey var",
+   "modes_sub": "Önce sekiz dünya, bitirince de sonu gelmeyen yenileri.",
+   "modes": [
+    {
+     "emo": "🗺️",
+     "name": "Sekiz dünya",
+     "text": "Yüzen Adalar'dan Zehirli Bataklıklar'a, her birinde ayrı Boss'lar ve açılacak yenilikler."
+    },
+    {
+     "emo": "🌀",
+     "name": "Boşluk",
+     "text": "Son dünyanın ötesinde, her seferinde daha da zorlaşan sonsuz dünyalar."
+    },
+    {
+     "emo": "🏛️",
+     "name": "Tapınak",
+     "text": "Rünlerle Sunakların seviyesini yükselt, hiç sıfırlanmayan güç kazan."
+    },
+    {
+     "emo": "🗓️",
+     "name": "Sezonlar",
+     "text": "Ayrı bir profille sıfırdan başlayan 14 günlük yarış. Değişen kurallar oyun tarzını da değiştirir."
+    },
+    {
+     "emo": "🎖️",
+     "name": "Sınavlar",
+     "text": "Kurduğun takımı sınayan haftalık meydan okumalar. Madalya kazan, bonusları ana oyunda da geçerli olsun."
+    },
+    {
+     "emo": "🛡️",
+     "name": "Loncalar ve Zindanlar",
+     "text": "Bir araya gelin, günlük Aktiviteleri bitirin, sandıkları açın, Zindanlarda birlikte yükselin."
+    },
+    {
+     "emo": "🐾",
+     "name": "Petler",
+     "text": "Sen yokken senin yerine oynamaya devam ederler."
+    },
+    {
+     "emo": "✨",
+     "name": "Kahraman Kostümleri",
+     "text": "Kendi animasyonları ve kalıcı bonuslarıyla yepyeni kostümler."
+    },
+    {
+     "emo": "🏆",
+     "name": "Sıralama",
+     "text": "Diğer oyuncular arasında nereye kadar çıktığını gör."
+    }
+   ],
+   "signin": "Misafir olarak hemen oynamaya başlayabilirsin. Bir ad ve şifreyle kayıt olursan ilerlemen bulutta saklanır ve her cihazda oynayabilirsin. Daha hızlı giriş için Google ya da Apple hesabını da bağlayabilirsin: oyuna yalnızca bir hesap kimliği, izin verirsen bir de o hesabın e-posta adresi gelir. Oyun, Google ya da Apple şifreni asla görmez. Ayrıntılar gizlilik politikasında.",
+   "band": "Takımını kur. Güçlenmeyi hiç bırakma."
+  },
+  "IdleAdventureChampions": {
+   "short": "Kahramanları topla, desteni kur ve diyar diyar savaş.",
+   "seo_title": "Idle Adventure: Champions · Kahraman kart oyunu",
+   "description": "Idle Adventure kahramanları bu kez kart olarak elinde. Desteni kur, kahramanlarının kademesini yükselt, diyarlara hükmet. iOS ve Android'de şimdi yayında.",
+   "lede": "Idle Adventure kahramanları geri döndü, bu kez elindeki kartlar onlar. Kart Evi'nde çek, seviye atlat, kopyalarla kademelerini yükselt ve her hedefi kendin seç. Ya da Oto Oyun'u aç, gerisini desten halletsin.",
+   "perks": [
+    "Reklam yok",
+    "Enerji yok",
+    "Oto Oyun",
+    "Telefon, tablet, katlanabilir"
+   ],
+   "media_sub": "Önce 30 saniyelik bir video, sonra ekranlar. Büyütmek için bir ekrana dokun.",
+   "videos": [
+    "Oynanış"
+   ],
+   "shots": [
+    "Kahramanları topla, dünyaları fethet",
+    "Düşman destelerini alt et",
+    "Destansı kart savaşları",
+    "Hayalindeki desteyi kur",
+    "Efsanevi kahramanlara seviye atlat",
+    "Vahşi Diyarlar'a meydan oku",
+    "Yeni şampiyonlar çek",
+    "Kulelere tırman",
+    "Arkadaşlarınla bir loncaya katıl",
+    "Sıralamada yüksel"
+   ],
+   "tablet_sub": "iPad ve Android tabletlerde savaş ve harita ekranı boydan boya kaplar, desten de hemen yanında durur. Giriş yap, kaydını yeni cihazına taşı.",
+   "features": [
+    {
+     "emo": "🃏",
+     "title": "Senin desten, senin kuralların",
+     "text": "Ironsun, Goldenvale ya da Tidecrest: tek fraksiyona yüklenip dev bonuslar al ya da hepsini karıştır, her rakibe bir cevabın olsun. Desteni tanklar, şifacılar, büyücüler ya da suikastçılar üzerine kur. Her kahramanın kendi yetenekleri ve savaşın gidişatını değiştiren bir Ulti'si var."
+    },
+    {
+     "emo": "⚔️",
+     "title": "Hep daha güçlü",
+     "text": "Kartlarına seviye atlat, atılımla sınırları aş, kopyalarla kademelerini yükselt, yıldız kazan ve zorlu savaşlar için şampiyonlarına ekipman kuşandır."
+    },
+    {
+     "emo": "🌙",
+     "title": "Sen yokken de sürer",
+     "text": "Oyunu kapatsan da şampiyonların savaşmaya devam eder. Döndüğünde Birikim Sandığı dolu olur, Hızlı Ganimet ile anında ödül alırsın, Oto Kampanya da aşamaları senin yerine geçer."
+    }
+   ],
+   "modes_title": "Fethedilecek çok şey var",
+   "modes_sub": "Oynamanın pek çok yolu var, desten hepsinde yanında.",
+   "modes": [
+    {
+     "emo": "🗺️",
+     "name": "Kampanya",
+     "text": "Aşamalar ve Boss'larla dolu, birbiri ardına dünyalar."
+    },
+    {
+     "emo": "🧭",
+     "name": "Kayıp Diyarlar",
+     "text": "Sırlarla dolu, elle hazırlanmış haritalar. Fethettiğin her diyar kalıcı Lütuflar verir."
+    },
+    {
+     "emo": "🌀",
+     "name": "Kovuk Yarık",
+     "text": "Her girişinde daha derine in. Hiçbir sefer diğerine benzemez."
+    },
+    {
+     "emo": "🌲",
+     "name": "Vahşi Diyarlar",
+     "text": "Keşfe çık, sisi dağıt, Savaş Lordu'nu devir."
+    },
+    {
+     "emo": "🔭",
+     "name": "Gözlemevi",
+     "text": "Kuleleri kat kat tırman."
+    },
+    {
+     "emo": "🏆",
+     "name": "Sınama Alanı",
+     "text": "Gerçek oyuncuları yen, sıralamada yüksel."
+    },
+    {
+     "emo": "🐉",
+     "name": "Loncalar",
+     "text": "Bir araya gelin, Lonca Avı'ndaki dev Boss'ları birlikte devirin."
+    },
+    {
+     "emo": "🗓️",
+     "name": "Aylık Etkinlikler",
+     "text": "Her ay yeni bir şey, kendi ödülleriyle."
+    },
+    {
+     "emo": "📜",
+     "name": "Günlük görevler",
+     "text": "Görevler, günlük girişler ve sıralamalar derken ödüllerin ardı arkası kesilmez."
+    }
+   ],
+   "signin": "Misafir olarak hemen oynamaya başlayabilirsin. Google, Apple ya da kullanıcı adı ve şifreyle giriş yapmak isteğe bağlı: kaydın o hesaba bağlanır, yeni bir cihazda geri yükleyebilirsin. Google ya da Apple'dan oyuna yalnızca bir hesap kimliği, izin verirsen bir de o hesaptaki e-posta adresi ve ad gelir. Oyun, Google ya da Apple şifreni asla görmez. Ayrıntılar gizlilik politikasında.",
+   "band": "Desteni kur. Diyarlara hükmet."
+  },
+  "GemfallChampions": {
+   "short": "Taşları eşleştir, kahramanlarını güçlendir, yeteneklerini patlat; bölümlerde, kulede ve arenada savaş.",
+   "coming": "Ocak 2027'de geliyor",
+   "seo_title": "Gemfall Champions · 3'lü eşleştirme ve kahraman savaşları",
+   "description": "Taşları eşleştir, kahramanlarının yeteneklerini patlat. Takımını kur; Kampanya, Kule ve Arena'da savaş. Ocak 2027'de iOS ve Android'de.",
+   "lede": "Tahtadaki her eşleştirme kahramanlarına güç verir. Yeteneği doldur ve patlat, özel taşlarla büyük kombolar yap, savaşın gidişatını değiştirecek Ulti için güç biriktir. Kahramanları topla, üç kişilik takımını kur ve bölüm bölüm ilerle.",
+   "perks": [
+    "Reklam yok",
+    "Enerji yok",
+    "Telefon, tablet, katlanabilir"
+   ],
+   "media_sub": "Önce 28 saniyelik bir video, sonra ekranlar. Büyütmek için bir ekrana dokun.",
+   "videos": [
+    "Oynanış"
+   ],
+   "shots": [
+    "Reklam yok, enerji yok: eşleştir ve savaş",
+    "Kahraman yeteneklerini patlat",
+    "42 kahramanı topla",
+    "Efsaneleri çağır, her gün bir ücretsiz çağırma",
+    "400 aşamalık macera",
+    "PvP Arena: sıralamada yüksel",
+    "Sonsuz Kule: çıkabildiğin kadar çık",
+    "Seviye atlat, yıldızını yükselt",
+    "Yetenekler ve özel taşlarla büyük kombolar",
+    "Günlük görevler ve ödüller"
+   ],
+   "tablet_sub": "iPad ve Android tabletlerde tahta ile takımın yan yana, ferah ferah durur. Katlanabilir telefonlar da açıkken aynı düzeni kullanır.",
+   "features": [
+    {
+     "emo": "💎",
+     "title": "Eşleştir ve savaş",
+     "text": "Taşların yerini değiştir, kombo üstüne kombo yap, kahramanların vursun. Dört taşı dizersen Rün, L ya da T şekli yaparsan Bomba, beş taşı dizersen bir rengi tamamen temizleyen Prizma oluşur."
+    },
+    {
+     "emo": "🛡️",
+     "title": "Takımını kur",
+     "text": "42 kahramanı topla: tanklar, savaşçılar, büyücüler, suikastçılar, menzilliler ve destekler. Seviye atlat, yıldız kazandır ve önünde kimsenin duramayacağı takımı bul."
+    },
+    {
+     "emo": "⚡",
+     "title": "Ulti'yi patlat",
+     "text": "Kahramanlarının rengindeki her taş Öfkelerini doldurur. Yetenekleri doğru anda kullan, kalan Öfkeyi her şeyi değiştirecek Ulti için biriktir."
+    }
+   ],
+   "modes_title": "Savaşacak çok yer var",
+   "modes_sub": "Takımın hepsinde yanında.",
+   "modes": [
+    {
+     "emo": "🗺️",
+     "name": "Kampanya",
+     "text": "40 bölüm, 400 aşama ve her bölümün sonunda bir Boss."
+    },
+    {
+     "emo": "🏰",
+     "name": "Kule",
+     "text": "Her biri öncekinden zorlu, sonsuz sayıda kat. Çıktığın kat hiç sıfırlanmaz."
+    },
+    {
+     "emo": "⚔️",
+     "name": "Arena",
+     "text": "Savunma takımını kur, kademeleri tırman, haftalık ödüller kazan."
+    },
+    {
+     "emo": "🌀",
+     "name": "Çağırma",
+     "text": "Her gün bir ücretsiz çağırma, her hafta öne çıkan iki yeni kahraman."
+    },
+    {
+     "emo": "🎯",
+     "name": "Günlük Sınav",
+     "text": "Her gün yepyeni bir meydan okuma."
+    },
+    {
+     "emo": "🚩",
+     "name": "Etkinlikler",
+     "text": "Kendi ödülleriyle Destanlar, Turnuvalar ve Sezonlar."
+    }
+   ],
+   "signin": "Misafir olarak hemen oynamaya başlayabilirsin. Apple, Google ya da kullanıcı adı ve şifreyle giriş yapmak isteğe bağlı: kaydın hesabında durur, yeni bir cihazda geri alabilirsin. Apple ya da Google'dan oyuna yalnızca bir hesap kimliği, izin verirsen bir de o hesabın e-posta adresi gelir. Oyun, Apple ya da Google şifreni asla görmez. Ayrıntılar gizlilik politikasında.",
+   "band": "Taşları eşleştir. Şampiyonlara liderlik et."
+  }
+ }
+}

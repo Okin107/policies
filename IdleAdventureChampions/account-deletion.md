@@ -1,5 +1,5 @@
-# Idle Adventure: Champions of Realms — Account & Data Deletion
-
+---
+---
 ## Delete your account in the game
 
 Open **Settings → Account → Delete account** and confirm. Your account and all of its data are deleted from our servers straight away, and the game starts over on your device with a new, empty profile.

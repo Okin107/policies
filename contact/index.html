@@ -1,15 +1,4 @@
 ---
-layout: base
-title: Contact us
-description: Get in touch with PHMN Games about Idle Adventure, Idle Adventure Champions or Gemfall Champions.
+layout: contact
+i18n: true
 ---
-<div class="wrap legal-page">
-  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>›</span><b>Contact us</b></nav>
-  <h1 class="lil">Contact us</h1>
-  <p class="sub">Questions, bugs, purchases or account help: I read every message.</p>
-  <div class="legal-grid">
-    <section class="card"><h2>Email</h2><p>Write to <a href="mailto:{{ site.email }}">{{ site.email }}</a>. Add your player name and the game, so I can find your account fast.</p></section>
-    <section class="card"><h2>Discord</h2><p>Chat with other players, report bugs and get news first on the <a href="{{ site.discord }}">PHMN Games Discord</a>.</p></section>
-    <section class="card"><h2>Help pages</h2>{% for g in site.data.games %}<p><b>{{ g.name }}</b><br>{% for d in g.docs %}<a href="{{ g.url }}{{ d.file }}">{{ d.title }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>{% endfor %}</section>
-  </div>
-</div>

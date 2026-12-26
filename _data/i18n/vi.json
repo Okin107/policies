@@ -1,0 +1,386 @@
+{
+ "ui": {
+  "skip": "Đến nội dung chính",
+  "home": "Trang chủ",
+  "home_aria": "Trang chủ PHMN Games",
+  "games": "Trò chơi",
+  "community": "Cộng đồng",
+  "support": "Hỗ trợ",
+  "game_support": "{game}: hỗ trợ",
+  "contact_us": "Liên hệ",
+  "company": "Giới thiệu",
+  "contact": "Liên hệ",
+  "legal_notice": "Impressum",
+  "open_menu": "Mở menu",
+  "close_menu": "Đóng menu",
+  "language": "Ngôn ngữ",
+  "breadcrumb": "Vị trí hiện tại",
+  "overview": "Tổng quan",
+  "tagline": "Game treo máy công bằng, do một người tự tay làm.",
+  "trademarks": "Logo thương hiệu lấy từ Simple Icons (CC0). TikTok, Instagram, YouTube và Discord là thương hiệu của các chủ sở hữu tương ứng.",
+  "new": "MỚI",
+  "live_now": "Đã ra mắt",
+  "live_now_long": "Đã ra mắt trên iOS và Android",
+  "out_now": "Đã phát hành",
+  "out_now_long": "Đã phát hành trên iOS và Android",
+  "platforms": "iOS và Android",
+  "apple_small": "Tải về trên",
+  "apple_big": "App Store",
+  "google_small": "Tải trên",
+  "google_big": "Google Play",
+  "join_beta": "Tham gia Open Beta",
+  "explore": "Khám phá game",
+  "see_action": "Xem game thực tế",
+  "trailer": "Trailer {game}",
+  "sound_on": "Bật tiếng",
+  "sound_off": "Tắt tiếng",
+  "pick_video": "Chọn video",
+  "tablets_title": "Chơi đã cả trên máy tính bảng",
+  "on_tablet": "{screen}, trên máy tính bảng",
+  "show_on_tablet": "Xem trên máy tính bảng: {screen}",
+  "prev": "Ảnh trước",
+  "next": "Ảnh sau",
+  "viewer": "Xem ảnh chụp màn hình",
+  "close": "Đóng",
+  "signing_in": "Đăng nhập",
+  "email_us": "Gửi email cho mình",
+  "join_discord": "Vào Discord",
+  "in_english": "tiếng Anh",
+  "doc_description": "{doc} của {game}, một trò chơi của PHMN Games.",
+  "suggest": "Trang này cũng có bản tiếng Việt.",
+  "not_found_title": "Không tìm thấy trang",
+  "not_found_text": "Trang này không tồn tại hoặc đã được chuyển đi.",
+  "back_home": "Về trang chủ"
+ },
+ "docs": {
+  "open-beta": "Open Beta",
+  "privacy-policy": "Chính sách bảo mật",
+  "account-deletion": "Xóa tài khoản và dữ liệu",
+  "refund-policy": "Chính sách hoàn tiền",
+  "attributions": "Nguồn tài nguyên"
+ },
+ "home": {
+  "seo_title": "PHMN Games · Game treo máy công bằng cho iOS và Android",
+  "description": "Game công bằng cho iOS và Android, một người tự làm. Đã có Idle Adventure và Idle Adventure Champions, Gemfall Champions ra mắt tháng 1/2027.",
+  "eyebrow": "Studio game độc lập",
+  "title": "Game công bằng, một người làm.",
+  "lede": "Không ép xem quảng cáo. Không thanh thể lực. Chỉ có những game đáng để bạn bỏ thời gian.",
+  "ticks": [
+   "Không ép xem quảng cáo",
+   "Lưu đám mây",
+   "iOS và Android"
+  ],
+  "fair_title": "Công bằng từ đầu",
+  "fair_sub": "Đây là những game mà chính mình luôn muốn chơi.",
+  "values": [
+   {
+    "emo": "🚫",
+    "title": "Không ép xem quảng cáo",
+    "text": "Đang chơi thì không có gì chen ngang."
+   },
+   {
+    "emo": "⚡",
+    "title": "Không giới hạn thể lực",
+    "text": "Thích chơi lúc nào, chơi bao lâu cũng được."
+   },
+   {
+    "emo": "🎮",
+    "title": "Chơi theo nhịp của bạn",
+    "text": "Cày hết mình hay chỉ ghé vào một phút, kiểu nào cũng đáng."
+   },
+   {
+    "emo": "☁️",
+    "title": "Lưu đám mây",
+    "text": "Đổi thiết bị vẫn chơi tiếp được ngay."
+   }
+  ],
+  "follow_title": "Theo dõi mình nhé",
+  "follow_sub": "Ngày nào cũng có clip mới. Tin cập nhật lên Discord trước tiên."
+ },
+ "contact": {
+  "description": "Liên hệ PHMN Games về Idle Adventure, Idle Adventure Champions hoặc Gemfall Champions.",
+  "sub": "Có thắc mắc, gặp lỗi, cần giúp về giao dịch hay tài khoản, cứ nhắn: tin nào mình cũng đọc.",
+  "email": "Email",
+  "email_text": "Viết cho mình qua {email}. Nhớ ghi tên người chơi và tên game để mình tìm ra tài khoản nhanh hơn.",
+  "discord_text": "Trò chuyện với người chơi khác, báo lỗi và biết tin sớm nhất trên {discord}.",
+  "help": "Trang trợ giúp"
+ },
+ "games": {
+  "IdleAdventure": {
+   "short": "Lập đội, khám phá cổ vật, Tái Sinh để nhận sức mạnh vĩnh viễn và chinh phục những thế giới vô tận.",
+   "seo_title": "Idle Adventure: Game nhập vai treo máy miễn phí cho iOS, Android",
+   "description": "Game nhập vai treo máy miễn phí, không ép xem quảng cáo, không giới hạn thể lực. Lập đội, vượt tám thế giới, Tái Sinh, tắt game vẫn mạnh lên. iOS và Android.",
+   "lede": "Dẫn dắt anh hùng cùng cả đội đồng hành vượt màn, hạ Trùm qua tám thế giới, rồi tiến vào Hư Không vô tận. Nâng cấp, thuê thêm người, thăng hoa và Tái Sinh để nhận sức mạnh vĩnh viễn. Tắt game đi, đội vẫn tiến bước.",
+   "perks": [
+    "Không quảng cáo",
+    "Không giới hạn thể lực",
+    "Không phải chờ",
+    "Điện thoại, máy tính bảng, máy gập"
+   ],
+   "media_sub": "Ba clip ngắn, rồi đến ảnh trong game. Chạm vào ảnh để xem lớn.",
+   "videos": [
+    "Lối chơi",
+    "Mạnh dần lên",
+    "Chơi theo ý bạn"
+   ],
+   "shots": [
+    "Game nhập vai treo máy công bằng",
+    "Leo bảng xếp hạng",
+    "Ngủ vẫn mạnh lên",
+    "Thuê anh hùng chiến đấu cho bạn",
+    "Mở Tinh thông Anh hùng",
+    "Khám phá Đền Rune",
+    "Rèn trang bị sử thi",
+    "Chinh phục mọi thế giới"
+   ],
+   "tablet_sub": "Màn hình nào cũng có bố cục ngang riêng cho iPad và máy tính bảng Android: một bên là trận đấu, một bên là đội và nâng cấp. Đăng ký tài khoản là bản lưu theo bạn sang mọi thiết bị.",
+   "features": [
+    {
+     "emo": "🧙",
+     "title": "Anh hùng của bạn, đội của bạn",
+     "text": "Thuê đồng hành ở Quán rượu, mỗi người có lớp nhân vật, bộ chiêu và kỹ năng thức tỉnh riêng. Chọn ba người sát cánh cùng anh hùng và tìm Hiệp lực giữa chiến binh, du hiệp và pháp sư."
+    },
+    {
+     "emo": "💎",
+     "title": "Càng chơi càng mạnh",
+     "text": "Tái Sinh để nhận Lục Bảo và sức mạnh vĩnh viễn, khám phá 29 cổ vật, rèn trọn bộ trang bị và mở Tinh thông ở các nhánh Chiến binh, Treo máy, Tham lam và Sát thủ. Lượt sau luôn khởi đầu mạnh hơn lượt trước."
+    },
+    {
+     "emo": "🌙",
+     "title": "Bạn nghỉ, đội vẫn cày",
+     "text": "Tắt game rồi đội vẫn chiến đấu. Khi bạn quay lại, từng màn, từng trận, từng phần thưởng đều được tính đủ. Không quảng cáo, không giới hạn thể lực, không bắt chờ, mãi mãi là vậy."
+    }
+   ],
+   "modes_title": "Còn nhiều nơi chờ bạn chinh phục",
+   "modes_sub": "Vượt hết tám thế giới, phía sau vẫn còn những thế giới vô tận.",
+   "modes": [
+    {
+     "emo": "🗺️",
+     "name": "Tám thế giới",
+     "text": "Từ Đảo Bay đến Đầm Lầy Độc, nơi nào cũng có Trùm riêng và thứ mới để mở."
+    },
+    {
+     "emo": "🌀",
+     "name": "Hư Không",
+     "text": "Không có điểm dừng: hết thế giới này đến thế giới khác, càng đi càng khó."
+    },
+    {
+     "emo": "🏛️",
+     "name": "Đền",
+     "text": "Dùng Rune nâng cấp Tế đàn, nhận sức mạnh không bao giờ bị đặt lại."
+    },
+    {
+     "emo": "🗓️",
+     "name": "Mùa",
+     "text": "Cuộc đua 14 ngày trên một hồ sơ riêng, có luật đặc biệt làm thay đổi cách chơi."
+    },
+    {
+     "emo": "🎖️",
+     "name": "Thử thách",
+     "text": "Mỗi tuần, thử xem cách xếp đội của bạn mạnh đến đâu. Giành huy chương để có thưởng mang về trò chơi chính."
+    },
+    {
+     "emo": "🛡️",
+     "name": "Bang hội và Hầm Ngục",
+     "text": "Cùng bang làm Hoạt động mỗi ngày, mở rương và leo từng tầng Hầm Ngục."
+    },
+    {
+     "emo": "🐾",
+     "name": "Thú cưng",
+     "text": "Bạn đi vắng, chúng chơi tiếp thay bạn."
+    },
+    {
+     "emo": "✨",
+     "name": "Trang phục Anh hùng",
+     "text": "Ngoại hình mới, hoạt ảnh riêng và thưởng vĩnh viễn."
+    },
+    {
+     "emo": "🏆",
+     "name": "Bảng xếp hạng",
+     "text": "Xem bạn đã leo được đến đâu so với mọi người."
+    }
+   ],
+   "signin": "Cứ vào chơi ngay bằng tài khoản khách. Đăng ký tên đăng nhập và mật khẩu thì bản lưu nằm trên đám mây, chơi tiếp được trên mọi thiết bị. Bạn cũng có thể liên kết tài khoản Google hoặc Apple để đăng nhập nhanh hơn: game chỉ nhận từ Google hoặc Apple một mã định danh tài khoản, cùng địa chỉ email của tài khoản đó nếu bạn cho phép. Game không bao giờ thấy mật khẩu Google hay Apple của bạn. Chi tiết có trong chính sách bảo mật.",
+   "band": "Lập đội. Mạnh lên mãi."
+  },
+  "IdleAdventureChampions": {
+   "short": "Chiêu mộ anh hùng, xây bộ bài và chinh chiến khắp các cõi.",
+   "seo_title": "Idle Adventure: Champions · Game thẻ bài anh hùng iOS, Android",
+   "description": "Anh hùng Idle Adventure trở lại, lần này là những tấm thẻ trên tay bạn. Xây bộ bài, thăng hoa anh hùng, làm chủ các cõi. Đã ra mắt trên iOS và Android.",
+   "lede": "Các anh hùng của Idle Adventure trở lại, lần này là những tấm thẻ trên tay bạn. Rút thẻ ở Quán Bài, nâng cấp, gom bản sao để thăng hoa và tự tay chọn từng mục tiêu. Hoặc bật Tự động rồi để bộ bài lo hết.",
+   "perks": [
+    "Không quảng cáo",
+    "Không giới hạn thể lực",
+    "Tự động",
+    "Điện thoại, máy tính bảng, máy gập"
+   ],
+   "media_sub": "Một clip 30 giây, rồi đến ảnh trong game. Chạm vào ảnh để xem lớn.",
+   "videos": [
+    "Lối chơi"
+   ],
+   "shots": [
+    "Sưu tầm anh hùng, chinh phục thế giới",
+    "Cao tay hơn bộ bài địch",
+    "Đấu thẻ bài mãn nhãn",
+    "Xây bộ bài trong mơ",
+    "Nâng cấp anh hùng huyền thoại",
+    "Xông vào Vùng Hoang Dã",
+    "Rút anh hùng mới",
+    "Leo các tòa tháp",
+    "Vào bang cùng bạn bè",
+    "Leo bảng xếp hạng"
+   ],
+   "tablet_sub": "Trên iPad và máy tính bảng Android, trận đấu và bản đồ trải hết chiều ngang, bộ bài nằm ngay bên cạnh. Đăng nhập để mang bản lưu sang thiết bị mới.",
+   "features": [
+    {
+     "emo": "🃏",
+     "title": "Bộ bài của bạn, luật của bạn",
+     "text": "Dồn hết vào Ironsun, Goldenvale hoặc Tidecrest để nhận thưởng phe cực lớn, hoặc trộn lẫn để khắc chế mọi đối thủ. Lấy đỡ đòn, hồi máu, pháp sư hay sát thủ làm nòng cốt đều được. Anh hùng nào cũng có kỹ năng riêng và một Tuyệt kỹ xoay chuyển trận đấu."
+    },
+    {
+     "emo": "⚔️",
+     "title": "Càng đánh càng mạnh",
+     "text": "Nâng cấp thẻ, đột phá giới hạn, dùng bản sao để thăng hoa, kiếm sao và mặc trang bị cho anh hùng để đón những trận khó hơn."
+    },
+    {
+     "emo": "🌙",
+     "title": "Bạn nghỉ, bộ bài vẫn đánh",
+     "text": "Rương treo máy đầy dần trong lúc bạn đi vắng. Quay lại thì mở rương, nhận thêm thưởng tức thì bằng Chiến lợi phẩm nhanh và để Chiến dịch tự động vượt màn giúp bạn."
+    }
+   ],
+   "modes_title": "Còn nhiều nơi chờ bạn chinh phục",
+   "modes_sub": "Có rất nhiều cách chơi, đi đâu cũng mang theo bộ bài của bạn.",
+   "modes": [
+    {
+     "emo": "🗺️",
+     "name": "Chiến dịch",
+     "text": "Hết thế giới này đến thế giới khác, đầy màn chơi và Trùm."
+    },
+    {
+     "emo": "🧭",
+     "name": "Vương Quốc Thất Lạc",
+     "text": "Bản đồ thiết kế tỉ mỉ, đầy bí mật. Chinh phục từng nơi để nhận Ân huệ vĩnh viễn."
+    },
+    {
+     "emo": "🌀",
+     "name": "Khe Nứt Hư Không",
+     "text": "Mỗi lượt xuống sâu hơn, không lượt nào giống lượt nào."
+    },
+    {
+     "emo": "🌲",
+     "name": "Vùng Hoang Dã",
+     "text": "Khám phá, xua tan sương mù và lật đổ Lãnh chúa."
+    },
+    {
+     "emo": "🔭",
+     "name": "Đài Quan Sát",
+     "text": "Leo tháp, từng tầng một."
+    },
+    {
+     "emo": "🏆",
+     "name": "Thao Trường",
+     "text": "Thắng người chơi thật và leo hạng."
+    },
+    {
+     "emo": "🐉",
+     "name": "Bang hội",
+     "text": "Cùng cả bang hạ những con Trùm Săn khổng lồ."
+    },
+    {
+     "emo": "🗓️",
+     "name": "Sự kiện hằng tháng",
+     "text": "Tháng nào cũng có thứ mới, kèm phần thưởng riêng."
+    },
+    {
+     "emo": "📜",
+     "name": "Nhiệm vụ ngày",
+     "text": "Nhiệm vụ, thưởng đăng nhập và bảng xếp hạng: quà về đều đều."
+    }
+   ],
+   "signin": "Cứ vào chơi ngay bằng tài khoản khách. Nếu muốn, bạn có thể đăng nhập bằng Google, Apple hoặc tên người dùng và mật khẩu: bản lưu sẽ được liên kết với tài khoản đó để khôi phục trên thiết bị mới. Từ Google hoặc Apple, game chỉ nhận một mã định danh tài khoản, cùng địa chỉ email và tên của tài khoản đó nếu bạn cho phép. Game không bao giờ thấy mật khẩu Google hay Apple của bạn. Chi tiết có trong chính sách bảo mật.",
+   "band": "Xây bộ bài. Làm chủ các cõi."
+  },
+  "GemfallChampions": {
+   "short": "Ghép ngọc để tiếp sức cho anh hùng, tung kỹ năng và chiến đấu qua các chương, tòa tháp và đấu trường.",
+   "coming": "Ra mắt tháng 1/2027",
+   "seo_title": "Gemfall Champions · Game ghép ngọc match-3 đấu anh hùng",
+   "description": "Ghép ngọc tiếp sức cho anh hùng, tung kỹ năng. Sưu tầm anh hùng, lập đội, chinh phục Chiến Dịch, Tháp và Đấu Trường. Ra mắt tháng 1/2027 trên iOS và Android.",
+   "lede": "Mỗi lần ghép ngọc trên bàn chơi là một lần nạp Nộ cho anh hùng. Đầy thì tung kỹ năng, nối ngọc đặc biệt thành liên hoàn lớn, hoặc để dành cho Tuyệt kỹ xoay chuyển trận đấu. Sưu tầm anh hùng, lập đội ba người và chiến đấu qua hết chương này đến chương khác.",
+   "perks": [
+    "Không quảng cáo",
+    "Không giới hạn thể lực",
+    "Điện thoại, máy tính bảng, máy gập"
+   ],
+   "media_sub": "Một clip 28 giây, rồi đến ảnh trong game. Chạm vào ảnh để xem lớn.",
+   "videos": [
+    "Lối chơi"
+   ],
+   "shots": [
+    "Không quảng cáo, không giới hạn thể lực: chỉ ghép ngọc và chiến đấu",
+    "Tung kỹ năng anh hùng",
+    "Sưu tầm 42 anh hùng",
+    "Triệu hồi huyền thoại, mỗi ngày một lượt miễn phí",
+    "400 màn phiêu lưu",
+    "Đấu Trường PvP: leo hạng",
+    "Tháp vô tận: leo cao hết mức có thể",
+    "Nâng cấp, nâng sao",
+    "Kỹ năng và ngọc đặc biệt tạo liên hoàn lớn",
+    "Nhiệm vụ ngày và phần thưởng"
+   ],
+   "tablet_sub": "Trên iPad và máy tính bảng Android, bàn chơi và đội nằm cạnh nhau, rộng rãi và dễ nhìn. Máy gập khi mở ra cũng có bố cục y như vậy.",
+   "features": [
+    {
+     "emo": "💎",
+     "title": "Ghép ngọc để đánh",
+     "text": "Đổi chỗ ngọc, nối liên hoàn và xem anh hùng ra đòn. Bốn viên thẳng hàng tạo Rune, hình L hoặc T tạo Bom, năm viên thẳng hàng tạo Lăng Kính phá sạch cả một màu."
+    },
+    {
+     "emo": "🛡️",
+     "title": "Lập đội của bạn",
+     "text": "Sưu tầm 42 anh hùng: đỡ đòn, chiến binh, pháp sư, sát thủ, tầm xa và hỗ trợ. Nâng cấp, nâng sao và tìm ra đội hình vượt được mọi cửa khó."
+    },
+    {
+     "emo": "⚡",
+     "title": "Tung Tuyệt kỹ",
+     "text": "Mỗi viên ngọc cùng màu với anh hùng đều nạp thêm Nộ. Tung kỹ năng đúng lúc, hoặc dồn Nộ cho một Tuyệt kỹ lật ngược thế cờ."
+    }
+   ],
+   "modes_title": "Còn nhiều trận chờ bạn đánh",
+   "modes_sub": "Đội của bạn góp mặt ở mọi chế độ.",
+   "modes": [
+    {
+     "emo": "🗺️",
+     "name": "Chiến Dịch",
+     "text": "40 chương, 400 màn, cuối mỗi chương là một con Trùm."
+    },
+    {
+     "emo": "🏰",
+     "name": "Tháp",
+     "text": "Tháp cao vô tận, tầng sau khó hơn tầng trước. Leo đến đâu giữ đến đó, không bao giờ bị đặt lại."
+    },
+    {
+     "emo": "⚔️",
+     "name": "Đấu Trường",
+     "text": "Xếp đội phòng thủ, leo bậc và nhận thưởng hằng tuần."
+    },
+    {
+     "emo": "🌀",
+     "name": "Triệu hồi",
+     "text": "Mỗi ngày một lượt miễn phí, mỗi tuần một cặp anh hùng nổi bật mới."
+    },
+    {
+     "emo": "🎯",
+     "name": "Thí Luyện Ngày",
+     "text": "Mỗi ngày một thử thách mới."
+    },
+    {
+     "emo": "🚩",
+     "name": "Sự kiện",
+     "text": "Sử Thi, Giải Đấu và Mùa giải, mỗi thứ có phần thưởng riêng."
+    }
+   ],
+   "signin": "Cứ vào chơi ngay bằng tài khoản khách. Nếu muốn, bạn có thể đăng nhập bằng Apple, Google hoặc tên đăng nhập và mật khẩu: bản lưu sẽ nằm trong tài khoản để bạn lấy lại trên thiết bị mới. Từ Apple hoặc Google, game chỉ nhận một mã định danh tài khoản, cùng địa chỉ email của tài khoản đó nếu bạn cho phép. Game không bao giờ thấy mật khẩu Apple hay Google của bạn. Chi tiết có trong chính sách bảo mật.",
+   "band": "Ghép ngọc. Dẫn dắt anh hùng."
+  }
+ }
+}

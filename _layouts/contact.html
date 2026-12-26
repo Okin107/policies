@@ -1,0 +1,14 @@
+---
+layout: base
+---
+{% include i18n.html %}
+<div class="wrap legal-page">
+  <nav class="crumbs" aria-label="{{ t.ui.breadcrumb }}"><a href="{{ pre }}/">{{ t.ui.home }}</a><span>›</span><b>{{ t.ui.contact_us }}</b></nav>
+  <h1 class="lil">{{ t.ui.contact_us }}</h1>
+  <p class="sub">{{ t.contact.sub }}</p>
+  <div class="legal-grid">
+    <section class="card">{% capture ml %}<a href="mailto:{{ site.email }}">{{ site.email }}</a>{% endcapture %}<h2>{{ t.contact.email }}</h2><p>{% assign tx = t.contact.email_text | replace: "{email}", ml %}{{ tx }}</p></section>
+    <section class="card"><h2>Discord</h2>{% capture dl %}<a href="{{ site.discord }}">PHMN Games Discord</a>{% endcapture %}<p>{% assign tx = t.contact.discord_text | replace: "{discord}", dl %}{{ tx }}</p></section>
+    <section class="card"><h2>{{ t.contact.help }}</h2>{% for g in site.data.games %}<p><b>{{ g.name }}</b><br>{% for d in g.docs %}{% include dlink.html game=g doc=d %}{% unless forloop.last %} · {% endunless %}{% endfor %}</p>{% endfor %}</section>
+  </div>
+</div>
