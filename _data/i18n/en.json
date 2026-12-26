@@ -115,7 +115,6 @@
    "perks": [
     "No ads",
     "No energy",
-    "No timers",
     "Phone, tablet and foldable"
    ],
    "media_sub": "Three short looks at the game, then the screens. Tap a screen to see it big.",
@@ -149,7 +148,7 @@
     {
      "emo": "🌙",
      "title": "Progress while you're away",
-     "text": "Your team keeps fighting while the game is closed. Come back to every stage, fight and reward counted. No ads, no energy and no timers, ever."
+     "text": "Your team keeps fighting while the game is closed. Come back to every stage, fight and reward counted. No ads and no energy, ever."
     }
    ],
    "modes_title": "So much to conquer",

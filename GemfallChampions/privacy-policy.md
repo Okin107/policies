@@ -1,6 +1,6 @@
 ---
 ---
-This privacy policy applies to the Gemfall Champions app (hereby referred to as "Application") for mobile devices that was created by Niko Goga (hereby referred to as "Service Provider") as a Freemium service. This service is intended for use "AS IS".
+This privacy policy applies to the Gemfall Champions app (hereby referred to as "Application") for mobile devices that was created by Niko Goga, PHMN Software (hereby referred to as "Service Provider"; full address in the [Impressum](/impressum/)) as a Freemium service. This service is intended for use "AS IS".
 
 **Information Collection and Use**
 
@@ -16,7 +16,9 @@ Every game action is checked on the game's servers, so your game lives on the se
 *   **Gift codes:** Which codes you redeemed and when.
 *   **Open beta sign-up:** If you join the open beta on Android (see the [open beta page](/GemfallChampions/open-beta)), you join a Google Group, and I can see the Google account email you join with. It is used only to give you access to the test on Google Play. On iPhone and iPad you join through a TestFlight public link, and I don't get your email. You can leave the group, or ask me to remove you, at any time.
 
-Your player name and progress are not shown to other players. The Application has no ads, no analytics or tracking tools and no push notifications. It does not collect your precise location, phone number, contacts, photos, advertising ID or any other personal content from your device.
+**What other players see:** your player name, portrait, player level, furthest chapter, number of heroes, Arena rating and wins, Tower floor, and your team with its power. They appear in PvP fights, rankings and on your player card. Your player ID, email and device are never shown.
+
+The Application has no ads, no analytics or tracking tools and no push notifications. It does not collect your precise location, phone number, contacts, photos, advertising ID or any other personal content from your device.
 
 **IP Addresses and Server Logs**
 
@@ -57,7 +59,7 @@ You can delete your account and its data at any time from inside the Application
 The Service Provider keeps your data for these periods:
 
 *   **Player profile, save, sign-in links and device records:** for as long as your account exists.
-*   **Game action history:** 60 days. **Battle records:** your last 50 battles.
+*   **Game action history:** 60 days. **Battle records:** your last 50 battles. **PvP fights against other players:** 30 days.
 *   **Crash reports and slow request logs:** 30 days. **Warning and error logs:** 90 days.
 *   **Purchase records:** for as long as accounting and tax law requires, also after you delete your account.
 *   **Fair play records, bans and gift code redemptions:** kept to prevent fraud and cheating, also after you delete your account.
@@ -88,13 +90,9 @@ The Service Provider is concerned about safeguarding the confidentiality of your
 
 **Changes**
 
-This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
+This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. Please check this page from time to time.
 
-This privacy policy is effective as of 2026-12-21.
-
-**Your Consent**
-
-By using the Application, you are consenting to the processing of your information as set forth in this Privacy Policy now and as amended by us.
+This privacy policy is effective as of 2026-12-26.
 
 **Contact Us**
 

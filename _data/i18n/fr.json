@@ -115,7 +115,6 @@
    "perks": [
     "Pas de pub",
     "Pas d'énergie",
-    "Pas d'attente",
     "Téléphone, tablette et pliable"
    ],
    "media_sub": "Trois courtes vidéos du jeu, puis les captures. Touche une image pour l'agrandir.",
@@ -149,7 +148,7 @@
     {
      "emo": "🌙",
      "title": "Ça avance sans toi",
-     "text": "Ton équipe continue de se battre quand le jeu est fermé. À ton retour, tout est compté : étapes, combats et récompenses. Ni pub, ni énergie, ni attente. Jamais."
+     "text": "Ton équipe continue de se battre quand le jeu est fermé. À ton retour, tout est compté : étapes, combats et récompenses. Ni pub, ni énergie. Jamais."
     }
    ],
    "modes_title": "Il y a de quoi faire",

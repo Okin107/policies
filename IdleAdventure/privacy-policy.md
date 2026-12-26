@@ -1,6 +1,6 @@
 ---
 ---
-This privacy policy applies to the Idle Adventure app (hereby referred to as "Application") for mobile devices that was created by Niko Goga (hereby referred to as "Service Provider") as a Freemium service. This service is intended for use "AS IS".
+This privacy policy applies to the Idle Adventure app (hereby referred to as "Application") for mobile devices that was created by Niko Goga, PHMN Software (hereby referred to as "Service Provider"; full address in the [Impressum](/impressum/)) as a Freemium service. This service is intended for use "AS IS".
 
 **Information Collection and Use**
 
@@ -29,9 +29,13 @@ The Service Provider processes your information on these legal bases:
 
 You have the right to access the data held about you, to get a copy of it (data portability), to have it corrected, to have it deleted, to restrict its use and to object to processing based on legitimate interest. To use any of these rights, email support@phmn-solutions.com with your Account ID or username; the Service Provider answers within one month. You can delete your account yourself at any time in the game (see Opt-Out Rights below). You also have the right to lodge a complaint with a data protection supervisory authority, in particular in the country where you live or work.
 
+**IP Addresses**
+
+Connections reach the servers through Cloudflare. Your IP address is used only in memory to limit how many requests one address can send; it is not saved with your account.
+
 **In-App Purchases**
 
-The Application offers optional in-app purchases processed entirely through Apple's App Store or Google Play Store, depending on your platform. The Service Provider receives a record of each purchase from the store (see Purchase records above), but never your payment information, credit card details, or account credentials. All payment processing is handled by Apple or Google in accordance with their respective privacy policies.
+The Application offers optional in-app purchases processed entirely through Apple's App Store or Google Play Store, depending on your platform. The Service Provider receives a record of each purchase from the store (see Purchase records above), but never your payment information, credit card details, or account credentials. All payment processing is handled by Apple or Google in accordance with their respective privacy policies. If you ask Apple for a refund, Apple may ask the Service Provider about that purchase. The Service Provider then tells Apple whether the item was delivered, together with general facts about your account (about how long it has existed and whether it is flagged for cheating), so Apple can decide on the refund. Nothing else is shared.
 
 **Third Party Access**
 
@@ -39,13 +43,13 @@ The Application uses no advertising or analytics services and sells no data. You
 
 The Application utilises the following third-party services:
 
-*   [Apple App Store](https://www.apple.com/legal/privacy/) — for app distribution and in-app purchase processing (iOS)
-*   [Google Play Store](https://policies.google.com/privacy) — for app distribution and in-app purchase processing (Android)
-*   [MongoDB Atlas](https://www.mongodb.com/legal/privacy-policy) — for cloud data storage
-*   [Hetzner](https://www.hetzner.com/legal/privacy-policy) — for hosting the backend API (Germany)
-*   [Cloudflare](https://www.cloudflare.com/privacypolicy/) — for network protection in front of the backend API
-*   [Sign in with Apple](https://www.apple.com/legal/privacy/) — optional account sign-in
-*   [Google Sign-In](https://policies.google.com/privacy) — optional account sign-in
+*   [Apple App Store](https://www.apple.com/legal/privacy/): app distribution and in-app purchase processing (iOS)
+*   [Google Play Store](https://policies.google.com/privacy): app distribution and in-app purchase processing (Android)
+*   [MongoDB Atlas](https://www.mongodb.com/legal/privacy-policy): cloud data storage
+*   [Hetzner](https://www.hetzner.com/legal/privacy-policy): hosting the backend API (Germany)
+*   [Cloudflare](https://www.cloudflare.com/privacypolicy/): network protection in front of the backend API
+*   [Sign in with Apple](https://www.apple.com/legal/privacy/): optional account sign-in
+*   [Google Sign-In](https://policies.google.com/privacy): optional account sign-in
 
 The Service Provider may disclose User Provided and Automatically Collected Information:
 
@@ -61,7 +65,7 @@ You can delete your account in the game under Settings → Account → Delete ac
 
 **Data Retention Policy**
 
-The Service Provider will retain User Provided data for as long as you use the Application and for a reasonable time thereafter. When an account is deleted, its purchase records are kept for as long as tax and accounting law requires. A short deletion record (account ID, username, dates, highest stage, purchase totals and any cheating strikes or bans) is kept for 90 days for refunds and fraud prevention; after that only anonymous totals stay. To delete your data, use Delete account in the game or contact support@phmn-solutions.com, and the Service Provider will respond in a reasonable time.
+The Service Provider keeps your account and save for as long as your account exists. Crash reports are deleted after 30 days, recent action and move logs after 7 days, Guild Wars fight records after 12 weeks, and reports about players or guilds 180 days after they were handled. When an account is deleted, its purchase records are kept for as long as tax and accounting law requires. A short deletion record (account ID, username, dates, highest stage, purchase totals and any cheating strikes or bans) is kept for 90 days for refunds and fraud prevention; after that only anonymous totals stay. To delete your data, use Delete account in the game or contact support@phmn-solutions.com, and the Service Provider will respond in a reasonable time.
 
 **Children**
 
@@ -75,13 +79,9 @@ The Service Provider is concerned about safeguarding the confidentiality of your
 
 **Changes**
 
-This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
+This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. Please check this page from time to time.
 
-This privacy policy is effective as of 2026-12-05.
-
-**Your Consent**
-
-By using the Application, you are consenting to the processing of your information as set forth in this Privacy Policy now and as amended by us.
+This privacy policy is effective as of 2026-12-26.
 
 **Contact Us**
 

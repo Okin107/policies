@@ -115,7 +115,6 @@
    "perks": [
     "Sem anúncios",
     "Sem energia",
-    "Sem tempo de espera",
     "Celular, tablet e dobrável"
    ],
    "media_sub": "Três vídeos curtos do jogo e, depois, as telas. Toque numa tela para ampliar.",
@@ -149,7 +148,7 @@
     {
      "emo": "🌙",
      "title": "Progresso enquanto você está fora",
-     "text": "Sua equipe continua lutando com o jogo fechado. Quando você volta, as fases vencidas, as lutas e as recompensas já estão na conta. E nunca vai ter anúncio, energia nem tempo de espera."
+     "text": "Sua equipe continua lutando com o jogo fechado. Quando você volta, as fases vencidas, as lutas e as recompensas já estão na conta. E nunca vai ter anúncio nem energia."
     }
    ],
    "modes_title": "Muito chão pela frente",

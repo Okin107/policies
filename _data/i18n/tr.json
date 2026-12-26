@@ -115,7 +115,6 @@
    "perks": [
     "Reklam yok",
     "Enerji yok",
-    "Bekleme yok",
     "Telefon, tablet, katlanabilir"
    ],
    "media_sub": "Önce oyundan üç kısa video, sonra ekranlar. Büyütmek için bir ekrana dokun.",
@@ -149,7 +148,7 @@
     {
      "emo": "🌙",
      "title": "Sen yokken de ilerler",
-     "text": "Oyun kapalıyken takımın savaşmayı sürdürür. Döndüğünde geçtiğin aşamalar, kazandığın savaşlar ve ödüllerin seni bekler. Reklam, enerji, bekleme yok: ne şimdi ne sonra."
+     "text": "Oyun kapalıyken takımın savaşmayı sürdürür. Döndüğünde geçtiğin aşamalar, kazandığın savaşlar ve ödüllerin seni bekler. Reklam da enerji de yok: ne şimdi ne sonra."
     }
    ],
    "modes_title": "Fethedilecek çok şey var",

@@ -115,7 +115,6 @@
    "perks": [
     "Bez reklam",
     "Bez limitu energii",
-    "Bez czekania",
     "Telefon, tablet, składany ekran"
    ],
    "media_sub": "Trzy krótkie filmy z gry, a pod nimi ekrany. Stuknij ekran, by go powiększyć.",
@@ -149,7 +148,7 @@
     {
      "emo": "🌙",
      "title": "Postęp, gdy nie grasz",
-     "text": "Drużyna walczy dalej, nawet gdy gra jest zamknięta. Gdy wracasz, przebyte etapy, walki i nagrody są już doliczone. I nigdy żadnych reklam, limitów energii ani czekania."
+     "text": "Drużyna walczy dalej, nawet gdy gra jest zamknięta. Gdy wracasz, przebyte etapy, walki i nagrody są już doliczone. I nigdy żadnych reklam ani limitów energii."
     }
    ],
    "modes_title": "Jest co podbijać",
