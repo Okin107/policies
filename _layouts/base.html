@@ -30,8 +30,8 @@
 {{ content }}
 </main>
 {% include footer.html %}
-<script>window.PHMN_T = {{ t.ui | jsonify }}; window.PHMN_L = {code: {{ L | jsonify }}, bare: {{ bare | jsonify }}, alts: {{ alts | jsonify }}, hints: { {% for l in site.data.langs %}{% if alts contains l.code %}{{ l.code | jsonify }}: {{ site.data.i18n[l.code].ui.suggest | jsonify }},{% endif %}{% endfor %} }};</script>
-<script src="/assets/site.js?v=7" defer></script>
+<script>window.PHMN_VISITS = {{ site.visits | jsonify }}; window.PHMN_T = {{ t.ui | jsonify }}; window.PHMN_L = {code: {{ L | jsonify }}, bare: {{ bare | jsonify }}, alts: {{ alts | jsonify }}, hints: { {% for l in site.data.langs %}{% if alts contains l.code %}{{ l.code | jsonify }}: {{ site.data.i18n[l.code].ui.suggest | jsonify }},{% endif %}{% endfor %} }};</script>
+<script src="/assets/site.js?v=8" defer></script>
 <!-- Cloudflare Web Analytics (no cookies). ?me=1 marks this browser as the owner's: it is never counted (?me=0 undoes it) -->
 <script>
 (function () {

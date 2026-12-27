@@ -19,3 +19,6 @@ defaults:
   - scope: {path: "GemfallChampions"}
     values: {layout: doc, game: GemfallChampions}
 email: support@phmn-solutions.com
+
+# Where the site sends each visit (assets/site.js): one game's server keeps them for the dashboard's Growth page
+visits: https://ia.phmn-solutions.com/erp/api/site/visit

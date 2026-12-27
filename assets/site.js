@@ -185,29 +185,61 @@ var T = window.PHMN_T || {};
   });
 })();
 
-// The visit so far, in this tab only (sessionStorage: no cookie, gone when the tab closes, never sent anywhere but with a
-// store tap below): where it came from, the reel link it came with, the pages seen and when, the trailer played. A tab
-// quiet for 30 minutes starts a new visit.
+// The visit so far, in this tab (sessionStorage: no cookie, gone when the tab closes): where it came from, the labelled
+// link it came by, the pages seen and when, the trailer played, the links tapped. A tab quiet for 30 minutes starts a new
+// visit. It is sent to our own server (window.PHMN_VISITS; never from the owner's browser, ?me=1) as a page opens, as it is
+// left and with a tapped link, under a random number that belongs to this one visit, so its steps stay together.
 (function () {
-  var KEY = 'phmnVisit', now = Date.now(), v = null;
+  var KEY = 'phmnVisit', MAX = 20, now = Date.now(), v = null;
   try { v = JSON.parse(sessionStorage.getItem(KEY) || 'null'); } catch (e) {}
-  if (!v || !v.t || now - (v.last || v.t) > 30 * 60 * 1000) {
+  if (!v || !v.t || !v.id || now - (v.last || v.t) > 30 * 60 * 1000) {
     var q = new URLSearchParams(location.search), from = '';
     try { var r = document.referrer ? new URL(document.referrer) : null; if (r && r.host !== location.host) from = r.host; } catch (e) {}
     var u = function (k) { return (q.get('utm_' + k) || '').slice(0, 60); };
-    v = { t: now, from: from, utm: { source: u('source'), medium: u('medium'), campaign: u('campaign'), content: u('content') }, steps: [] };
+    var id = '';
+    try { crypto.getRandomValues(new Uint8Array(8)).forEach(function (b) { id += (b + 256).toString(16).slice(1); }); } catch (e) {}
+    v = { id: id, t: now, from: from, utm: { source: u('source'), medium: u('medium'), campaign: u('campaign'), content: u('content') }, steps: [] };
   }
   var secs = function () { return Math.round((Date.now() - v.t) / 1000); };
   var save = function () { v.last = Date.now(); try { sessionStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {} };
-  if (v.steps.length < 12) v.steps.push({ p: location.pathname, s: secs() });
+  var step = function (what) {
+    if (v.steps.length >= (what ? MAX : MAX - 5)) return; // room kept for the taps
+    var st = { p: location.pathname, s: secs() };
+    if (what) st.e = what;
+    v.steps.push(st);
+    save();
+  };
+  var send = function () {
+    if (!window.PHMN_VISITS || window.PHMN_ME || !v.id || navigator.webdriver || !navigator.sendBeacon) return;
+    try {
+      navigator.sendBeacon(window.PHMN_VISITS, JSON.stringify({ id: v.id, lang: (navigator.language || '').slice(0, 12), from: v.from, utm: v.utm, steps: v.steps, secs: secs() }));
+    } catch (e) {}
+  };
+  step();
   save();
+  send();
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'hidden') { save(); send(); } });
   var played = false;
   document.addEventListener('play', function (e) {
-    if (played || !e.target || e.target.tagName !== 'VIDEO' || v.steps.length >= 12) return;
+    if (played || !e.target || e.target.tagName !== 'VIDEO') return;
     played = true;
-    v.steps.push({ p: location.pathname, s: secs(), e: 'video' });
-    save();
+    step('video');
   }, true);
+  // A tapped link that leaves the site: a store button with its game, a beta step, else the site it leads to. Runs after the
+  // store buttons' own listener below, so a store tap carries the visit up to it
+  function leads(a) {
+    if (a.dataset.store) return a.dataset.store + ':' + ((a.closest('[data-game]') || { dataset: {} }).dataset.game || '');
+    if (!/^https?:$/.test(a.protocol) || a.host === location.host) return '';
+    if (a.host === 'testflight.apple.com') return 'testflight';
+    if (a.host === 'groups.google.com') return 'testergroup';
+    if (a.host === 'play.google.com' && a.pathname.indexOf('/apps/testing/') === 0) return 'tester';
+    return a.host.replace(/^www\./, '').slice(0, 50);
+  }
+  window.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]'), to = a ? leads(a) : '';
+    if (to) { step('go:' + to); send(); }
+  });
+
   window.PHMN_VISIT = { get: function () { return { from: v.from, utm: v.utm, steps: v.steps, secs: secs() }; } };
 })();
 

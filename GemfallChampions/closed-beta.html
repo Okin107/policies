@@ -6,5 +6,16 @@ sitemap: false
 <html lang="en"><head><meta charset="utf-8"><title>Open beta</title>
 <link rel="canonical" href="{{ site.url }}/GemfallChampions/open-beta">
 <meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url=/GemfallChampions/open-beta"></head>
+<!-- The address the first builds of Idle Adventure and Champions open (More games), and early posts: labelled for the visit
+     count, with the app or site that sent it when the browser says (a redirect would lose it) -->
+<script>
+(function () {
+  var from = '', q = location.search;
+  try { from = document.referrer ? new URL(document.referrer).host : ''; } catch (e) {}
+  if (from === location.host) from = '';
+  if (q.indexOf('utm_source=') < 0) q = '?utm_source=' + encodeURIComponent(from || 'closed-beta') + '&utm_campaign=gemfall-beta';
+  location.replace('/GemfallChampions/open-beta' + q);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=/GemfallChampions/open-beta"></noscript></head>
 <body><a href="/GemfallChampions/open-beta">Gemfall Champions open beta</a></body></html>
