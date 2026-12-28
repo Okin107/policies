@@ -24,6 +24,7 @@
   docs:
     - {file: privacy-policy, loc: true}
     - {file: account-deletion, loc: true}
+    - {file: chat-rules}
     - {file: attributions}
 - key: IdleAdventureChampions
   langs: [en, el, de, fr, es, it, pt, ru, ja, ko, zh-cn, zh-tw, tr, id, th, vi]
