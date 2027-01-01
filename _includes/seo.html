@@ -4,7 +4,7 @@ saying who makes the games, what each game is and where a page sits. Public fact
 {%- endcomment -%}
 {%- assign canon = page.url | replace: 'index.html', '' | prepend: site.url -%}
 {%- assign desc = include.desc -%}
-{%- assign img = page.og_image | default: '/assets/phmn_banner.jpg' | prepend: site.url -%}
+{%- assign img = page.og_image | default: '/assets/phmn_banner.jpg?v=2' | prepend: site.url -%}
 <link rel="canonical" href="{{ canon }}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PHMN Games">
